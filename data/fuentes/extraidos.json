@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:26:12.448Z",
+  "generado": "2026-12-07T01:22:14.211Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -300,6 +300,16 @@
       "publicado": "2026-08-21T07:00:00.000Z"
     },
     {
+      "tipo": "albergue",
+      "titulo": "Éxodo de familias en Cali hacia albergues por el terremoto: 'Escapé de avalancha en Mocoa y de inundación con mis hijos; por el sismo lo perdí todo' - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU3NUNFBMOExZLWJ3UHp6TDNDdXg5Ni1xVDh0UGhyVkpiNVBNN3JWckNybVRPc1F4YjRmLWhpNHdGMEJxUzgtTjRaR2dXcmRfNHQwb2ZhUU4yMHo1ZmpULUk5ZWF1YzV2SmhKSzFWOS1zdGNadUZRaHRSdGd6REkxZlYzZE5ocEtpb0RPRmRDVkxqcTJXOGlZUlZJR3hkcDY5dGJ0ckdLb3piZVZISnBNZGh4VFlpalpHbVUxRWVQVVlKc18tNFRFMlpxamVaclhFS3pZVFVPR3Z5NF96SkE5SHM0UzZ4NFNENlFaa3o3Nm1CM3o4cWZaN1FYOWdGdGt5ZTZpUEhWN3p1SlJSSU9EdGhuMU5qOUhMNVQw0gGgAkFVX3lxTE5FVzV5VmtIM1VkTzJvdVZEMW5CMDV3YVh3Q0pwRlVIUWc2SGNOdmkwWmJpRUZBYktERDhublVsemJxaFRpV0NweU1ERFJ0NHUwR2JwZTIwbnpLaVowSEpINmxlemVoVWthd0p0akk3U2JxN2ZFMVhydnFwdThIeGpmVkVxcERMVVFWN3NldU1SSS1rNkpiSGM1MW1fYmlDS2hOMmtlbVlHbF9xVVMxWFQ1c3pqMGRLWllNdVZUSFlzczd2LWZvQkV5Rmh5N0MwdUQyYy1nV1RyMVFKSGhMRi04Z1hqdTlkSEZEX0U5RGVqVXFJZkVpX21IbDZMSFhmWkRlLWhTLWtyc24tOVVNSXZSTVZ3VXlpWHpIb0pOMzBmVQ?oc=5",
+      "medio": "El Tiempo",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-21T07:00:00.000Z",
+      "pcode": "CO86001",
+      "municipio": "Mocoa"
+    },
+    {
       "tipo": "edificacion_colapsada",
       "titulo": "A 319 llega el número de fallecidos por el terremoto de magnitud 7,4 en Colombia, hay 302 edificios colapsados - La Patria",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGNxaTZldkRfc09FNS0xdDhpZlBYSDNNQ01URmVyWFM3allIamVRQXNiWUJxZVo2V19tMGVUUWtZQ0lnREFpcTBNdEIwR1pLbWNvbW11TjBycEJRZkw5OWxPYThhalI1d05kUnpLUDA5U2VZVnR5NEh4eHJXTFZnX090dDdRN04tajFaLTRRM0kzYmxVU1ViV3V1ZlppSFZnNlBOcnpieGpsQ1pKMnRsRnhWNHFEaDhfY0o0?oc=5",
@@ -334,6 +344,14 @@
       "publicado": "2026-08-20T07:00:00.000Z",
       "pcode": "CO66001",
       "municipio": "Pereira"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Terremoto en Colombia: Reconstruir la vida desde los albergues - France 24",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRC11R3FmdWstdE9hRFpFZklaOG8wd1EyOWJmOWlubm9LMGhucTM0dTNva2pZc0dVMExQUklZOXBQY2R2ejdMa1ZESmpzV2ZQb0UwZkthVEJwdmhtUXFoeEdzei1sbkdsbkFjWHY0TVJJNFdGZkdtQkxXdzZqUlR1bHBlVERLSXhYV2xQR3R4Wlp6NGFUN05zUjhHM09CdlphdWEyUmFDVQ?oc=5",
+      "medio": "France 24",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-20T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -401,9 +419,9 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "Lluvias inundan albergues de damnificados en Pereira: ciudadanos reclaman más ayudas tras terremoto - Pulzo",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWURBcGtYVVJab0FPQ0FJbWpaa0d4cG55dnZudWpTUHNpWTJZZ21VanI3YjFkMl83ZVdhSF8zaTdPcVlwZ20wN0t6NjlzOHliR3d0NXdQcGM4ejFodFBkYlcxeXNFMnJOZE1WZTRPN2JhQnVXTzZkcEg0VUpGSjJPYW5uRFZzNlBvNGxKU2hwN1Nxdk5xanMycm1NNkJ3ZUpNaDU1TWNtUFBpUdIBrwFBVV95cUxPMW9LWWlGTEJNM2tsZTR4T2lpOUY2RFFmcWUydzdha2dQRm9sa3FVWUkwb0tBNEF5Nm9IZnBkX2hIZk1PR1lLQ2hFOGt3cldiUG1OVVlhRGJtNGt1b3BzbUxZdUpMRW1DMVFTaU9YMEstSlg2eDdUVng0d2ZZTHljQVlvaHFlRTFXemptcnBSdU1kU3dldndOR3pBUFJkVnE0empaaDVVa25zMlpSdnln?oc=5",
-      "medio": "Pulzo",
+      "titulo": "Fuertes lluvias en Pereira deterioran las condiciones de los albergues de los damnificados tras el terremoto - NTN24",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSDJwNFhKVFlXVElLQktlWUQydVVrT3JfdENGX2JVeTBJUXM4dHVSa1JGTVlrZ2xPMF9JLThMSTF5TlhvRndSMFVRTmFkQ2l6eV9iYm0yT0ppV3NYQUY4VE1WVDBQVmRPZVdjbWk2bTBUSUtONW5SenJfWjJlQjZCeGwzay16TzI5TXN0amtrSDJiOV9hZjVRcEVodTU2Sm9KMkVmLWloRnF1bFVvUlRMQTlqSENETG11Yi01WlNtbVJhQzgwMHpuWGVDNmd0UkhxeVFTWjQtVDluUG53TW9BNUE2c016NzhfN1FTT0pn0gHuAUFVX3lxTE0wVXpTeUp3NUFUUkhJbFE5cVVIeWVrc0E0dUVycU4ybnFLRUdrbGZxTjM5UHJBbWFrLXRnelZJUENEeTEwZzhpSjBtd0VNVGtxUjZPT3lsN0ZCekliNkl2X1RrMUdPY2FrVExROWtzeERjOFo3ZzcwSGlpVHRUX1c2eHJpa0gtRy04V3VkcE5GYmdablFDNVM4bTg0Q0lQa3I4eDlvTG5NYnVfQUliaXN3b1djOU5yMjlEMDFFUkYwbm9kbG9oeXd0UXVoSllfYVJ2ZWtjbnA1UU91RXFmdkhtdmFIal9DOUYxN0RlMWc?oc=5",
+      "medio": "NTN24",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-17T07:00:00.000Z",
       "pcode": "CO66001",
@@ -411,9 +429,9 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "Fuertes lluvias en Pereira deterioran las condiciones de los albergues de los damnificados tras el terremoto - NTN24",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSDJwNFhKVFlXVElLQktlWUQydVVrT3JfdENGX2JVeTBJUXM4dHVSa1JGTVlrZ2xPMF9JLThMSTF5TlhvRndSMFVRTmFkQ2l6eV9iYm0yT0ppV3NYQUY4VE1WVDBQVmRPZVdjbWk2bTBUSUtONW5SenJfWjJlQjZCeGwzay16TzI5TXN0amtrSDJiOV9hZjVRcEVodTU2Sm9KMkVmLWloRnF1bFVvUlRMQTlqSENETG11Yi01WlNtbVJhQzgwMHpuWGVDNmd0UkhxeVFTWjQtVDluUG53TW9BNUE2c016NzhfN1FTT0pn0gHuAUFVX3lxTE0wVXpTeUp3NUFUUkhJbFE5cVVIeWVrc0E0dUVycU4ybnFLRUdrbGZxTjM5UHJBbWFrLXRnelZJUENEeTEwZzhpSjBtd0VNVGtxUjZPT3lsN0ZCekliNkl2X1RrMUdPY2FrVExROWtzeERjOFo3ZzcwSGlpVHRUX1c2eHJpa0gtRy04V3VkcE5GYmdablFDNVM4bTg0Q0lQa3I4eDlvTG5NYnVfQUliaXN3b1djOU5yMjlEMDFFUkYwbm9kbG9oeXd0UXVoSllfYVJ2ZWtjbnA1UU91RXFmdkhtdmFIal9DOUYxN0RlMWc?oc=5",
-      "medio": "NTN24",
+      "titulo": "Lluvias inundan albergues de damnificados en Pereira: ciudadanos reclaman más ayudas tras terremoto - Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWURBcGtYVVJab0FPQ0FJbWpaa0d4cG55dnZudWpTUHNpWTJZZ21VanI3YjFkMl83ZVdhSF8zaTdPcVlwZ20wN0t6NjlzOHliR3d0NXdQcGM4ejFodFBkYlcxeXNFMnJOZE1WZTRPN2JhQnVXTzZkcEg0VUpGSjJPYW5uRFZzNlBvNGxKU2hwN1Nxdk5xanMycm1NNkJ3ZUpNaDU1TWNtUFBpUdIBrwFBVV95cUxPMW9LWWlGTEJNM2tsZTR4T2lpOUY2RFFmcWUydzdha2dQRm9sa3FVWUkwb0tBNEF5Nm9IZnBkX2hIZk1PR1lLQ2hFOGt3cldiUG1OVVlhRGJtNGt1b3BzbUxZdUpMRW1DMVFTaU9YMEstSlg2eDdUVng0d2ZZTHljQVlvaHFlRTFXemptcnBSdU1kU3dldndOR3pBUFJkVnE0empaaDVVa25zMlpSdnln?oc=5",
+      "medio": "Pulzo",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-17T07:00:00.000Z",
       "pcode": "CO66001",
@@ -492,14 +510,6 @@
       "publicado": "2026-08-15T07:00:00.000Z"
     },
     {
-      "tipo": "edificacion_danada",
-      "titulo": "Ascienden a 294 los fallecidos del terremoto del 10 de agosto y van 81.506 viviendas averiadas, según cifras oficiales - Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWVplSHBqOW1KUmFsZm95dGJEdTBzLWtxbGt1MkNOZW9yUlEydmNIc09HaFJJUFo3VlMzMEx5TjBBMllOS0ppZ2hxdW1CaVJhSVBTTzRaUnJZMXR4OS10WHBScUtKclhSV1dUMjlBTnhVZlhZcWdiNXRFeEVIeGRLakhXaVF4SVBONW9GeEsycVlSTnJxdXZ3bThHTzJWeXlkeWgwWG5HYjhieXZTcDI1QXRMT1RVWGpKZTNuTVFLZi1HMVBGS184dVc5VHlqcl9YczlvbDJpS29zTUpHdFRVUV9TOERtQ0xSakpMMi1zSGRWWEVvSVE?oc=5",
-      "medio": "Revista Semana",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-15T07:00:00.000Z"
-    },
-    {
       "tipo": "edificacion_colapsada",
       "titulo": "\"Toda la casa se desplomó, pero alcanzamos a salir\": el relato de una familia que sobrevivió al temblor en La Unión, Valle - La FM",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWJqc3lRdnRqS2JJY05Ya2t0SkpnaUNjQURBUE9qZ3RsM1VsSExNYjlvNjd4SEFjVTFkNWRTdTVXVE56WDNyTEcwbXBCRXVGVy1DYmNZeGY1ZnBlaXFMeGRYVjA5UnNRWmhOSEg2T1RZV1B2NnhvUXFYM0Z2bDFrY0dYOVZra0QyeHpLXy1iWjRHSmplQnpzY1lHMHN6MU93enVyWU96bVhHNnM2QklCatIBsAFBVV95cUxOREY3cHdzQ2xnSWFickJ1enlyMl93WFMtNF9mUWp5V0VCNnJ4TzllS2FSQ3E0dS05V2QweS1WTWtsZy1YVU11empvNWVXbDNJQTk5X2ViblFwWGdDYWdWZ3BIdkUzaTRJSVZDYzQtVmV2U2pNcXdzeGZNcVJyUElCazkycDFzUXh5OG9Ld3BzaVpjb3o4TWVoQy1qUHpQN1NCdkNCNF9wRVYxODNzbkEtNw?oc=5",
@@ -531,16 +541,6 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "Terremoto en Pereira: dos albergues ya están al límite y estos son los puntos disponibles - Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazI1OVlPU0YtcXhFTEh6TGtiTGt6ODR3MFA3eXlIQU5sNVg5Rl9oQk1NdWxvdS1xWlc3TWZ3TFBfV05iT0VRa2k3d3hVeW10bUZCWlY2Vng1MVNwUVFWYy16cHhqSHctTG9qSlI3bm9waEF6VE12aFBnQ2dfNzlKUEl3Z2hLd19TNmZTUm9mRkl5RkVBcHJ1MGU3ajQxeW9kTjFoNlZ4aXZiNXlBRzdlZUQtd2xUdnNfMDZwSDRYekRDQlVQc1d2a0xMZzNadHROWnE1SGFncHJpMW8?oc=5",
-      "medio": "Revista Semana",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-14T07:00:00.000Z",
-      "pcode": "CO66001",
-      "municipio": "Pereira"
-    },
-    {
-      "tipo": "albergue",
       "titulo": "Video | Jhonny Rivera convirtió su hotel en albergue tras el sismo - Canal 1 En vivo",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0h6ckFyVnVNVVdxTFd1TEdoOGg3N3FCMUJrZWRMZV9QYkZMZ1JLY0ZrTkRsZFd5Y0tRYXFRQnlYYzdJOVZGY3pEVy1QYWQyM3o0eUdWX2c1Ylp0ZzZyQVBEbmdpVnI3ZHd1MzRwYy1rYk1PSGJJbW5RR2ZkeDRQdUo2bGRoRWtHd2RHNzJ4UHdHMWVrVFNhSkpEMFMtczVGR3ZDelpPTzdURDdjTFZBctIBtgFBVV95cUxOVms5MGp1OVVNODFkdURBUXdvdmRQeEpka1ZtbVNjODNrWmYwTEtxT0p4R3A0ODUyOW8tSlozY1ZwdnZIUjVZSEpQQ00zdHRGQnFDdEZ6S2dfejZOZnI3TnpYa3lZQXlKbnNDcG5rY1BXYUJNYkNEUW8wU1o2eTEzOG10RlRxcmFjbkdxR2FhUnhFbVFjeTdNVENPRnpkQnB1UDVpamx3c0pRd19KaXZYcWw4TDhnQQ?oc=5",
       "medio": "Canal 1 En vivo",
@@ -550,8 +550,18 @@
       "municipio": "Rivera"
     },
     {
+      "tipo": "albergue",
+      "titulo": "Terremoto en Pereira: dos albergues ya están al límite y estos son los puntos disponibles - Revista Semana",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazI1OVlPU0YtcXhFTEh6TGtiTGt6ODR3MFA3eXlIQU5sNVg5Rl9oQk1NdWxvdS1xWlc3TWZ3TFBfV05iT0VRa2k3d3hVeW10bUZCWlY2Vng1MVNwUVFWYy16cHhqSHctTG9qSlI3bm9waEF6VE12aFBnQ2dfNzlKUEl3Z2hLd19TNmZTUm9mRkl5RkVBcHJ1MGU3ajQxeW9kTjFoNlZ4aXZiNXlBRzdlZUQtd2xUdnNfMDZwSDRYekRDQlVQc1d2a0xMZzNadHROWnE1SGFncHJpMW8?oc=5",
+      "medio": "Revista Semana",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-14T07:00:00.000Z",
+      "pcode": "CO66001",
+      "municipio": "Pereira"
+    },
+    {
       "tipo": "centro_acopio",
-      "titulo": "#Noti90 La fundación Zoológico de Cali informó a la ciudadanía que tras el sismo del pasado 10 de agosto los animales e infraestructura no tuvieron afectaciones; además anunciaron que habilitarán sus instalaciones como centro de acopio en coordinación - Facebook",
+      "titulo": "#Noti90 La fundación Zoológico de Cali informó a la ciudadanía que tras el sismo del pasado 10 de agosto los animales e infraestructura no tuvieron afectaciones; además anunciaron que habilitarán sus instalaciones como centro de acopio en coordinación con la Alcaldía para apoyar a las familias afectadas. \n\nLas personas podrán llevar ayudas humanitarias tales como: agua, elementos de aseo y alimentos no perecederos, hasta hoy viernes 14 de agosto de 9:00 am a 1:00 pm. - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPX3NnV3FVdkxRaDcwbndZVWl6dlFrWFNTMnNYaHp1TV9URG5uN29sZEROZFBZYnE4UkIxUDFiQy1Oem10aUFOVGE5VnJhOS1xcTZzZFRYX3EzcG9PdlA3M0REY21IR21JTmhJTFJKT01nZklEd0x5Um5HT2ZDLTg2NHQtTXdVT1lOMDVrdzlCRTJzdXdQRUE5b2RiSFVtWVA2aUxYWEtQcFlkeWxTODdsbmpjcGZCWmhITXhHMTdOZmFramI4ZkNwZVVtMndCZ3d1cVVHbkdIdXJQR0FOWEUtcnB1V2Y4VnN4ZE5hNWNOUHpTRW80UEIxMjBKSkxHQQ?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
@@ -629,7 +639,7 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "MILENIO. . 🇨🇴 Instalan albergues temporales para los afectados en Pereira tras el terremoto en Colombia. \"Soportando la tragedia\"; expresa un habitante damnificado ante el desastre. El enlace con Dany Martin. 📺 #MILENIO18h con Rodrigo Rico y Sandra S - Facebook",
+      "titulo": "MILENIO. . 🇨🇴 Instalan albergues temporales para los afectados en Pereira tras el terremoto en Colombia. \"Soportando la tragedia\"; expresa un habitante damnificado ante el desastre. El enlace con Dany Martin.\n\n📺 #MILENIO18h con Rodrigo Rico y Sandra Sandoval - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVG90THNuY1lNUWNoU19nQ0NuWTBjX0FvX0tKbnpIdEk5cHlnZElfcHo4bTE3V2prR2ZrOWJocElNa1lyX2swdjlEblNEMDEwTFVhVjEtbGRpaHVHTmNBa2tTeHZHYzRyTlVCbGZJNWMxM3RZX1VnNlRSaXVWWkRWS1N3Skx0cHlBNG84Wk1BWXJFVkw0cTRFZTZuX05vRHAycWlxMjFWN0xMdHNPY0c2UE9XNEhPeFhiWmN2QXNObjdmVHh4bDFvWl9SSldZcEpOdUYzZzQ3RnZjNGRI?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
@@ -794,16 +804,6 @@
       "medio": "MVS Noticias",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-11T07:00:00.000Z"
-    },
-    {
-      "tipo": "centro_acopio",
-      "titulo": "Llueven ayudas en Manizales tras terremoto: comunidad se mueve para donar, conozca puntos de acopio y horario - La Patria",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1BkRnV0UTdGVTc0LUhsR1ptenBrQUxoZEpuamVVY1h0OXh0dFp5ZVV0MExfRS01NUVhTUV3ZVh6Ul9UYl9hZzJiWE50cmlGTk0yNy1DWEtPYm1BTVNHeHJyUXk1TVJDMnpjSzNabjVDQUlyQkh3MGl2VWNOYzdUUGZodHhrOF9QUFNjY1NOTkZQVDVCUG5mNGRKODdldXdrejdUZmZ1RjBIdDJJLXhHakk1MEIzV19VeTZObDJ6Zw?oc=5",
-      "medio": "La Patria",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-11T07:00:00.000Z",
-      "pcode": "CO17001",
-      "municipio": "Manizales"
     },
     {
       "tipo": "centro_acopio",
