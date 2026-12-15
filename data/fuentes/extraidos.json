@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T03:01:43.949Z",
+  "generado": "2026-12-15T23:34:02.109Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -50,6 +50,16 @@
       "pcode": "CO76622",
       "municipio": "Roldanillo",
       "buscar_en_mapa": "https://www.google.com/maps/search/?api=1&query=Hospital%20de%20Roldanillo%2C%20Roldanillo%2C%20Colombia"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Sismo de 5,6 en Chaparral, Tolima, deja viviendas afectadas y daños estructurales - Revista Semana",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTdSdENndU16UGZYNzJkdFZULUFfNV9pempjYUhjczE1NmxZM1FrTFJHRVFuQmp0TEFvQll5SHFORkZBVUVYaGtjdWJKeUxzcXZGZ01ZZVQ0NGNLMy1xU2pwajlQamx4S21FVHVWWlhEUEg5dnhQcnY2dzZub25xQlJ3YmNkandqUTlIV0t5aWFwLW1SMUNvN1BYUFByQUhwZ2E2Q3EzSDZRdDJjcUNpUHVoOUJ4QlNvOERDZjJqbExFUkFUYS11X3I4MDlvLUl1X3lWMFNwTXU?oc=5",
+      "medio": "Revista Semana",
+      "tipo_fuente": "press",
+      "publicado": "2026-11-03T08:00:00.000Z",
+      "pcode": "CO73168",
+      "municipio": "Chaparral"
     },
     {
       "tipo": "edificacion_danada",
@@ -106,6 +116,24 @@
       "medio": "Caracol Radio",
       "tipo_fuente": "press",
       "publicado": "2026-10-09T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Entregan financiamientos a condominios y más de 600 viviendas rehabilitadas para afectados por los terremotos - Mundo UR",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeWhSTmZ4Z2s3X0Q3UXFMWkpkQThBbndrbGRDb2U4NjdRVDBQRFg2NG40dzFRZUNrS3VjZW9sYjJSUEhfZmRGS3NwOWJia2tXUGRmYS1kWmtHSDhJc3g0RU56bnBxdXBTaUFjNXJTTDFKN2dPVnhBNVQtemo5RmJVNk1JQ2FuUWlEa0dPcUM1dl9JbWR4dnhIUGxDa2NmbG9DOFlsc1JTOC16d2s2TDE4eUplWVF6cmNhV01JWXFBekNnLTlRM29icXR6bnVzUElra3hiNnJZU28?oc=5",
+      "medio": "Mundo UR",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-10-04T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Dosquebradas unifica alojamientos temporales en el Centro Vida Argemiro Cárdenas y atiende a 28 familias damnificadas - Dosquebradas",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZ29ZQ2RoVkw5UUtMcXZVakgybFlib2FfV250QmlhWEI0S2Y4dUFIWTMzVUo2RjJwbklDVHFVYzk2UVpHaUYtdjNtcmE0UmRFbnU1c2I3LXVSYXJyNXJFQV9JejI0d25HaEk2TG1YZ1RqRXBQSTJVMk9aYVBRdjIyS2tyWkhmNXJsV2NUeEZhQmNPQVFSU2VmeVc0THpSTlg0emF0bU9fQjZpWnlKbWpFSzdUMHlTT2VqVmd2czlxdlRHSGxVT2pGNWl2OVFJRndVQzZVNWdoTnFZYnJmRTRkREtXeXpfU2lTdUVGTjRnQ0ZOYTFTNnFKNzlvSmNlVXFELUVuOEZqd1VZdnd4SWg5cG5SOThwVHkwUDRLRXZMVjl0cDF0YmdWZHF6TEl3R3BmLUkyeW1WN2M4OUNGWjZwV2sxaw?oc=5",
+      "medio": "Dosquebradas",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-09-28T07:00:00.000Z",
+      "pcode": "CO66170",
+      "municipio": "Dosquebradas"
     },
     {
       "tipo": "edificacion_danada",
@@ -348,16 +376,6 @@
       "publicado": "2026-08-18T07:00:00.000Z"
     },
     {
-      "tipo": "albergue",
-      "titulo": "En Pereira siguen buscando a 123 personas desaparecidas tras el terremoto; más de 1.300 damnificados reciben atención en albergues - Teleantioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbFZKa2lManZSN2Y3N3NtbWVrRDF6LXJBMmJPUm9DSnhpQXJOZ054OEx5ZVRyekxKbDc4NlNTbGdUY1FRWGpvWHpiQU1QYXBYM1poaUVya2dkUHBVZ2JMbU9YWEwtUlZRLVBvZXNrYzNlY21lREduV2wzd1NCVlJ3ZGN6aWN1cGc5RTh4elRTdnVFWThjSHJHODFodGRwS1MtVGpBVDVJeUhpalJZOVE0MHBkYmMyWHdOczVHb3hLUVFZTmlWc01oQU5YZ3gza25CZXVnOUtVNlRRN2k2TWttZmhSMWtKVUJ5b052XzRBclRaaHB1aHZBMjNST2tvMUFFUWhocNIBkAJBVV95cUxPVkZaSkpQdG90RldTb1c5LTY1Wjh1ejUxeVBldTQ0d19zRmI0NnYxSFpoVEF2MXdITjdrc2R3RGtUblBwXzBCa3JVTHZxdFZxTF9tUzZtSVFDaUdtMUNoMm5rYW4tblMzRzVnaHlXV0ZKSm4wVlhMN2N3RGJOeGtReG9ERWJTNjI2aGJ6Njc1MnRKYTdJMS1OaDdPbjZYcU9FeGY4Zkh4eUEzYUtxWnF4VXZRQ3JZU3QydDRmU1hjeGl1RkZHdGRUUFdEWDREMXNuR3Y5cHI3ZXUydmU5QjhXN2g1TGxIUERJbk1Zek1rVUdtVmV4UWJhblBIbnl3cjg1ay0xRktiSnprOENrZWNxTA?oc=5",
-      "medio": "Teleantioquia",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-18T07:00:00.000Z",
-      "pcode": "CO66001",
-      "municipio": "Pereira"
-    },
-    {
       "tipo": "centro_salud_afectado",
       "titulo": "La ciudad epicentro del terremoto en Colombia enfrenta la crisis sanitaria con hospitales colapsados - Univision",
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTI0djdrQTh2ZWRNaFRKSlRCamkwT245WGFiLVdIbzJxYjNEWVVTT0Y4OFJPWDlURXBSbGZ5QkxYU2pFbWZabkZSbkVMZ1k5WW5UdG92Mzl3RVpHM0NtekRIcTJvT1lDUDc2S3RPb0J5N3RkQzJBdWloVF9Fb3ExXzQ0Y3l5UmhwVUZnNkpreWJPbV8yc19RTm5VUk1Mc0duRmo4c05nRG55SDRibml1T2J3VUtURGtaOGNla21fc0hIN3p5UkM0a0lxMHlKTlpmcWZmTDNWLXlIb3k2cXhTcHpTa0g?oc=5",
@@ -379,14 +397,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUXY0Qmp1S0ltMkdKZk5CVzN6aUg3Mm5LVnNSdzdGTlo1ODVScUdqMm1XUlFnbjhpYUtxLWV4UHB1Vnd0V2wzYXBFMHVYU3VNSU10TE5iVEVPdHUxQ0tkenlpMXdsQU56U0NIV3VNRjdJcFZMMXMwaDUweGx6dkJPVDNlLS1VNEJVc3E1S3JKbkREM0s3Mm1xcG1QSVdyVi16SmY0NWgyRHEybkRiX3FuTGM1Vk8xcTAtcnAzM0hKTXFTTExYSks1cUxkZjlRMV9Db0FiUDBQTG1MclXSAeABQVVfeXFMTi1yeVg3VjloX2NRYi02U09aeTRpaE1YNjJHejZHNl82NC10U3JyNGxkYURKSjNUUkxPYkw5SF9TUUgta1VWeGVjRUhWbi1QOC1RTG5jaWhCWlVRcFhRSC11eEFHcGZqdjhuYlJtNjY1blgtZ1JWVmhTTndOaTAxZDdVdHk0Z3lYcU9tTmlVYnZNX3pFc0JzaTBROFVPN3lwUUdKemg4cXE2aVVkOVZoT0lHZXl0UHpuOUtod3VseHQ5dXpuUHNyMjNzbG1GRjQyM2JDRklBY0ZZOWR3a0lLdjk?oc=5",
       "medio": "Portafolio.co",
       "tipo_fuente": "press",
-      "publicado": "2026-08-16T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Terremoto en Colombia deja 287 muertos y más de 150.000 viviendas afectadas, según nuevo balance - Pulzo",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWktuT3ZMN3NsMlpQdFpVVTBwb0d0UWNzNFZYaFNock1nRElXQ2FZUjRTeVA3aVczOVluQ3J1cks2YVgwRkFnc1owRHNRZVhmenNzdDJjTGUzY3hBd09QbFpqeExSTU96T2hSdHZmNG5HVGxJbnR6d3BrNkl2RXVZOXIyM2xmbXYwRGxRMFdZTnBXdWl6SnF6NHpBVDVYMVXSAaQBQVVfeXFMUEk4UHJ3WHJKb1VOckV3dUowaTVOZ0l3THhaeDFyeUduWVFHZUpueGt1R2dVd0hoNGNwYUhLbTNzWkRTNUktTTM5cmpsUTRCdllqbGEyQVY3RGtCSnI2UVVuQkRMUjUtS3JXZTFScDQ4b0ZaVFU4RERwaldIWWFpMlNoSXRmdW50Y0VkbW43SHEtcDBLX0VLNTRKcUpIRTFzcFdtcjY?oc=5",
-      "medio": "Pulzo",
-      "tipo_fuente": "unverified",
       "publicado": "2026-08-16T07:00:00.000Z"
     },
     {
@@ -506,6 +516,14 @@
       "publicado": "2026-08-14T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_danada",
+      "titulo": "UNGRD reporta cientos de fallecidos y miles de viviendas afectadas tras el terremoto del 10 de agosto en Colombia - Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQm1ibWhiTjVWU1BBakg0amhFZkR4WTVtUU9hZnhRV1h0eTBxVzVOSGQ4TXp4WWdlNXAtaVZnRXFiQUEyQzhsSzByMEcwanpYelItRHVRMGs5WGZ0dVQyTTVkUkl4NkFhTWVNZUFycTNwM1NIZG1mcUtLOHR5RVdjMG5GZ3dYdVlKR0VPOU9McFk1Mjltb2pKRTBTSnNVcmJpdEI3XzdmcHlTRERZYnFTOVVtWVFHRnp3b2ZmRVMtLU9tTFXSAcgBQVVfeXFMTlg3UVlaSXlGUHpJN21tUDRacWVpT3Z4RTZMemtLWGJCSHZISjQ4aWMwYnhEWi1TMW0xNHVDaHJxblBXOFJXZmJiTHU4ODhVMkduaExpek1MWmtrTm9PUFBmenR1ZmdxclE3blhoR2Z3QzlyWllfbENUdVZYX2tueVhCNmR2c2pXSDZWZ1VWNkpCbVktaDN2MGplTG1XNzVfU2sxRUlfYkJWQ2t0VXFkOFc3ZkVnQk9LWkVHN3NLZFRoeVplZ1FtZUU?oc=5",
+      "medio": "Pulzo",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-14T07:00:00.000Z"
+    },
+    {
       "tipo": "albergue",
       "titulo": "Dosquebradas amplía su red de albergues para las familias afectadas por el terremoto - Dosquebradas",
       "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVWhBdU9pWE1XR2I5bGw2RnpZcW5BM3hEZy15cFM5cnowa0xZemxvejh4ZUpDQ1dPbU5lMlEzX2FCdEtBaGxYcjJJYzNPZ2tuN2hrb3JsVmQzZ19Fbnp3TmF5bzMzeUlnQ3NyNlBVZFZDRTlDek56VTJrUllrSW5hTENJdXJlbXNseE8wNUhPVlNORXBYekVMVzVyTUplUklPMzM5MEtVeTRwYmtxZzM5am5kdlhnQmtPY2VFeFhlR1FEa2VxejlxMkRsbzR2V1VXT0Rqek5pTm5ScjgwbUdtb0R6WGF1ejdIS3JqQlVaZkk2bnkxWW40M1F1WnpRQmE5NXdia3dUUXBYRFU2c09fZmh1ajFQZw?oc=5",
@@ -524,14 +542,6 @@
       "publicado": "2026-08-14T07:00:00.000Z",
       "pcode": "CO76400",
       "municipio": "La Unión"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Ladrilleras de Antioquia donará material de construcción para más de 200 viviendas en las zonas afectadas por el terremoto - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnRHWVpFWEMyUjZQOUFNZDRuVEFjcVlWTDBIWWxYMTBmcUpscWJjVVowQWlQVG13VHhUREJ0VVJjVV83SVlfYXk0N04zRlNZMkdLdHJIRHM3RVNialpSaEFlZnpZZS1QQW41czRnOVVJOG93bENFOTFHN3RQaVUwc2lOcWt2TnREMmRKMXQ3YTltSklsRkFEVVdaOTdDc1ctb1ZEM0wwcElhN1VrSUNqZ1drb1h4RmdsSjVVbHdJaVdZN056aUppTGFaa09GLWNsMUxFQW1jbzZ5NEY0blkzV2ZLUDBJZzQ0bDZGWXBaNTNLbmpzZVRKd0hYWdIBlgJBVV95cUxOVmNIY19xWnRaX1RfbXVackhOZ2pfaWk2ajdRdERjQUlwSkRlVzhka19hdjJRUmpaanNUY29sdnRvdG00eDJpWk1PSWVGVUxGQUJGa1NVX3BNbzgwblpudXV1blRiTkFYTUFpdkliZEI0YXdCdFBPQjhuOUxjUndDUzJobjR4QXd3aENQSkRXekZ2TXpmYXVwTUU1c2VqTXJ1cUxIWkp0X094Z2hrbDhsX1NrSDRGQTROWFF6cFJLMjE4M2MxT2EySVBVRlJjZzczOGIyd0R0TkRXeXlOYUNvLWhxM0JzTTVNbVVxYnJxY2U5QkZ3cFFtekFqVDFMa2xXZm1UZ2RuQjY4TkczODRKUTAycWZEZw?oc=5",
-      "medio": "Infobae",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-14T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -564,16 +574,6 @@
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-08-13T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
-      "titulo": "MILENIO. . 🇨🇴 Instalan albergues temporales para los afectados en Pereira tras el terremoto en Colombia. \"Soportando la tragedia\"; expresa un habitante damnificado ante el desastre. El enlace con Dany Martin.\n\n📺 #MILENIO18h con Rodrigo Rico y Sandra Sandoval - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVG90THNuY1lNUWNoU19nQ0NuWTBjX0FvX0tKbnpIdEk5cHlnZElfcHo4bTE3V2prR2ZrOWJocElNa1lyX2swdjlEblNEMDEwTFVhVjEtbGRpaHVHTmNBa2tTeHZHYzRyTlVCbGZJNWMxM3RZX1VnNlRSaXVWWkRWS1N3Skx0cHlBNG84Wk1BWXJFVkw0cTRFZTZuX05vRHAycWlxMjFWN0xMdHNPY0c2UE9XNEhPeFhiWmN2QXNObjdmVHh4bDFvWl9SSldZcEpOdUYzZzQ3RnZjNGRI?oc=5",
-      "medio": "Facebook",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-13T07:00:00.000Z",
-      "pcode": "CO66001",
-      "municipio": "Pereira"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -632,6 +632,16 @@
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🇨🇴 Imágenes captadas con drones muestran la magnitud de la devastación en Pereira, Colombia, tras el potente terremoto de 7.4 que sacudió el occidente del país.\n\nEdificios colapsados, calles cubiertas de escombros y equipos de emergencia que continúan las labores de búsqueda y rescate en las zonas más afectadas. El sismo, con epicentro cerca de San José del Palmar, Chocó, también provocó daños en Cali y Manizales.\n\nEl terremoto deja hasta ahora 250 personas fallecidas y más de tres mil heridas, de acuerdo con Asocapitales. Las labores de rescate continúan en las zonas afectadas. El Servicio Geológico de Colombia lo calificó como el terremoto más fuerte registrado en el país en el siglo XXI.\n\n#MilenioInforma #MILENIONoticias #colombia #sismo #pereira - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNmsyem9CMUlzaDY0dHB1TFlNdXh3cmlvcWlvMjk0cDVXRUV1Z3I2ek1haGEtYU13RGVTWF9KRVlKZXRFdXVVZDd0SkFaN0YtbEZ6QndTb1BqTG9oV1dtVGNSOEJxQUlZTjZyMC1DYWJBV2dVWVVrdDIxRUJOWUNKM1ZpQnM1c3RSemR5OUtESXFSMVMwY2MxSU9kdl8zR1JlSzYtZmFUVWdqbzZLLUEyR182UzRpdWN3Qm5LTlhKaUtId1R2QTZMVTFiMEt1TU15dFlRVElYVFhqbUNERjNFME0ySHVob0RJNGc?oc=5",
+      "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-12T07:00:00.000Z",
+      "pcode": "CO27660",
+      "municipio": "San José del Palmar"
+    },
+    {
       "tipo": "centro_acopio",
       "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
@@ -664,14 +674,6 @@
       "publicado": "2026-08-12T07:00:00.000Z",
       "pcode": "CO66170",
       "municipio": "Dosquebradas"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Terremoto en Colombia: Van más de 1.000 heridos y 6.000 viviendas afectadas en el Valle - La FM",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUkx3X3dtejZtODVmSDNRdlJXcGFDTU9LYTF5SEFmdDByUExRWnAyUFdaMlFOYlFOdXlhbEFSaGJxWWRLNzhsYzlYSVlPQzdvYnZjdnJmU2h2RFJOdFlVSUs4aXJBRU5tNXZyb21LTjVNSEJ1RTdRaFpreFFLTHRSVGpyYXlRQ053MmpBOUxWVk00ZFdRLVVmcmo2YmdFS0tGdkZzUWwtd1JSbTY5eTRhZzFpSnhqSWM5UWxBZEtaN0ZvZGpuWjJ0UnhhaFrSAcwBQVVfeXFMTjJZa3ZkR21VTVhCZnJ5MWZEcFZPbjhlUTgyR0JOcDdGa3lxVTJWdXJDcU1vX1dvWEE0VFRlN2I1YWlPempsR3Vvamo2anNnUTltN1EzY3ZGLWJFRlFLc1c3XzU5LWNmZ0lrYkRmbGFFVnNtODMxVFRUdGk4QjRGUW9Mb2FMQUZ5djgxQmdsNEFhWEVyZzlvZzRkeHZQb1ljSUtrZzUybEh1RHJyVm1yMFdzdlhqb3FFYlhNTElLa0tGMmZGNzVpdGNTd0x6?oc=5",
-      "medio": "La FM",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
       "tipo": "via_bloqueada",
@@ -728,16 +730,6 @@
       "medio": "Infobae",
       "tipo_fuente": "press",
       "publicado": "2026-08-11T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Terremoto en La Victoria, Valle: 370 viviendas resultaron afectadas y 60 colapsaron; piden ayuda del Gobierno Nacional - El País",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWGU5SmUwbFZKQjhac3ZfZUh5SXNKWWtXdnEzVnZtNEYwRENZT1NPZkk1MzZPeURxeW13a3JLeS1sbHJZa0VJUFhYOFFIM1FrUC04UDZqWVBOVS1OdC1PT2JnTU9MaHFvZzJxY0tuUjR4NnF5VUEzbDRLcVJwcW80UTdzN2NWWUhSSkNJSmFQX1BWODZfWEFvU0FtLVBlam1QMG0tcjhyRDV5N1Blb0JOcEVrOWxkZlI1VTY4QksyTDcydXhjVXl2TnZ5RFNxYVg5TUZha1pjRDJwUTJRV3RMU3JhM0hHdnhRYUpHRGt30gHzAUFVX3lxTE8tM2E0SnRVRUFJVzI5TVBSUVljRnRjRG5yQzRyQmw2X3lsTW9OUWRPRFEwTkRza1ZLNHpPYmp3Yk9DQ3dWMF9sYXA2Y3U4R0F5Q0hvT3l5UF9kdlEwQWlGZ1Z0TkhTMXA5QmdodWRMeEh3Y3VCVlpnLVhESldUcU5vNWxoWFNfRGlYcU52TWNzaXYySVF6a182RTdzcGJDdGdIS2huMVc2MTNOY0w2RHVTOEQzRGxmMW9zRndKSE1XX050OXlad2toa2kydXJraVpWUGZ0MVR4WmNHajMyV3hyMnNSWmJ3T24wSnM5Q3IzcUxDcw?oc=5",
-      "medio": "El País",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-11T07:00:00.000Z",
-      "pcode": "CO76403",
-      "municipio": "La Victoria"
     },
     {
       "tipo": "edificacion_danada",
