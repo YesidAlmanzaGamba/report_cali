@@ -1,8 +1,34 @@
 {
-  "generado": "2026-12-14T06:36:15.861Z",
+  "generado": "2026-12-15T03:01:43.949Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Don Simón vuelve a empezar: entregan vivienda a familia afectada por el terremoto en Sevilla, Valle",
+      "enlace": "https://www.elpais.com.co/valle/don-simon-vuelve-a-empezar-entregan-vivienda-a-familia-afectada-por-el-terremoto-en-sevilla-valle-1444.html",
+      "medio": "El País (Cali)",
+      "tipo_fuente": "press",
+      "publicado": "2026-12-14T22:56:44.000Z",
+      "pcode": "CO76736",
+      "municipio": "Sevilla"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Avanza la reconstrucción con nueva convocatoria para adquisición de viviendas en construcción para hogares afectados por el terremoto - Minvivienda",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTmVPOXhhdURjMDJNRThlUk1tak53Mnd5aTJSSFJrWnVScHNzaU5qNzdiVXM4RXVqVFRHRERqX2t1bEtYNno5VFNFRFR0eHJrMGdfZzY0SGZBejVrUy1TcngzTDNpNXpFVDJ2UXFCZm1HSU9nYktZSTktVHFYMUNyakhuLUM3M1lVMGJTU1FfVzNJN01TbDF2cVFLYmxEVHJfZWNOVG80a0RsaDN1UGRheUZISGExQWNCVW5LaUlMR0ZRQUZ6NC13TXFIWDJXMnlIeEJOc2pqdTNzbnRQY08yYlF0Y3hFVmlGd1pJNTFXVFI2b21XRDhTY1dLbkZGTnV3RHVJTzlEc3ZfM2s?oc=5",
+      "medio": "Minvivienda",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-12-11T16:04:14.000Z"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Gobierno entregará subsidios de arriendo y vivienda a familias afectadas por el terremoto - Minvivienda",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3NTUnI3OXpOR09YNnRaRzlQaDFBc3dlUjFUMjVWbFZyTkMtbUlhTlVEMkd2M3ZGLUdFdlRac1VVNS1nVWF0aWhkM0pJaTBCcEFGQUJuQWFoeXpZWXZfX3h4TmZyZXphTDVBZnlRMEtLMkhfdzVXQmJraFRFa00tV2dzUWc5VjkyNnE4MEtKdzBDUDhhMnZaQzU5MjZRa2QwdHRfS2EtY2d2cHVHeDlYUEhmWU16U0lSOGJaOWtGU1EwRnFvaU5VSktOYUV1QQ?oc=5",
+      "medio": "Minvivienda",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-11-20T08:00:00.000Z"
+    },
     {
       "tipo": "edificacion_danada",
       "titulo": "Arranca construcción de 92 casas para familias afectadas por el terremoto en Unión Panamericana y Quibdó estrena Basura Cero - Minvivienda",
@@ -51,8 +77,8 @@
     },
     {
       "tipo": "centro_salud_afectado",
-      "titulo": "Terremoto de 7.7 en Panamá dejó cerca de 30 heridos, daños en 188 escuelas, viviendas, hospitales y edificios colapsados | El Colombiano - El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmVqYzFfWGVra0hxNEVaQTY1cS01SEsySm1Pdk15WHZGaTQ5MG1FTVBLTTFNYVU5bG10WUhranFzTXlJYnJrY1VveHZDeXJqZkVTUWpXdGl3RUtxVlZZYVprSEdHRkdUcFZWa2o1bVVHWTR6UDJlTGlxVmxrZnhxcG0tN1ljWXdYTC1YQWd6RzBUMXRTS2tyQk54anRMYk1wVUYweF9pNXU2QXRULVI2bHYxNmw4Y0lLS2fSAb8BQVVfeXFMTThFYXNabE52dzFBY2tZMlpOVDZsV3Y5VndyMmhTSDZHNi1CT1FRXzlKVzIyZUx0WHFNdXZHdTlRalIzdDdSZXZmS3Z6YXFSMDhNbEUzdGlGYk1KamhfandMU2xQeW9FbU1BX2w0bXo3OTJydDJDMVZfazY2dkU2Y0FxTlVtQjRGczQ1N1FQeXdIU2xWMF9pYzAxeVh2WDYzQ2JJZlg3cDBWb0N1SHpzVG1leHRKTkpoRk9Rc1lhazA?oc=5",
+      "titulo": "Terremoto de 7.7 en Panamá dejó cerca de 30 heridos, daños en 188 escuelas, viviendas, hospitales y edificios colapsados - El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmVqYzFfWGVra0hxNEVaQTY1cS01SEsySm1Pdk15WHZGaTQ5MG1FTVBLTTFNYVU5bG10WUhranFzTXlJYnJrY1VveHZDeXJqZkVTUWpXdGl3RUtxVlZZYVprSEdHRkdUcFZWa2o1bVVHWTR6UDJlTGlxVmxrZnhxcG0tN1ljWXdYTC1YQWd6RzBUMXRTS2tyQk54anRMYk1wVUYweF9pNXU2QXRULVI2bHYxNmw4Y0lLS2c?oc=5",
       "medio": "El Colombiano",
       "tipo_fuente": "press",
       "publicado": "2026-10-10T07:00:00.000Z"
@@ -110,12 +136,30 @@
       "municipio": "Buenaventura"
     },
     {
+      "tipo": "centro_salud_afectado",
+      "titulo": "MinSalud pide $1,9 billones para reparar hospitales afectados por el terremoto - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUhZUGtCUlZFR1I1ZUVxZEx1aUpWeWZaSGo3eDkzdWNkOWZqeDh6NWxwdG13a1BLaTJBS3Z1SURaaXZFOEtOQ0pnb1dRRnB5SGpOSlhMdGJGM0xhc1lycVRjb0pJUTJpREpDbVU1QVRIdkJza0hjZHdRLW16UmE0QmNiRDJxTTRRaXpzdzFNZEVmZGdkdXpYdTFUdW9PWDk2T3ZyLVNZOEhHSnM1Y3FrN0hIZHR5S2lnRVNpamtR0gHYAUFVX3lxTE5IMkdyclZNWno3OE02OHN3X1NSdTJ4bEYxNnNhOEpHZno1cEdFekcycU53VEtOMTlWX01xeXlsaWJ4UkVzLTVUSFFrbV9GUXpjRVdpWW5IaFBSd0JQZGY0aWxqbHl3U2UtQnlyRGYxaUdsTnlfb2FiazZMZ0ZCaUUxOXdHVjNBZEVJcXZrZnJ6dkd4Ni1kbEdjendGN1pLdDV6TkVmYXdDdjdJajUtLUZEbUJnNUNqUWNWNjhVajBGOWlVNUxkS1pqb29lY3BOeWJzeW9jZTNxTg?oc=5",
+      "medio": "Infobae",
+      "tipo_fuente": "press",
+      "publicado": "2026-09-16T07:00:00.000Z"
+    },
+    {
       "tipo": "edificacion_colapsada",
       "titulo": "Un mes del terremoto en Colombia: el dilema del Quindío que no tuvo edificios colapsados, pero hay más de 74.000 damnificados - El Tiempo",
       "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbTJHSW5HZDB5RG5Hb1lXMjc2MWRkTUlRRUsyWXFIX1pLeDZ0bWp3MGJNMzlaUFFBVURNM05xVG5acU1GQmc5TTNYbW1QMl8yS3hjc19XWlJnOFJUZFV4NTRlQ19lUzMxOVowVnFOVEc4UDlKbEZoTHlNTzh5QVFnM094djFrSFMxODVVOXB0YmNYSHE2ZVpqYUhkT3U4akxwVFU2Q090aEtyMFFLUEJuQmNzWGdzcWZaRGttdVZES0F3c1hCLWE2dkZpc0d2Vjh3dy1aM0lqNGxSQnZzV1NBSG1SY2hVSzFWZFZzSjRxbTBSTmNmQjlKLTEySUxGX0Q0Q2gwY0RBdmxtb0RW0gGSAkFVX3lxTE9FUjZrTDJCVWxNbk0yLUVFSXFyaGdDdkJ6SUlfR0ItRGtBYWJIUXg4SzdRdkpsOU80bEtVQkdvQzhlVE9EellUaEhVejZIZC1laE5vMFpGOTdPQmxBZDBJVGlPbFdNSkpjRGpldU03ZEhaTDZmcnEydGRRNUw5V1VLS1pGQ3hXMDRoN1daVTZJMHhoVW1vWkhTV01tTjRmYnU3eEJtM0lTSElBM25Jd282QW9kTmNvVnpUYWl4YVR4ai0xaThNVVVsTU5HRjR5b3lTZlNFTHpTbVBXamhNQTk5OXhqOTNLbTk5aG9ERTVhc20yZ1QwblBzZFhSTzIzMUs3TGszd2s5V1V5LU5tVWx6WGc?oc=5",
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-09-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Cali comienza a demoler edificios afectados por el terremoto - DW.com",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEVxcDdTZXRmREpMZEVGb0RHVkZWZFFJQV9LZF9mZzJCMW5tcmJQeS1sNDVLbDFPZHlRSV8xUlYtN09xanBwZjFScXgzLUFjQU1PYnQ1VXBmNWpWcDhsZHJoUVBvNUhhNmFQQ1NZS3JaTTVrZXpYdnZQbmFvXzNJSjMzSUtvaWduQnRad3E5QlZLc1BVVktYZtIBmAFBVV95cUxOZzFwWkw2SE1TNWZBdU51d0ZmUmlPOWJocU1NRTdOT1hWVnp1cUFfM0RGa1BJXzBZemRIRjNDRVBJR19rQUcwcFIzajNacjZtb0x5TUt6bGpzUEJnc29zcm1CMTIyY1JCamhPeDBwXzBJZnVpandvUkt6Um5OV3Z1d05URGZkX0c4WGxOdnl5bjRfaEdjcVRxZg?oc=5",
+      "medio": "DW.com",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-09-08T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
     },
     {
       "tipo": "albergue",
@@ -172,14 +216,12 @@
       "buscar_en_mapa": "https://www.google.com/maps/search/?api=1&query=barrio%20Cuarto%20de%20Legua%2C%20Cali%2C%20Colombia"
     },
     {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Camacol señala primeros hallazgos sobre cómo habrían sido construidas las edificaciones que colapsaron en Cali tras el terremoto - Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSURNVU5hNEZVOElyVm1nMFZ6bHJqU2xpcjJxemF2aXBNM2dkakxaNVRCSk1Zb0RmZFRtZHNmODdlaFc4aVRzWnJNU0I2TEI4dUp1MHg4bzJwZWFJM2FQMnJUc1RESEM2NWVJNTc1al9jNDJjb01NVjExMFRxdmpyaGp5Qndxb1FHMWJNdFZRbXlMX0Nab2hlS1l1cVlHanpkODFBS2ZOTm40TzE4LUV3cTZSLUIzZkJmMzB5M2FKQ0t5TjZaeEp6OGt0cWFaUV9HS3RHWmpIQTdlVW0wVlZDR0pRZnlyYmNtWVk2VXVycUphR1d6dk5yVFppaUZJWVUxMVV6Tk1uS3FxcGp2TDdVRGc5cmrSAZoCQVVfeXFMTmtOOS1jVGVwOVhPaDBoRUY5dWNMQS12WVpvQkpOa1c5bEFLOU03aFJHRW9aaG9obGJGektuSkY1UFcxWXkwZklNQXo0MklRbmhCU1V0QUFaQkg5RXZzdEo2RWFCcHlhcEFoQ1c5eGFmQmtmMXZYLXlqZGZIVWpSemp2WVlWeld2Ti1ZSVZSTGh1X3ZkVTlfb0pCVUlJeldHN2kzSFJ5VEdKN18zVjVReEtySE5MdHZDdF9mRWZiUlFoV2dBT2Q3aHUyNmU5U253Tm1Fcm5xaUZ1WUZNcHpTaXJSV0VlZTlrcWlLSjhKX0NXU1FvSjlLYzI4S2UwZHZNcjhSQVlUSnIzSmdocTVtNHpWQ04xc0RTWEZR?oc=5",
-      "medio": "Revista Semana",
+      "tipo": "edificacion_danada",
+      "titulo": "Terremoto de 7,4 en Colombia deja más de 450.000 damnificados y casi 200.000 viviendas averiadas - La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXB2b3FhT0JrTTZfM0Y2XzYxZC1oS0FXV3hqeVV6QUp4SXM1VDNZd3dqeHVacEUwU3dMM0pQMmI5WVJIa2phTDFVdndJdVlkSnlwNGh0UGk3UDBXYVBoeE1DS2hpOE1sOUx4T2NyeGlobEZiMElmQTJWSUZoX21pLVFibTN0OW5ObElvaGhPT09BUXZNN2VSNF91ZXVBMmlkb2dZ0gGjAUFVX3lxTE5faE5VZFVpN3c3aVo4SDNVZ2JoRnVCajlxR2JPSWpjcVpQc050SEtLNTRxWGV3czBnYlBJbjBQUXM3aTcyTWIzZTBMWElDQktIM3FORFNLZm1MaXhoODdDZExHR0duQ0hJUGhYZTgwSVJvZXpfU294V3A2cndMNUFUOUF4bFJ1N01wTUpneVYzNFJjTTM3QnpoeV9tVlNqbkpjcDg?oc=5",
+      "medio": "La FM",
       "tipo_fuente": "press",
-      "publicado": "2026-08-31T07:00:00.000Z",
-      "pcode": "CO76001",
-      "municipio": "Cali"
+      "publicado": "2026-08-29T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_danada",
@@ -220,6 +262,24 @@
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-08-21T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "¿Cómo ayudar a los damnificados después del terremoto? Experto explica qué deben tener los albergues y qué donar - El País",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmNMLXdEQThGVjREeGc1UkNqeEV1NHBYdzJVMmtVeDdHMXIxU2k0NXlPR040em9Qd3VTQ1Y4eGtVRkYtRmRNdzZLMHFwVXBQWGlMSmJrTlBLU1RYdlRHUnRpZEZsMEF5STRVM0NnYTV0SVJnd2FKemhoaXo5amh6c0dxNC1yU0pTcC05Q1BISm9DVFhMLVQ1TDRqazhmNVpTay1QVktEaXNjbTdhY3FDa2FPcWdGZDA0c3dZdHlYN2FYSVNGUnBmM2RsQ2FKdlFKakp4VzlMekhQb2piQm1tWWMyMWRCQdIB6wFBVV95cUxQSWkxckZ6MkpWMTBFYUVMbERqOERyc2JVemVXem8wdlc3TkIxdUFCOUV2dFBWaWRJemhTaG5XbVVkMzNoazJjVU9XaFdWSVVlVDhoazVUXzNETGZpRXhtejBiaDZsbVU5WjNzY0VFNjduWEpOMHRnNTIyT0RUOUxkWEtyb2hFemxLYjN6elNJS25EVFNMUXJwSWxlZnhIOWxHQlp0QnZLbWxTNzduYXpuMmRUdjFoRHNRNVloNWtqLVhONVZqeFhpX2x6R0ZEWXVoOEQyVzM5MWJXU0gyNjRQMXNsNWRpbjZmaWVZ?oc=5",
+      "medio": "El País",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-21T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Éxodo de familias en Cali hacia albergues por el terremoto: 'Escapé de avalancha en Mocoa y de inundación con mis hijos; por el sismo lo perdí todo' - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU3NUNFBMOExZLWJ3UHp6TDNDdXg5Ni1xVDh0UGhyVkpiNVBNN3JWckNybVRPc1F4YjRmLWhpNHdGMEJxUzgtTjRaR2dXcmRfNHQwb2ZhUU4yMHo1ZmpULUk5ZWF1YzV2SmhKSzFWOS1zdGNadUZRaHRSdGd6REkxZlYzZE5ocEtpb0RPRmRDVkxqcTJXOGlZUlZJR3hkcDY5dGJ0ckdLb3piZVZISnBNZGh4VFlpalpHbVUxRWVQVVlKc18tNFRFMlpxamVaclhFS3pZVFVPR3Z5NF96SkE5SHM0UzZ4NFNENlFaa3o3Nm1CM3o4cWZaN1FYOWdGdGt5ZTZpUEhWN3p1SlJSSU9EdGhuMU5qOUhMNVQw0gGgAkFVX3lxTE5FVzV5VmtIM1VkTzJvdVZEMW5CMDV3YVh3Q0pwRlVIUWc2SGNOdmkwWmJpRUZBYktERDhublVsemJxaFRpV0NweU1ERFJ0NHUwR2JwZTIwbnpLaVowSEpINmxlemVoVWthd0p0akk3U2JxN2ZFMVhydnFwdThIeGpmVkVxcERMVVFWN3NldU1SSS1rNkpiSGM1MW1fYmlDS2hOMmtlbVlHbF9xVVMxWFQ1c3pqMGRLWllNdVZUSFlzczd2LWZvQkV5Rmh5N0MwdUQyYy1nV1RyMVFKSGhMRi04Z1hqdTlkSEZEX0U5RGVqVXFJZkVpX21IbDZMSFhmWkRlLWhTLWtyc24tOVVNSXZSTVZ3VXlpWHpIb0pOMzBmVQ?oc=5",
+      "medio": "El Tiempo",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-21T07:00:00.000Z",
+      "pcode": "CO86001",
+      "municipio": "Mocoa"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -322,6 +382,24 @@
       "publicado": "2026-08-16T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_danada",
+      "titulo": "Terremoto en Colombia deja 287 muertos y más de 150.000 viviendas afectadas, según nuevo balance - Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWktuT3ZMN3NsMlpQdFpVVTBwb0d0UWNzNFZYaFNock1nRElXQ2FZUjRTeVA3aVczOVluQ3J1cks2YVgwRkFnc1owRHNRZVhmenNzdDJjTGUzY3hBd09QbFpqeExSTU96T2hSdHZmNG5HVGxJbnR6d3BrNkl2RXVZOXIyM2xmbXYwRGxRMFdZTnBXdWl6SnF6NHpBVDVYMVXSAaQBQVVfeXFMUEk4UHJ3WHJKb1VOckV3dUowaTVOZ0l3THhaeDFyeUduWVFHZUpueGt1R2dVd0hoNGNwYUhLbTNzWkRTNUktTTM5cmpsUTRCdllqbGEyQVY3RGtCSnI2UVVuQkRMUjUtS3JXZTFScDQ4b0ZaVFU4RERwaldIWWFpMlNoSXRmdW50Y0VkbW43SHEtcDBLX0VLNTRKcUpIRTFzcFdtcjY?oc=5",
+      "medio": "Pulzo",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-16T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Familia sobrevivió al sismo en Cali y encontró refugio junto a sus mascotas - Kienyke",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnpfMHdLd3JPRDYtb3JIQ0FJUTNRcm5qVm43VkdzaVlsRklEaU5ONnMxSmpReUFXcVZuSzl0QVJtcEVpNGdSVVl3NTNWcTlMWkNPeUxyQV9vb0I5U3pITHZPZllKTW5MYWU0TGlTbEJfVnpmZEJsQk5zNjJYMkcwdi1yWEhVZWg1TkVCWEZwRHY?oc=5",
+      "medio": "Kienyke",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-16T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
       "tipo": "albergue",
       "titulo": "Urgente esta noche en Pereira: lluvia golpea albergues de familias afectadas por el terremoto - Pulzo",
       "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0RaYXpnSVA5ejdtRXUta09uT3oxLXozQmN2Z3owcWI5dS1pQzM5bWVQQW92MzVDVHVickhoOVh4R0UwNWd0QWI3bzJwTG14bHdWRGtmTjFYcm4xdFZvczZwMkdFZWJsVmVkTWtrcUJ2elVFZTlqOTc2VDJaUlhkVDBCdlB3ck9RV0ZiNDFFVWpJeW5YRWNuUWZWWVEyUWJkejJFLVRLdnFZUQ?oc=5",
@@ -336,16 +414,6 @@
       "titulo": "Roldanillo, Valle: más de 3.000 viviendas afectadas tras el terremoto y 12.000 damnificados - Blu Radio",
       "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1JJc1hlQndSSm1hXzlvbVBWMWJWSllMdl85QVJzM1RXZDNOckJhUXMybEZhb1M4aEZOcTNYWUlIMDRkNTZnLVk0VldiQkl5SVlMcV9EVVlRWmtOWmxVSXZGeVh0S2U4bG9DU0VEQ0lNMmljcU5vaE9KQzRUeHlmdmpfbkItbW1MVzFIYTBSTDBpQXJocHhVQ3E5OFpsVjV2NmNydVVmYnVKRHN6alZITW1vcWU1ZEUyZVc1LThINXZDWWptYVFab2N2Z3d5ZGtvV2pr0gHgAUFVX3lxTE4zNnpBTnV5dzROalBEbkN0bUpuMnRVU3ZvNHhvTGQ1ZnBWVEhZaW1tc0pKb1daakRmOXhXNU16UE5zelhkekJJOVBTRmtVMTdmeWpoelMzaFQ0Ump0SUJhdms4eGNMNkVUQkhBU2FCa0pzZmJRYnN4akhEZ3hfUmR6ZExqTFBvS3Nld3YtS0h3OXRELTJ1VlRtT0VDSHhaUXUzUVplRVJMamgtdHU0M2pMTDJXVko1QW8waV9VTnpsdlFRaXVnSkJoY3o5aExidkdBdG5WNGhWTXZiSUtTd1gx?oc=5",
       "medio": "Blu Radio",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-16T07:00:00.000Z",
-      "pcode": "CO76622",
-      "municipio": "Roldanillo"
-    },
-    {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Fuerte aguacero agravó el drama en Roldanillo, Valle del Cauca, tras el terremoto: viviendas se terminaron de desplomar - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNTZWNlhNb1c2WHg0OW9Sdm4wcEZFRVB1cWZfaWtzY3NmZkpBOF9HMXJLOGRTdmdQNkpqb05nZEo4ZDQ0N0x1VVMwYUl1QnBOdFVfb3NlbUQzSDdiMk5HQmZnUzdSSFRHNkQyRW1YbUhLOWtNTHBlaEJBaTlXMWg3ZmNiZUN5YkVTd2VvUlhVc0MtLXFsN2xYUzlVSnRLSW9TRHlWeTNoT2NBSlhMWENSOEVCVmh1bzNiTXNuc0NkMmEySWFqaW5JV3FMWUhMWkctUTNWNTJFTG10S2tCd21GNzNLN0NfQUVNM3ZxSkRDVlhSYWvSAY4CQVVfeXFMUGJIVDlhdklmekJ1WU1tMHRoSVE3S3RDN3J3WlluR21TVkJvYlJZWTFSZmVLUlhDVXgtX0tlYVJNanlvV3pfMFZtaHh5cndYOWJ4aHUwQ2VJVDJHeGtEc1FfUW1la1g5cEtrRzU4ZG5oSlh6MHEzTk11aXVhSWdManh5V1hMZGVYQlU0RENfVkZ2d2xZam1iQldKcWdQR2JZbGowUzFWUzJWQXdBb2x0eGJjSDdoRTJnLWMtVnZCWU9CQmVvY3hxU2oyR1hNUTU1aUJQcVFfMnliR2ZucVdlV3pJcDRKalgxM0hFZi1vektDNkNSRjBGMXgxd2Z0cE16U0RGS1l5OWs0cXIzNzR3?oc=5",
-      "medio": "Infobae",
       "tipo_fuente": "press",
       "publicado": "2026-08-16T07:00:00.000Z",
       "pcode": "CO76622",
@@ -400,9 +468,29 @@
       "municipio": "Cali"
     },
     {
-      "tipo": "edificacion_colapsada",
-      "titulo": "🔴Así colapsó la Notaría 20 de Cali\n\nEn video muestran el impresionante momento en que el edificio de cuatro pisos colapsó durante el terremoto del 10 de agosto.\n\nEl derrumbe ocurrió segundos después de una evacuación. Una mujer murió y varias personas resultaron heridas, mientras los organismos de emergencia continuaron las labores para localizar a posibles atrapados. - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZWtFS1NXM01WQmdPN2Y2eFdWSWdvVjdFR3EyZ3REaTdtRHJ2N2x4aXR6NDlCTm1RZTBRaVVIUmU5aXZVT1VOXzIxTERacTdNTGQ1YnpyVzV3RnNXODJDN1p1UjBSdk1sX2huTTJiSkZYWEF0SHlRdXlHVU9YRkhvRjB0dEtvejBfTUhJUFVoOW1VcWtzZ3Y5djdBU3lveG1PYnVQdVIyNVU3VFZaSk8xMVFaMzRNRklaSGFoUFJOSmhyXzgyT2pOWFQzaTZadWF2Z2RWdmxkdFRWaWpvbll2VE1uZHJWdXI0OFpEX3BDS2g?oc=5",
+      "tipo": "albergue",
+      "titulo": "Pereira actualiza albergues tras terremoto: dos están al límite - Revista Semana",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazI1OVlPU0YtcXhFTEh6TGtiTGt6ODR3MFA3eXlIQU5sNVg5Rl9oQk1NdWxvdS1xWlc3TWZ3TFBfV05iT0VRa2k3d3hVeW10bUZCWlY2Vng1MVNwUVFWYy16cHhqSHctTG9qSlI3bm9waEF6VE12aFBnQ2dfNzlKUEl3Z2hLd19TNmZTUm9mRkl5RkVBcHJ1MGU3ajQxeW9kTjFoNlZ4aXZiNXlBRzdlZUQtd2xUdnNfMDZwSDRYekRDQlVQc1d2a0xMZzNadHROWnE1SGFncHJpMW8?oc=5",
+      "medio": "Revista Semana",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-14T07:00:00.000Z",
+      "pcode": "CO66001",
+      "municipio": "Pereira"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Video | Jhonny Rivera convirtió su hotel en albergue tras el sismo - Canal 1 En vivo",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0h6ckFyVnVNVVdxTFd1TEdoOGg3N3FCMUJrZWRMZV9QYkZMZ1JLY0ZrTkRsZFd5Y0tRYXFRQnlYYzdJOVZGY3pEVy1QYWQyM3o0eUdWX2c1Ylp0ZzZyQVBEbmdpVnI3ZHd1MzRwYy1rYk1PSGJJbW5RR2ZkeDRQdUo2bGRoRWtHd2RHNzJ4UHdHMWVrVFNhSkpEMFMtczVGR3ZDelpPTzdURDdjTFZBctIBtgFBVV95cUxOVms5MGp1OVVNODFkdURBUXdvdmRQeEpka1ZtbVNjODNrWmYwTEtxT0p4R3A0ODUyOW8tSlozY1ZwdnZIUjVZSEpQQ00zdHRGQnFDdEZ6S2dfejZOZnI3TnpYa3lZQXlKbnNDcG5rY1BXYUJNYkNEUW8wU1o2eTEzOG10RlRxcmFjbkdxR2FhUnhFbVFjeTdNVENPRnpkQnB1UDVpamx3c0pRd19KaXZYcWw4TDhnQQ?oc=5",
+      "medio": "Canal 1 En vivo",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-14T07:00:00.000Z",
+      "pcode": "CO41615",
+      "municipio": "Rivera"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "#Noti90 La fundación Zoológico de Cali informó a la ciudadanía que tras el sismo del pasado 10 de agosto los animales e infraestructura no tuvieron afectaciones; además anunciaron que habilitarán sus instalaciones como centro de acopio en coordinación con la Alcaldía para apoyar a las familias afectadas. \n\nLas personas podrán llevar ayudas humanitarias tales como: agua, elementos de aseo y alimentos no perecederos, hasta hoy viernes 14 de agosto de 9:00 am a 1:00 pm. - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPX3NnV3FVdkxRaDcwbndZVWl6dlFrWFNTMnNYaHp1TV9URG5uN29sZEROZFBZYnE4UkIxUDFiQy1Oem10aUFOVGE5VnJhOS1xcTZzZFRYX3EzcG9PdlA3M0REY21IR21JTmhJTFJKT01nZklEd0x5Um5HT2ZDLTg2NHQtTXdVT1lOMDVrdzlCRTJzdXdQRUE5b2RiSFVtWVA2aUxYWEtQcFlkeWxTODdsbmpjcGZCWmhITXhHMTdOZmFramI4ZkNwZVVtMndCZ3d1cVVHbkdIdXJQR0FOWEUtcnB1V2Y4VnN4ZE5hNWNOUHpTRW80UEIxMjBKSkxHQQ?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-14T07:00:00.000Z",
@@ -438,6 +526,14 @@
       "municipio": "La Unión"
     },
     {
+      "tipo": "edificacion_danada",
+      "titulo": "Ladrilleras de Antioquia donará material de construcción para más de 200 viviendas en las zonas afectadas por el terremoto - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnRHWVpFWEMyUjZQOUFNZDRuVEFjcVlWTDBIWWxYMTBmcUpscWJjVVowQWlQVG13VHhUREJ0VVJjVV83SVlfYXk0N04zRlNZMkdLdHJIRHM3RVNialpSaEFlZnpZZS1QQW41czRnOVVJOG93bENFOTFHN3RQaVUwc2lOcWt2TnREMmRKMXQ3YTltSklsRkFEVVdaOTdDc1ctb1ZEM0wwcElhN1VrSUNqZ1drb1h4RmdsSjVVbHdJaVdZN056aUppTGFaa09GLWNsMUxFQW1jbzZ5NEY0blkzV2ZLUDBJZzQ0bDZGWXBaNTNLbmpzZVRKd0hYWdIBlgJBVV95cUxOVmNIY19xWnRaX1RfbXVackhOZ2pfaWk2ajdRdERjQUlwSkRlVzhka19hdjJRUmpaanNUY29sdnRvdG00eDJpWk1PSWVGVUxGQUJGa1NVX3BNbzgwblpudXV1blRiTkFYTUFpdkliZEI0YXdCdFBPQjhuOUxjUndDUzJobjR4QXd3aENQSkRXekZ2TXpmYXVwTUU1c2VqTXJ1cUxIWkp0X094Z2hrbDhsX1NrSDRGQTROWFF6cFJLMjE4M2MxT2EySVBVRlJjZzczOGIyd0R0TkRXeXlOYUNvLWhxM0JzTTVNbVVxYnJxY2U5QkZ3cFFtekFqVDFMa2xXZm1UZ2RuQjY4TkczODRKUTAycWZEZw?oc=5",
+      "medio": "Infobae",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-14T07:00:00.000Z"
+    },
+    {
       "tipo": "edificacion_colapsada",
       "titulo": "Consulte mapa de edificios colapsados o dañados por sismo en Colombia - El Nuevo Siglo",
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR081MmtEQ3R4RzhxdEl5VmFCUUhOOE1FSU1ZbDRQbHRvbGg1aTNRSmNVMFVTZUV5MTNJaUJ0aTI1LVhwcXdGX2h0Zjk0MjJXMGM3QWZuWW9rdm5RVFNzRm9BTWhYWXBjNTU2SkVrXzVOM1BzSUNkSzVfMXppMm42cE5heTRNX0xGc09fWGlCLVdZYnRsdlg5aWkxNFV3LWRmMUxPZXFPZFRVMVFK?oc=5",
@@ -451,6 +547,22 @@
       "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd2IzQTBDb29ackJNdllXZTVHMlc3LTl5S1g2T2l1bTIyMFM4blh0NUhrS1p4THRqeklqQmpZVlNtU1Q1WXlVZUl1QXZZejZUSVh5SVoyaWRpS2R2aml3Njk5ZDBFYTBCeEZhSTNvR3N5cUVkcDhDMDF3aEdSb0RFLVZQV0plelNKaDB1bU9PQThpNHQtQTAxZUVtSFNZU2JPajNtc3YwVGh4ZmN5M2Rmalo1Z2hiTFhpaFBtLXlTQzljdzJPcHUtQl9Mb3NYRGJCLWsyV1ZCVG4xUHlEMlV0MTIweXA4Qlk?oc=5",
       "medio": "CAMBIO Colombia",
       "tipo_fuente": "unverified",
+      "publicado": "2026-08-13T07:00:00.000Z"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "Corferias habilitó centro de acopio para ayudar a mascotas damnificadas por el sismo: así puede donar desde Bogotá - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORTR5TF9vVWVBalJ5V2ZWVW5LMDlZSGZiUU50ZTA3N0UtRUkxSnlNM01fRVVtTEd4TVBoN3ZoUC1VeDlsV3FpRzY3S2RrN0plSHNLcWFuZjZWMFcwVFN0eHBYQW5ZSlVMeGxjbHIzV1VUbVd2MnZweDNwbzVEN2J4TXRTSm5CM29KeW9OTmFRY1d3VnJHNEdRd1VGUXNvZXowbFZRRzZhOTRxWENXZFpDeDRUR3lTZnNxcHQ0QlRfRnN0aU9nXzg2WXVVVEFhSkxIUzBGQTN1Rk5wbGJrTGZ6MElwbmFtRGx3R1JhcXdIc9IBigJBVV95cUxQc3JPRWNYeEkxVWFlNkJ2STlBbnVudVhWVk12WFhJTDFCV2ctb1NVdDNIWFBWdElnZWxrMTRpT3VaZ2hBd0tlR3JUZFdSNFpBZWtDV3FuQnhhclcwMFE4Z21DdU41WklmNG1QVEwxRGRFNzQ4T3hXam5QSVRseFYyMG1xODdOUVF3bnNBOHN3LUtPd2t6ald4NkNvSnhoNXB5VGtzYjNzQzZvS3VQLTFXZ0Z2ekktNk82c2NfaFNhMjM4bXltdnlsSFZqaEYzeFRhcVBucVQxUHpwX19kS0FYcVNBMFZFa0kxS2gzVGROaGdURmdHU25yUndpT0FFQm5pRVVVV2Rqc29xUQ?oc=5",
+      "medio": "Infobae",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-13T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Terremoto en Colombia afecta a refugios de animales: ¿cómo ayudar a las fundaciones? - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGtEaXJUMHd0QVJ5RzlOaXg0R0l5Zi1WdmVrX2FacnRlQkpmWnZsSkRqU2hKR2VBWEZhR2FDNkRqZlRYdnNLOG5zcGVLaUdxMGdCTlpnU1gxbGVFM1FVLXdvQzZ6RFhpTXp4ZXlZTEpvX1h0azJZQWp4a2VkZWtQVVVManhwY3YwWlp5S1lZNFY0dTdfdEhEMXR3cGh0VXRrZTZ5dWxaM3dCQzRwVjJMZlVaR2VwZzlzNkVHM2wtN0ROaHVydnJz0gHMAUFVX3lxTE5CTTIxQTFUeVdTbFhCdmt6a1VyWWluNXZfalFqV2NSYUF0dGllZjZkM2ttSVhxTEZzeUhTdTZ5cWxXWldnbHZyQzV1N2E5RTAtQlpzUHFLQk9sZ2RXUndPdHJrLVRxUy1KVTEtWTVjSWZBYThiblhWNjFzQmZOT2huXzNEb2JzRlptdG0wdDZyUVhNbG05Ty1EVkg0bnBjbGU1UmNrX0t6NDFPLTNnYVRBcmFualh3TkJCWnRhbm41MjNLejh5ZWVuWE9JSw?oc=5",
+      "medio": "El Tiempo",
+      "tipo_fuente": "press",
       "publicado": "2026-08-13T07:00:00.000Z"
     },
     {
@@ -482,26 +594,20 @@
       "publicado": "2026-08-13T07:00:00.000Z"
     },
     {
-      "tipo": "albergue",
-      "titulo": "Gobierno anuncia albergues, energía y reconstrucción para Chocó tras el terremoto - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTAtRjhMZUo3RFM1S3gtUjN2X0I1cVgydjZpWkFXN1F2SlFibTd6RDNBTjZxZ21KeGZNMHp5WkJqYnZPU0dqRTJnNnktWU50a1djekVqdFhncU5mejlvSDdaSjJXbzJGLWl4RFNDanU4cDE5eS0wOTMtSzI3QjJxcFExUlZwQmJ1ZGdWNnE0WVRITUQzNW5LTTBCNGEwYzN3c3ZoNE03NHFrS2xMckNVOWlhcmk1cjI5Y2laa2NiZ3dfRFnSAd4BQVVfeXFMUE5QMWNMYUxQYkZ1WFNHOUNaWEtJYWJxd3BlSmViUC1oaUM3UkhyVlRrbXNyMEVFUGtITi15NC1jT0QxbGRNM01MSDQ3djFaUktGX3hHeXdXV2o3RWgwdWQ4V0wyVkMyX1IwaGlSQUFwU3FIY01SaXFxRzU0NHFaZXVWczYzWjFmNk9GNy1NdFZYWnBBd1lsbkpyMDU3anlpekxnOGVEbjNZRm1jMTFUZk9hTndxQVZNanJTSG5jOUN5d2ViTnZLa0RoUU5FQk10NElCTmxBRXpKLS1ON09n?oc=5",
-      "medio": "Infobae",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-13T07:00:00.000Z"
-    },
-    {
-      "tipo": "centro_acopio",
-      "titulo": "Corferias habilitó centro de acopio para ayudar a mascotas damnificadas por el sismo: así puede donar desde Bogotá - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORTR5TF9vVWVBalJ5V2ZWVW5LMDlZSGZiUU50ZTA3N0UtRUkxSnlNM01fRVVtTEd4TVBoN3ZoUC1VeDlsV3FpRzY3S2RrN0plSHNLcWFuZjZWMFcwVFN0eHBYQW5ZSlVMeGxjbHIzV1VUbVd2MnZweDNwbzVEN2J4TXRTSm5CM29KeW9OTmFRY1d3VnJHNEdRd1VGUXNvZXowbFZRRzZhOTRxWENXZFpDeDRUR3lTZnNxcHQ0QlRfRnN0aU9nXzg2WXVVVEFhSkxIUzBGQTN1Rk5wbGJrTGZ6MElwbmFtRGx3R1JhcXdIc9IBigJBVV95cUxQc3JPRWNYeEkxVWFlNkJ2STlBbnVudVhWVk12WFhJTDFCV2ctb1NVdDNIWFBWdElnZWxrMTRpT3VaZ2hBd0tlR3JUZFdSNFpBZWtDV3FuQnhhclcwMFE4Z21DdU41WklmNG1QVEwxRGRFNzQ4T3hXam5QSVRseFYyMG1xODdOUVF3bnNBOHN3LUtPd2t6ald4NkNvSnhoNXB5VGtzYjNzQzZvS3VQLTFXZ0Z2ekktNk82c2NfaFNhMjM4bXltdnlsSFZqaEYzeFRhcVBucVQxUHpwX19kS0FYcVNBMFZFa0kxS2gzVGROaGdURmdHU25yUndpT0FFQm5pRVVVV2Rqc29xUQ?oc=5",
-      "medio": "Infobae",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-13T07:00:00.000Z"
-    },
-    {
       "tipo": "edificacion_colapsada",
       "titulo": "Centenares de edificios se desplomaron y quedaron totalmente destruidos en Cali, la tercera ciudad más grande de Colombia tras el terremoto del pasado lunes.\n\nEl sismo es el más fuerte que ha vivido Colombia en la última década y dejó cerca de 200 muertos y miles de heridos.\n\nEn estas imágenes aéreas se ven los daños en las construcciones en Cali.\n\nEl sismo alcanzó una magnitud de 7,4. Tuvo una profundidad de 107 kilómetros y duró más de un minuto y medio.\n\n#Colombia #terremoto #Cali #BBCMundo - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUxvOHZXVTdZOENySE5pQTFoc0dDcklESDRuSDhNU2o1YXNtXzhnNnVwaFBsTGl0bmUtZHZuaTBZN0dNS05PMXRkcF9MazB2UXp5MFpwOUUzNU5WQVM3X3Q4d1J6SW1FRnZtZFJBTmRDWHRPa1hSMVJzWHdFRko5LUN3MmJXWXc5VnpXS255ZzFZRjRsUlFCS05XNEI5UElEYzd2Q0N6RlQ1WUtuUDMyNUlZWFgyQ1hQUkpmWXczeHJlUmRDQVJ3X3ZZakp0M2hfcWkxSE53ZGdfQQ?oc=5",
       "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-12T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "¿Por qué algunas edificaciones colapsaron y otras resistieron el sismo del 10 de agosto en Cali? - Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTG5XSi1kYnI5MW9iTThoczVaUjVNSEdQUm9oVlRKTnNOYTA0RWhmNzN4LVhDbG4zT0tHcDZkbXQ4bzlCYy1NXzZfWFlOdkpueDNMY0hlc0tvcTFKUHVWVnRSYzI4cDdwOXhvRG1LOGIzVUdpSDNDYVRpRVBxcjBBcDFzUGZVSmQ3eHRuYnhMQm5VSEtzdy1Tc29reDNjaXQ4Wm9GaGRza1FiZGxkS01kdUU2S0VuRWIxSHlKWUUzUnptVExpRnNUT9IBzgFBVV95cUxQZlVUakFqNERZSnZadktTNWloV3NKc2dRdjhfR3lzTDNZWUJDN3ljdnVkUHFMbjJGNHlfZEh5YXEweGFGaDdYM05ZMW1MeTFwSE4xeC1oWnVsUlBZTlRvTDhiN210c2RwR0J1SDAwOGRtRHByVmdOOGpfbjJUWm16NzExXzRUWVZHbWxVMmtSanB2WkRmbmU0VHloQnU2cUhmQWRHVEdzb0F5QTQxRXRDaFlaYk1fODRxRE9VWXRIZ0s5Ui1TZWFzRFVKNkNWZw?oc=5",
+      "medio": "Pulzo",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-12T07:00:00.000Z",
       "pcode": "CO76001",
@@ -518,21 +624,35 @@
       "municipio": "Cali"
     },
     {
-      "tipo": "edificacion_colapsada",
-      "titulo": "🇨🇴 Imágenes captadas con drones muestran la magnitud de la devastación en Pereira, Colombia, tras el potente terremoto de 7.4 que sacudió el occidente del país.\n\nEdificios colapsados, calles cubiertas de escombros y equipos de emergencia que continúan las labores de búsqueda y rescate en las zonas más afectadas. El sismo, con epicentro cerca de San José del Palmar, Chocó, también provocó daños en Cali y Manizales.\n\nEl terremoto deja hasta ahora 250 personas fallecidas y más de tres mil heridas, de acuerdo con Asocapitales. Las labores de rescate continúan en las zonas afectadas. El Servicio Geológico de Colombia lo calificó como el terremoto más fuerte registrado en el país en el siglo XXI.\n\n#MilenioInforma #MILENIONoticias #colombia #sismo #pereira - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNmsyem9CMUlzaDY0dHB1TFlNdXh3cmlvcWlvMjk0cDVXRUV1Z3I2ek1haGEtYU13RGVTWF9KRVlKZXRFdXVVZDd0SkFaN0YtbEZ6QndTb1BqTG9oV1dtVGNSOEJxQUlZTjZyMC1DYWJBV2dVWVVrdDIxRUJOWUNKM1ZpQnM1c3RSemR5OUtESXFSMVMwY2MxSU9kdl8zR1JlSzYtZmFUVWdqbzZLLUEyR182UzRpdWN3Qm5LTlhKaUtId1R2QTZMVTFiMEt1TU15dFlRVElYVFhqbUNERjNFME0ySHVob0RJNGc?oc=5",
-      "medio": "Facebook",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-12T07:00:00.000Z",
-      "pcode": "CO27660",
-      "municipio": "San José del Palmar"
+      "tipo": "edificacion_danada",
+      "titulo": "¿Qué significan las calcomanías verde, amarilla y roja en edificios afectados por el terremoto? - La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1NlYjBoMVJoQjZadXo1N212Si1Zalp4bGR4UndMSmxuaWZ5ZUxJRGpYRnRnc3dqc3NEZHd6c0NXUVdXVDU0SkZDXzlZaDlDUVFKRzVFWFNLX0JiU1Ruc0E0Z3lZOUxoQks1YjZDaktwcVBwTE05NGRJT1pySDdmWXZJT3YxMnRFaEJMN3JxWVZVZ25aRV9xZXkxQ2JCUThqbEUteW5UZmdDc0xfV2YxVG9ETWJUWmZWbkpKNtIBvAFBVV95cUxNUG9GTUlCZ0VydVBtTVhLdE5HMjN4RkVWYlF2UVFoaXJpemV0MWp3bWJJS0x3WUI4NDZ3eHUyZDdhY25Mb2ZpSGk4WFZTWUJ1d2ppeGR2eHM0MkJJZWNlS0U5enNwQjlqV0lScXM0VjdsRzBlY0E3Z1h2Vk9yLS0xVU5wLWhCOGQwTUplaGNLamRmbGY4NHJpWFBxVGJBcU13Mm5GLTNhbkg4X1A1SWkzQmp1S010RDUxQzg2OQ?oc=5",
+      "medio": "La FM",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Sale a la luz verdad detrás de video viral de supuesto edificio que colapsó por terremoto en Colombia: experto dio detalles - Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdTE2WDRsbGlkVm5vT29peHFteC1JTnA3R2xOWlNzWWUtcUR4XzZNM3BCWEZkb1NKaUk4VHpTeGk3R3hhak9PclBKTzA2WFNxalNfUm12RVV6WVUyYmhJY29OQnVWTWYtaGdZU0JRUVV4dzloU25DMktfVEQ2NkM0andQQVZvdnRuNjAyYXBqb0FUVXpPZWF6SGNzUWt4V08xSXdSQjU3SVhhNncxWjQybXU0Wkhiek9VbnVOcDUyQUFzTndpN19vMVQwS0M3VlZhNmhYdThmVFg4QzR1STZha3N6cTYtbHkwa3YwVWRxcGJncURRTUZOS1dENEJBcjAxeVNv?oc=5",
-      "medio": "Revista Semana",
+      "tipo": "centro_acopio",
+      "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
+      "medio": "Infobae",
       "tipo_fuente": "press",
+      "publicado": "2026-08-12T07:00:00.000Z"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "Este es el mapa completo de los centros de acopio habilitados en Colombia para ayudar a los damnificados del terremoto de magnitud 7,4 - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbHJwcUtOajQ3VmRtaFFKcVk2WmplUDdzU2gxXzVaSU9jdjFsa2Rrel9Nczh0TzlOSWt3OTBuU1lfUTlMVHVtRHhGUVNSTmJkbEI5d2FBQm5iSlJUa2R3dUQ1bS11MmFnak9CbTBWU05pdlItbGFMZ3pkdEY3ZnhieTNnSFNrbEdTZ3BhSjZlRS1SNkdrZDJOTnFONi0zaUdCbTlaWERGeWNpUnM3ZDB6bGtCbmlhdXBHT0JhaEtGUmlhMU4xMnRQQzJKek9wbHdlRzUyeGxDVnJEcGEwaWhsRmlWLWg1NWdwcHdZYzdwaFZQU195R3dWNlpLVmJ6NVFk0gGGAkFVX3lxTE45eGNsZUNIenY3RDR1T1BBaHUzbnlsQkhLVGtpV19vUDZlMzVtajRqaGstSkNzSndBRnEycFJMcTZFdXdzS0VTd1pQWnlLRi1qUEFjNXdOVVA0QU1PUHUwNExySzNDdENGRjRfZ0dYajBtSktkdTc0WVlVWmJsMjNTTUhjRVZQVzk0R0kxSFozT0R2MmRGSkZqWjVYNTJHNmdkeGxDQjJhUDlQd1g1QS1XYkg5ajdMMHJIZzMzTWdfRlRiMVZuellhTzVZWTFuOElaOTh2QlRSbTVNMEpGTzF4U1hUNUtMbjZzcGstcllabDlNdllKYUhCa0NsaGNfRTdKVjZCdFE?oc=5",
+      "medio": "El Tiempo",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-12T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Fotogalería: Damnificados, albergues y donaciones; Colombia sobrevive entre el apoyo - vanguardia.com.mx",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUg2NHh5bkw1OXdzc0VFTG9UX29OWWJFc3lrWEJpczZTdk5seFdSSFhMNURSWWJoZlJUT2p5VjNDV0d3UUdjanNIVFRGZGxwdThZY1AxbFp4NnhXY2puNGd1NVFXQm1hcEpMMkZBbUpmc2ctRDlHTWRhbVdUOUZ3YmFRNGl1eXdrcHNNWlA5bmZKMlFIQTNJZGtwbDkzUkg3UWNDazlBZG5BeXdELUhjV19tVkdoUTJPTnlVYXNvSUtUUlJCd2hhWDdiRXFYTDNja1hFY3JQeWY?oc=5",
+      "medio": "vanguardia.com.mx",
+      "tipo_fuente": "unverified",
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
@@ -544,6 +664,14 @@
       "publicado": "2026-08-12T07:00:00.000Z",
       "pcode": "CO66170",
       "municipio": "Dosquebradas"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Terremoto en Colombia: Van más de 1.000 heridos y 6.000 viviendas afectadas en el Valle - La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUkx3X3dtejZtODVmSDNRdlJXcGFDTU9LYTF5SEFmdDByUExRWnAyUFdaMlFOYlFOdXlhbEFSaGJxWWRLNzhsYzlYSVlPQzdvYnZjdnJmU2h2RFJOdFlVSUs4aXJBRU5tNXZyb21LTjVNSEJ1RTdRaFpreFFLTHRSVGpyYXlRQ053MmpBOUxWVk00ZFdRLVVmcmo2YmdFS0tGdkZzUWwtd1JSbTY5eTRhZzFpSnhqSWM5UWxBZEtaN0ZvZGpuWjJ0UnhhaFrSAcwBQVVfeXFMTjJZa3ZkR21VTVhCZnJ5MWZEcFZPbjhlUTgyR0JOcDdGa3lxVTJWdXJDcU1vX1dvWEE0VFRlN2I1YWlPempsR3Vvamo2anNnUTltN1EzY3ZGLWJFRlFLc1c3XzU5LWNmZ0lrYkRmbGFFVnNtODMxVFRUdGk4QjRGUW9Mb2FMQUZ5djgxQmdsNEFhWEVyZzlvZzRkeHZQb1ljSUtrZzUybEh1RHJyVm1yMFdzdlhqb3FFYlhNTElLa0tGMmZGNzVpdGNTd0x6?oc=5",
+      "medio": "La FM",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
       "tipo": "via_bloqueada",
@@ -564,6 +692,34 @@
       "publicado": "2026-08-11T07:00:00.000Z",
       "pcode": "CO17001",
       "municipio": "Manizales"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Alcaldía de Cali habilita puntos de acopio y albergues temporales para afectados por el reciente terremoto - Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUxyTGItNFRLbWJzRkFQdGNMX09Wek43bVRnaU9DZUtGVDc3MmxaakYzcmRaR2o5TTgzVzJENmw1ZmUwWHVHaXVYYnVHdDhaN3BSMkQ4QzBaalU4N1NDbzR2c3R6Y1gxTXNEYWlLcy1kQnotVlBlLUpoYUQxMWxsZnJ0R3pzZTVkVjhPWFpRMW9pb0J6NHpGX3dhNnhLNldpOGpYSl95RFF3RUJEdm9uVk5yYlE0c21YWS0zTTdpcGRSeGducDRn0gHMAUFVX3lxTE1jZW96TC1obDRjUmoxcEZMQXdWdjdGOWQ2akpGVEcwcnZtWXdvUXVpZTRDM3NBWTQ3VV83LWJhVW9WUnBXSjhDTjl3Z1RWUW5rM2FicW05VzFRSG5STzd1dlZTV1Yxb0p3cUhjVjhTb3lxT3lQUktvNWZmZXZuZkxJb3VfWmQtMzJvWUVoR2JYcGxXWS01aHhwRC16eUFSZDFrdjNXelluZGktdXlBZWlMWC1ncW5sS1pGNl9yTE92VElaalhUbDlGR0tIZg?oc=5",
+      "medio": "Pulzo",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-11T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Dónde están los albergues para los afectados por el terremoto en Cali: puntos habilitados y direcciones - Demócrata",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzRwaVcxZWtobHhxc1lGTWY2ODhqQ0VNemgwSTAzTmxhejIzNGp6dUpjVS13T0dLa1NBdU95VC1PSWtVa3dWaVd0Y2hIN2QzOGNCcDk0WlpTc3FiZjhMOHlnRk9KVGcxVUxOYzJrLXBHUDRoZkZMMVcwb1ZGenRKZDJSemdxaTNMamxPTk5UMmJ4VXk5a2V0d25RU0xHNDViVFlPLXNaelJnRUZMbVBrTWhYUkdRdUdVRC1EcTBLaXljQdIBxwFBVV95cUxPQk9meHhlTFJPbGJDclFNakllQ1piUEx2Zk5XRTZiVGNDLXVRYTdJN1ktUUI5eGlkT2lHWGxydkZMbFBhaVR3NUN1NmllUVJCeFZNblEzV2lKRXhUMkRkOVpqOUMxaEE4OE1PWnNoTnQyOFE3c1F6M0MtUElvXzdLNjZHTFlxTUFxWXhTamZNVkJPcy1kZVlJc2lBVVltQ3dERURjWjNSRjdFdElvbXBfaXNFZHh0T2RXOFAxd1Qwdnd0SG5ZR0RR?oc=5",
+      "medio": "Demócrata",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-11T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "Abren centro de acopio por sismo en Colombia - MVS Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkc2U19EbFBhcXNLVEhQcThWbjU4UmkwOGdEUGdONDBMRURFQXRZcWhWV2I3d2FLWkNzY2FVQ255QkhFN1ctckxDX292d3V3enNzRWJXbW5fS0RWNUdvbU5IWHUtOHREUm1QY1l0SVljanE0QXQ4Wm5oemloWFFSZ2RwQTQzVWRZSmdCNmIxMEFZZkF6RkV2Z3FMdXM5bzBuZEYw?oc=5",
+      "medio": "MVS Noticias",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-11T07:00:00.000Z"
     },
     {
       "tipo": "centro_acopio",
@@ -615,11 +771,13 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🚨 Terremoto en Colombia: el preciso instante en que edificio multifamilia colapsa [VIDEO] - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHdqejhxNUdNMDg1WGt4NFhXNjhwTGdUeWUtMFVMQ0EyRHgyWjdvWVJXVVJmc0NhbFg4VEtyNlgxc2t6MnBUa3ZmWjR5S19XeFBCa0hGV2FxdGVqWkdjbjRubGZaamtSYWlsUy1GSHJnaVlJUm5RNklPY0w5RjhSTDRMUThmTGhZVFlfY1pRNW5rVW9BZENQVVhIYmFqRUY3U0ZzWjNTdkdzSlZtLXdwaDVOYm5lOTRPdXJlLXB4WHdzVk5Ba21XOUJKSnVOVlVmRGxlY3ZuNUo2Q3BR?oc=5",
+      "titulo": "Las fotos más impactantes del terremoto de magnitud 7,4 que sacudió a Colombia\n\nEl sismo, con epicentro en Chocó, dejó edificios colapsados, fachadas desprendidas y calles cubiertas de escombros en ciudades como Cali, Manizales y Pereira https://infob.ae/4bCaTTw - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZDdtcTJmTUhxSUkzTHhfNGRWT1JaYm1GemxsUWpRZklCbFRnMkVia2liU0xRYU12aTluTm5lcGlYTHBuNm5Zem1zb01mYW9FRFhPSTNvSERuYzRIZDdCRm1nbl91UHNpQXYtQTkyNUFZWnRGQkdVN3J1MFhfajB4THdvSE5oRWNFa2p5OER5aGowNU42YmkyM3g4NEYyekgwMlZXR3MzYkYwRGpxV1NISGZYeGJ6VFF2ZkEwanNXeUdWZ3RJZUhWeC00MGNZc3Z3blZVZzVqLVIyX2tQcTcta1JEX28zM250UlVN?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
-      "publicado": "2026-08-10T07:00:00.000Z"
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO17001",
+      "municipio": "Manizales"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -631,18 +789,24 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "Las fotos más impactantes del terremoto de magnitud 7,4 que sacudió a Colombia\n\nEl sismo, con epicentro en Chocó, dejó edificios colapsados, fachadas desprendidas y calles cubiertas de escombros en ciudades como Cali, Manizales y Pereira https://infob.ae/4bCaTTw - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZDdtcTJmTUhxSUkzTHhfNGRWT1JaYm1GemxsUWpRZklCbFRnMkVia2liU0xRYU12aTluTm5lcGlYTHBuNm5Zem1zb01mYW9FRFhPSTNvSERuYzRIZDdCRm1nbl91UHNpQXYtQTkyNUFZWnRGQkdVN3J1MFhfajB4THdvSE5oRWNFa2p5OER5aGowNU42YmkyM3g4NEYyekgwMlZXR3MzYkYwRGpxV1NISGZYeGJ6VFF2ZkEwanNXeUdWZ3RJZUhWeC00MGNZc3Z3blZVZzVqLVIyX2tQcTcta1JEX28zM250UlVN?oc=5",
+      "titulo": "🔴 #AlMomento | Suman 111 fallecidos en Colombia tras el sismo de magnitud 7.4; van 87 heridos, 1500 casas afectadas, 37 destruídas y 61 edificios colapsados, actualiza el presidente De la Espriella\n\n📺 La información con Carlos Zúñiga en #MILENIODelMediodía - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUg1am1hOGJpb3VwYkZ0TnR1M0JXd0FZdWlGc0daLUE0d1pHeGxxamFQSG9kTUpXLUFHWlJEaXlnNkZvUHNXaFFLX3NJWVk4dm1nV2RpUElEeExFUVpEaURlWXVxbXpKTWlRWF91Tll1WENKckpLZ2V2cElTV2xkMF80UzR6YzVEQlBoQUVFc25GRWI0TnBNdGNwNWVMLWRXSTlBdHpneWtrbHRvMU1BVGkwTFFxRVJ3dWd4eW5pX3gwTUlCOU5NTXdhaE9na1R5ckhsOEY3VVpIN1U?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
-      "publicado": "2026-08-10T07:00:00.000Z",
-      "pcode": "CO17001",
-      "municipio": "Manizales"
+      "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🔴 #AlMomento | Suman 111 fallecidos en Colombia tras el sismo de magnitud 7.4; van 87 heridos, 1500 casas afectadas, 37 destruídas y 61 edificios colapsados, actualiza el presidente De la Espriella\n\n📺 La información con Carlos Zúñiga en #MILENIODelMediodía - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUg1am1hOGJpb3VwYkZ0TnR1M0JXd0FZdWlGc0daLUE0d1pHeGxxamFQSG9kTUpXLUFHWlJEaXlnNkZvUHNXaFFLX3NJWVk4dm1nV2RpUElEeExFUVpEaURlWXVxbXpKTWlRWF91Tll1WENKckpLZ2V2cElTV2xkMF80UzR6YzVEQlBoQUVFc25GRWI0TnBNdGNwNWVMLWRXSTlBdHpneWtrbHRvMU1BVGkwTFFxRVJ3dWd4eW5pX3gwTUlCOU5NTXdhaE9na1R5ckhsOEY3VVpIN1U?oc=5",
+      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
+      "medio": "LatinUS",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXlRX0ZRR0tnZy1DM3Fza1ZmNmNvZVVFMnJsV3dhUmg0SzA5bnJoZ3pOVzBQVFVNWFRDNHJGcmZhYWhONV9yekJ6UXpBcDdWUHlxRk8zTkJyVDhsVlNkOGlfVFllZzVfQTlDX3VFQnBDNUJiZEhhNkVTTUJSWlVLTXB1M281WXhFNklmZHQ4MURsVEo0S1R2LXRKdkxScC1IaFAwSXo3eFRHeXJ5R2ZObFlRdHBkbjVla3VCeDFXMFdZWnN6MmE0bUdYbXVteUJ2dUZoUUNNZGFpR0NVRWxKdkdJZXQ1LUdURXZqd0dDaw?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
@@ -657,16 +821,16 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXlRX0ZRR0tnZy1DM3Fza1ZmNmNvZVVFMnJsV3dhUmg0SzA5bnJoZ3pOVzBQVFVNWFRDNHJGcmZhYWhONV9yekJ6UXpBcDdWUHlxRk8zTkJyVDhsVlNkOGlfVFllZzVfQTlDX3VFQnBDNUJiZEhhNkVTTUJSWlVLTXB1M281WXhFNklmZHQ4MURsVEo0S1R2LXRKdkxScC1IaFAwSXo3eFRHeXJ5R2ZObFlRdHBkbjVla3VCeDFXMFdZWnN6MmE0bUdYbXVteUJ2dUZoUUNNZGFpR0NVRWxKdkdJZXQ1LUdURXZqd0dDaw?oc=5",
+      "titulo": "🇨🇴🔴 El desastre en Colombia: Un potente terremoto sacudió hoy al país con un conteo preliminar de 132 muertos, 570 heridos y miles de edificios colapsados. Las labores de rescate ya se realizan contrarreloj.\n\n📺 #MILENIO21h con Elisa Alanís - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd3FQbll5am9ZaDJuTnB2N1BLVk1QSUFPOWRPQU04dUtxVWp5d3QtVWt0ZWNIbDJ2bFIwcVBGREZVUHZKaDJKbzV0enotZTYtX2F0SnFtb2R2a3dCMHNwU3ltdGNsRWpRTDRyblJVc1NyaWxHUmE3ODZoSDdUZEluUnRKMlIyTmdBMFVhT2t0djlSY3dhRFJJSW9JbHhSUWxSUGFPc3NzZmE1NHVZVjhJUzR2bWpvYjE3UXZGUjNzbGFlUmMzc010ZnVDUW9uNXViRzhrRkpZLS1vVGRtdkRXUDRZeTIxWTVt?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🇨🇴🔴 El desastre en Colombia: Un potente terremoto sacudió hoy al país con un conteo preliminar de 132 muertos, 570 heridos y miles de edificios colapsados. Las labores de rescate ya se realizan contrarreloj.\n\n📺 #MILENIO21h con Elisa Alanís - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd3FQbll5am9ZaDJuTnB2N1BLVk1QSUFPOWRPQU04dUtxVWp5d3QtVWt0ZWNIbDJ2bFIwcVBGREZVUHZKaDJKbzV0enotZTYtX2F0SnFtb2R2a3dCMHNwU3ltdGNsRWpRTDRyblJVc1NyaWxHUmE3ODZoSDdUZEluUnRKMlIyTmdBMFVhT2t0djlSY3dhRFJJSW9JbHhSUWxSUGFPc3NzZmE1NHVZVjhJUzR2bWpvYjE3UXZGUjNzbGFlUmMzc010ZnVDUW9uNXViRzhrRkpZLS1vVGRtdkRXUDRZeTIxWTVt?oc=5",
+      "titulo": "🚨 Terremoto en Colombia: el preciso instante en que edificio multifamilia colapsa [VIDEO] - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHdqejhxNUdNMDg1WGt4NFhXNjhwTGdUeWUtMFVMQ0EyRHgyWjdvWVJXVVJmc0NhbFg4VEtyNlgxc2t6MnBUa3ZmWjR5S19XeFBCa0hGV2FxdGVqWkdjbjRubGZaamtSYWlsUy1GSHJnaVlJUm5RNklPY0w5RjhSTDRMUThmTGhZVFlfY1pRNW5rVW9BZENQVVhIYmFqRUY3U0ZzWjNTdkdzSlZtLXdwaDVOYm5lOTRPdXJlLXB4WHdzVk5Ba21XOUJKSnVOVlVmRGxlY3ZuNUo2Q3BR?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
@@ -680,11 +844,63 @@
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
-      "medio": "LatinUS",
+      "tipo": "centro_acopio",
+      "titulo": "Ciudades capitales activan centros de acopio para apoyar a las víctimas del terremoto de magnitud 7,4 en Colombia - Asocapitales",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONk1oTTBndk96eE5oSHBHbVpXaFNTcks3blE3Qmh6WHc3YnFSanROZ29DZmJaWW9IOF9USXhVUmNnTzNmQmowUkltbEk5ZVl1aWRyczVmVkpOcTlwS1VvYmdaOGtONEgyY003aS03d1pWX1J0LW1PX20wOHk4SEo5VVpsdkhuNzQzc0F4dm9Da1NKSU1wLWJGdGp6V1dSVmVvaVRKNVdKaWFzYWV1XzVZeDZfTTE1QUlEMkUwZ2tBSXVTNkE?oc=5",
+      "medio": "Asocapitales",
       "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "Dónde donar tras el terremoto en Colombia: puntos de acopio en las ciudades principales - CAMBIO Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOXcxWUpRM2QzUUVCaHV0YkNPZjlWaUk5cE1vTXgtN3RNZkZBb013U3h4RDlWQkZNcFBUR096OG04VnhhVldiMDNnT3B1d3ZvbUFNblVTOVplcUZ5aTVVSElNVUZBUW9tcG5uR2JCU3VTTUR5OGFCclVKMm41SU1nYW9oTGs1Q1JhaFZ4bjN3Y1F6cnN6WGFUbHZRem1ORUlfQlp5TTgyNm1WTTk3NHhtdUFXRHBvcTJyU3lTSWU0N29mVWlfSHg4QkhSNUNhc2JoLXg5blVMWkl3Q29HTjA0aWxXNDNWY0c3R281RHJXT3dsalU4b2RzSVc2UzhJMG8wT0s0Uw?oc=5",
+      "medio": "CAMBIO Colombia",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Cali: estos son los centros de acopio y albergues habilitados tras el terremoto de 7,4 en Colombia; conoce qué ayudas se necesitan - Newsroom RCN Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHNkTWxEeEZNd25IenF5QnB6WDJzYXc4cDFFdTM4dHFjUGN6NUNzMURXNVIyYWdDQ2E4WVhGTkR6SWJ2blhqUHdIZjVoWjV4TkR0UWhOYllTYWRQVmxpcC15RkU2d2VZSnhYLWtYQ0ZNWVVIVkVEOExIR1NiODhINE5YYUo4dFQzSklEX2Q3cTdab2lHM2I2LUhKcTdzMUozQnc4bDlXQThOWkJpLVZvaHlvTHdsOGphbGl2UTNSZVVZbHpCU1J5M2xydkpaSFgxM1didGF1MXlieVJoaGlEUFYzWmc0bEVxM21FbGdJTDdvQi1pb0lzdGZKdw?oc=5",
+      "medio": "Newsroom RCN Radio",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Sismo deja 111 muertos y 1.575 viviendas afectadas: así puede ayudar - Forbes Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWx1OHoxbzFLZk05M3B5V3JUUkFseURaSkJ4a3h5bk9DTUswclF5VEh1U0ZPOGtYSVlESjFjVE5HcmF1dGsyanBVRDJnMElMNm4yRkJGajc1VmE2bDNINWVwMDlzS0w1ejJtODdKaGN6WTdhQmdiRzN1Qk9jY1R4TlM4amMzMGM5cmhEVmVJM1YzWkxUaFpVVmV1bnJPcVotYzNYa0NqNkY0QlhN?oc=5",
+      "medio": "Forbes Colombia",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "Centros de acopio en Colombia: dónde llevar ayudas para los afectados por el terremoto - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOGtxQVZ5dU8yVVBKSU5sTDdHcnIxVThvLVphQ19pbHZ1eHRHcGlsWGVRZ01BLVl0aXhOTDgtODQ2X01SdGloZjh0U1hwWHVIZUptZkZKd3ZxbEFOY09mcnVJcFotSXRuUVluY05PYUtUMWdtWnowc2EwUGJUV2tGR2syeDkxNzFUUHlYUmYxZ3BHeElJaWEwWlJPeVdNblIyUTBQR0hydTdRX2pvaVpzSGpuM1E0c0ZTcnZIQ0k1UWEzeFdIenRXVVVBVUIyM3VXdjFwVTFxdW52cWROWnhMYlVGMDktNTlEb1N30gGGAkFVX3lxTFBfVERFSGxKS0JYcHp6UkktN1ctYlZjYVdEM1BYTDREcmZRS3I4b2xsMkZzTURmV1AtM0o0RGh2RHVqNXRsemRjUkxFa0o1aVdIcEJiLVhFUHFyN0V5S041cEdfQkVmZVdIeE5NSUY2eTZhUXliVDNQV2YyZHRGSkVlZW5sTWprbTA0cDJHdkx5cDB5MWtjaXhMQnowNk9kc3N5NndZR2d4M2tlczE0UDBHWWFHRnhYYkdJMXdqZGJvSFZwSWlnN2xhYWtLb1BxcGdUUWhPUi1WM1FxZ2ZHeVE1Z2JocGMzTk95QWRWeUp6eDJwVE9iaVl4WVoyODY2UjRYUXRaTkE?oc=5",
+      "medio": "Infobae",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Alcaldía de Manizales solicitó no llevar temporalmente alimentos a los albergues de damnificados tras sismo - La Patria",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFFZRlRjOU5reHpHbmZiY1lCN1hRS01wYmxjMklTVFJ2a05WNjdoMFp4RE9FS2Z5VFg2UUZOeFhRQXZlc1pSejFtNzVXZUJodFJTZmtrNE1PWkJNc3hfalB4Q2FWNjFwd09UVXdQeFpWZlNUcmhYUE83M3UtUEs3RExEdFJJaS1FOTNDeEs3T0RVSlhMdW95LXRKQXg0TTN5QURzaEVHWlFPOXJrR0VjSlBiYXlDNlk?oc=5",
+      "medio": "La Patria",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO17001",
+      "municipio": "Manizales"
+    },
+    {
+      "tipo": "centro_acopio",
+      "titulo": "¿Cómo puede ayudar a las víctimas del terremoto en Colombia? activaron varios centros de acopio en el país - Publimetro Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTTNPVE5JUlV1cHp1di0xVnVrU242UzhFZExvUVVoZnBGS09HV0tWLWdoRUJKV3VzdzVKQmNINmhrdzNkclFMVDBGMFZRTHphR0hXcFc0Y2FmMnA0bW5LdjNUU3BreV85ZDA3OWFSTGRvTXlPM0FNVkJ4SEF0VlFoMjN5S2liNzBJblBka1VYOFl4VEJKYk1ldXNxVUhPSllrb1VpaGx1djFReEhnOGlwR0tSUFktZnhrOFQ1SkJQWFBBd0dXWWxEbV9ERm54Q3ZBQXpocEUyTkVCU2swbWRqRWZRVQ?oc=5",
+      "medio": "Publimetro Colombia",
+      "tipo_fuente": "press",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
@@ -738,6 +954,14 @@
       "medio": "Ministerio de Desarrollo Humano",
       "tipo_fuente": "unverified",
       "publicado": "2025-10-26T04:40:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Habilitan diferentes albergues en las áreas más afectadas por los sismos registrados - Guatemala.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJoZDFMUzBGRWxSbkY1N0FvdkI5NTVfNGt6d2VFWXhwaXJ4eWp6VWpFTExGdHFoN1l3bGxhYlBVSFg0RHRKMmVNTFJaZTkteWdrN0NFYkctenZGcTU5ZGRkWVNpaVhwUWFPYTVuUzNvTERMMzR6b0ZsYmJxRGxia2NqMU5IYm9pY3lYdWNmTUFtT3JkRS1MbzNVZ2RDX3oxWVQwVWNoQXZ3MVU?oc=5",
+      "medio": "Guatemala.com",
+      "tipo_fuente": "unverified",
+      "publicado": "2025-07-09T07:00:00.000Z"
     }
   ]
 }
