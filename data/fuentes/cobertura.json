@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-18T07:44:26.743Z",
+  "generado": "2026-12-18T14:33:32.774Z",
   "umbral_mmi": 6,
   "nota": "Qué medios han publicado sobre cada municipio golpeado, contado a partir de las notas recogidas. Un municipio con cero notas NO es un municipio sin daños: es uno del que no tenemos información. No es una medida de daño ni un orden de prioridad.",
   "resumen": {
-    "municipios_considerados": 155,
-    "con_notas": 44,
-    "sin_notas": 111,
-    "poblacion_sin_notas": 3306546,
-    "medios_distintos": 94
+    "municipios_considerados": 154,
+    "con_notas": 40,
+    "sin_notas": 114,
+    "poblacion_sin_notas": 3450980,
+    "medios_distintos": 91
   },
   "municipios": [
     {
@@ -132,7 +132,7 @@
       "departamento": "Risaralda",
       "mmi": 8.2,
       "poblacion": 500806,
-      "notas": 79,
+      "notas": 77,
       "ultima": "2026-12-18T07:19:00.000Z",
       "medios": [
         {
@@ -141,14 +141,14 @@
           "ultima": "2026-12-17T11:47:54.000Z"
         },
         {
-          "nombre": "El Colombiano",
-          "notas": 8,
-          "ultima": "2026-12-14T19:50:34.000Z"
-        },
-        {
           "nombre": "El Tiempo",
           "notas": 8,
           "ultima": "2026-11-10T08:00:00.000Z"
+        },
+        {
+          "nombre": "El Colombiano",
+          "notas": 7,
+          "ultima": "2026-12-14T19:50:34.000Z"
         },
         {
           "nombre": "El Diario (Pereira)",
@@ -224,11 +224,6 @@
           "nombre": "Noticias RCN",
           "notas": 1,
           "ultima": "2026-12-15T02:06:32.000Z"
-        },
-        {
-          "nombre": "El Quindiano",
-          "notas": 1,
-          "ultima": "2026-12-14T04:08:55.000Z"
         },
         {
           "nombre": "HSB Noticias",
@@ -337,7 +332,7 @@
           "ultima": "2026-08-15T07:00:00.000Z"
         },
         {
-          "nombre": "hoy diario del magdalena",
+          "nombre": "La FM",
           "notas": 1,
           "ultima": "2026-08-15T07:00:00.000Z"
         },
@@ -369,13 +364,13 @@
       "departamento": "Chocó",
       "mmi": 7.9,
       "poblacion": 5167,
-      "notas": 20,
+      "notas": 21,
       "ultima": "2026-11-10T12:26:37.000Z",
       "medios": [
         {
           "nombre": "Facebook",
-          "notas": 5,
-          "ultima": "2026-08-10T07:00:00.000Z"
+          "notas": 6,
+          "ultima": "2026-08-12T07:00:00.000Z"
         },
         {
           "nombre": "Caracol Radio",
@@ -583,7 +578,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.8,
       "poblacion": 38029,
-      "notas": 26,
+      "notas": 27,
       "ultima": "2026-12-15T16:55:56.000Z",
       "medios": [
         {
@@ -602,6 +597,11 @@
           "ultima": "2026-11-11T08:00:00.000Z"
         },
         {
+          "nombre": "El Norte Hoy",
+          "notas": 2,
+          "ultima": "2026-11-22T08:00:00.000Z"
+        },
+        {
           "nombre": "Facebook",
           "notas": 2,
           "ultima": "2026-09-17T07:00:00.000Z"
@@ -615,11 +615,6 @@
           "nombre": "Gobernación del valle",
           "notas": 2,
           "ultima": "2026-08-13T07:00:00.000Z"
-        },
-        {
-          "nombre": "El Norte Hoy",
-          "notas": 1,
-          "ultima": "2026-11-22T08:00:00.000Z"
         },
         {
           "nombre": "Canal 1 En vivo",
@@ -796,15 +791,8 @@
       "departamento": "Risaralda",
       "mmi": 7.7,
       "poblacion": 83317,
-      "notas": 1,
-      "ultima": "2026-12-15T11:06:20.000Z",
-      "medios": [
-        {
-          "nombre": "El Diario (Pereira)",
-          "notas": 1,
-          "ultima": "2026-12-15T11:06:20.000Z"
-        }
-      ]
+      "notas": 0,
+      "medios": []
     },
     {
       "pcode": "CO66687",
@@ -1108,13 +1096,18 @@
       "departamento": "Caldas",
       "mmi": 7.4,
       "poblacion": 469600,
-      "notas": 11,
-      "ultima": "2026-09-03T07:00:00.000Z",
+      "notas": 12,
+      "ultima": "2026-10-18T07:00:00.000Z",
       "medios": [
         {
           "nombre": "Facebook",
           "notas": 5,
           "ultima": "2026-08-11T07:00:00.000Z"
+        },
+        {
+          "nombre": "BC Noticias Manizales",
+          "notas": 2,
+          "ultima": "2026-10-18T07:00:00.000Z"
         },
         {
           "nombre": "Caracol Radio",
@@ -1125,11 +1118,6 @@
           "nombre": "ReliefWeb",
           "notas": 1,
           "ultima": "2026-09-03T07:00:00.000Z"
-        },
-        {
-          "nombre": "BC Noticias Manizales",
-          "notas": 1,
-          "ultima": "2026-08-24T07:00:00.000Z"
         },
         {
           "nombre": "La Patria",
@@ -1167,15 +1155,8 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.4,
       "poblacion": 42483,
-      "notas": 1,
-      "ultima": "2026-08-14T07:00:00.000Z",
-      "medios": [
-        {
-          "nombre": "El Norte Hoy",
-          "notas": 1,
-          "ultima": "2026-08-14T07:00:00.000Z"
-        }
-      ]
+      "notas": 0,
+      "medios": []
     },
     {
       "pcode": "CO76036",
@@ -1322,7 +1303,7 @@
       "medios": [
         {
           "nombre": "Facebook",
-          "notas": 8,
+          "notas": 7,
           "ultima": "2026-11-13T08:00:00.000Z"
         },
         {
@@ -1344,6 +1325,11 @@
           "nombre": "EL PAÍS",
           "notas": 3,
           "ultima": "2026-08-24T07:00:00.000Z"
+        },
+        {
+          "nombre": "HolaNews",
+          "notas": 2,
+          "ultima": "2026-12-10T01:17:11.000Z"
         },
         {
           "nombre": "Infobae",
@@ -1379,11 +1365,6 @@
           "nombre": "Minvivienda",
           "notas": 1,
           "ultima": "2026-11-19T08:00:00.000Z"
-        },
-        {
-          "nombre": "HolaNews",
-          "notas": 1,
-          "ultima": "2026-11-12T08:00:00.000Z"
         },
         {
           "nombre": "Gobernación del valle",
@@ -1837,15 +1818,8 @@
       "departamento": "Tolima",
       "mmi": 6.5,
       "poblacion": 18634,
-      "notas": 1,
-      "ultima": "2026-12-17T20:52:17.000Z",
-      "medios": [
-        {
-          "nombre": "El Nuevo Día (Ibagué)",
-          "notas": 1,
-          "ultima": "2026-12-17T20:52:17.000Z"
-        }
-      ]
+      "notas": 0,
+      "medios": []
     },
     {
       "pcode": "CO73168",
@@ -2320,22 +2294,6 @@
       ]
     },
     {
-      "pcode": "CO05380",
-      "nombre": "La Estrella",
-      "departamento": "Antioquia",
-      "mmi": 5.1,
-      "poblacion": 81587,
-      "notas": 1,
-      "ultima": "2026-10-27T07:00:00.000Z",
-      "medios": [
-        {
-          "nombre": "La Estrella de Panamá",
-          "notas": 1,
-          "ultima": "2026-10-27T07:00:00.000Z"
-        }
-      ]
-    },
-    {
       "pcode": "CO19450",
       "nombre": "Mercaderes",
       "departamento": "Cauca",
@@ -2453,12 +2411,12 @@
       "mmi": 4.2,
       "poblacion": 7804,
       "notas": 2,
-      "ultima": "2026-12-10T21:17:00.000Z",
+      "ultima": "2026-12-10T08:00:00.000Z",
       "medios": [
         {
           "nombre": "Alcaldía de Santiago de Cali",
           "notas": 2,
-          "ultima": "2026-12-10T21:17:00.000Z"
+          "ultima": "2026-12-10T08:00:00.000Z"
         }
       ]
     },
