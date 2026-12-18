@@ -1,8 +1,18 @@
 {
-  "generado": "2026-12-18T19:24:28.326Z",
+  "generado": "2026-12-18T22:57:28.917Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Inició la demolición del edificio Laverdy, afectado por un sismo: estos son los detalles de la intervención",
+      "enlace": "https://www.elpais.com.co/cali/inicio-la-demolicion-del-edificio-la-verde-afectado-por-un-sismo-estos-son-los-detalles-de-la-intervencion-1820.html",
+      "medio": "El País (Cali)",
+      "tipo_fuente": "press",
+      "publicado": "2026-12-18T22:18:20.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
     {
       "tipo": "edificacion_danada",
       "titulo": "Avanza la reconstrucción con nueva convocatoria para adquisición de viviendas en construcción para hogares afectados por el terremoto - Minvivienda",
@@ -593,6 +603,16 @@
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🇨🇴 Imágenes captadas con drones muestran la magnitud de la devastación en Pereira, Colombia, tras el potente terremoto de 7.4 que sacudió el occidente del país.\n\nEdificios colapsados, calles cubiertas de escombros y equipos de emergencia que continúan las labores de búsqueda y rescate en las zonas más afectadas. El sismo, con epicentro cerca de San José del Palmar, Chocó, también provocó daños en Cali y Manizales.\n\nEl terremoto deja hasta ahora 250 personas fallecidas y más de tres mil heridas, de acuerdo con Asocapitales. Las labores de rescate continúan en las zonas afectadas. El Servicio Geológico de Colombia lo calificó como el terremoto más fuerte registrado en el país en el siglo XXI.\n\n#MilenioInforma #MILENIONoticias #colombia #sismo #pereira - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbmU1Q2ZMYi02UFZqbGNFRXdLajhYeXRtMktHeWRneTl2UFFPMl84UW1fZllrcmlGWDljay15b21UZUpNYkNMa3JGMDdhRDhkdkVWai02YTAyNFlXVy0wZEdLSTlsUlhLR0R1ajh2UWdVaW5zMDhMbUF6WU51cDZDdDJsR0NwYklYd0F5Q3hIdW1aWllKUmphTzZ4YnF2Q0tkSnFwQjFVam5OSFBiMTRHVDZlYmRRSzFfdVBIdnRKWVg2Z0pOc3lrdUZBbHBRUW1oMWNQVDFuY2xFX2gwRzhKV1ZZVF8tQ1hZ?oc=5",
+      "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-12T07:00:00.000Z",
+      "pcode": "CO27660",
+      "municipio": "San José del Palmar"
+    },
+    {
       "tipo": "centro_acopio",
       "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
@@ -714,17 +734,17 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
-      "medio": "LatinUS",
+      "titulo": "MILENIO. . 🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmhKRzI5bHFYY1hNNkdvWjQ4QkFQWUpqemVjampFX2hkRjJsZ3pCc3ljcjNQODNuaTN5QVRfbnJxWHVvYjU5YUFENHJwZGhQZTgxbGNIeFhqNVdhejVxeVVvbjJ4WVRBNXNiMnF6b3BPR2Y3MGg1VS0xRXA1bjQ0RUhTZmdWTHVlR05hRHVYLW9wc29oM1VzcVE4M0toUkwzRWFONVRIbVFEU2tGZENCTmM4ZGhmcEg1MUhNTzZkMnl5ekRBeHhfUTd6bGhITHVoV2FHRDJhdkhYVHdURnVxWHlwN2dCMUF4MWFlVHZBRVA?oc=5",
+      "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "MILENIO. . 🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmhKRzI5bHFYY1hNNkdvWjQ4QkFQWUpqemVjampFX2hkRjJsZ3pCc3ljcjNQODNuaTN5QVRfbnJxWHVvYjU5YUFENHJwZGhQZTgxbGNIeFhqNVdhejVxeVVvbjJ4WVRBNXNiMnF6b3BPR2Y3MGg1VS0xRXA1bjQ0RUhTZmdWTHVlR05hRHVYLW9wc29oM1VzcVE4M0toUkwzRWFONVRIbVFEU2tGZENCTmM4ZGhmcEg1MUhNTzZkMnl5ekRBeHhfUTd6bGhITHVoV2FHRDJhdkhYVHdURnVxWHlwN2dCMUF4MWFlVHZBRVA?oc=5",
-      "medio": "Facebook",
+      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
+      "medio": "LatinUS",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
