@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-20T19:29:10.166Z",
+  "generado": "2026-12-20T22:40:26.285Z",
   "umbral_mmi": 6,
   "nota": "Qué medios han publicado sobre cada municipio golpeado, contado a partir de las notas recogidas. Un municipio con cero notas NO es un municipio sin daños: es uno del que no tenemos información. No es una medida de daño ni un orden de prioridad.",
   "resumen": {
-    "municipios_considerados": 157,
-    "con_notas": 45,
+    "municipios_considerados": 156,
+    "con_notas": 44,
     "sin_notas": 112,
     "poblacion_sin_notas": 3069899,
-    "medios_distintos": 98
+    "medios_distintos": 97
   },
   "municipios": [
     {
@@ -21,12 +21,12 @@
       "medios": [
         {
           "nombre": "Dosquebradas",
-          "notas": 37,
+          "notas": 38,
           "ultima": "2026-12-11T08:00:00.000Z"
         },
         {
           "nombre": "Pulzo",
-          "notas": 9,
+          "notas": 8,
           "ultima": "2026-11-13T08:00:00.000Z"
         },
         {
@@ -127,7 +127,7 @@
       "departamento": "Risaralda",
       "mmi": 8.2,
       "poblacion": 500806,
-      "notas": 81,
+      "notas": 80,
       "ultima": "2026-12-18T07:19:00.000Z",
       "medios": [
         {
@@ -142,7 +142,7 @@
         },
         {
           "nombre": "El Tiempo",
-          "notas": 7,
+          "notas": 8,
           "ultima": "2026-11-10T08:00:00.000Z"
         },
         {
@@ -201,11 +201,6 @@
           "ultima": "2026-12-09T08:00:00.000Z"
         },
         {
-          "nombre": "Eje21",
-          "notas": 2,
-          "ultima": "2026-12-06T08:00:00.000Z"
-        },
-        {
           "nombre": "Canal 1 En vivo",
           "notas": 2,
           "ultima": "2026-11-23T08:00:00.000Z"
@@ -236,11 +231,6 @@
           "ultima": "2026-12-15T02:06:32.000Z"
         },
         {
-          "nombre": "Seguimiento.co",
-          "notas": 1,
-          "ultima": "2026-11-30T20:44:00.000Z"
-        },
-        {
           "nombre": "HSB Noticias",
           "notas": 1,
           "ultima": "2026-11-28T08:00:00.000Z"
@@ -249,6 +239,11 @@
           "nombre": "CAMBIO Colombia",
           "notas": 1,
           "ultima": "2026-11-11T08:00:00.000Z"
+        },
+        {
+          "nombre": "Eje21",
+          "notas": 1,
+          "ultima": "2026-09-17T07:00:00.000Z"
         },
         {
           "nombre": "Colombia Informa",
@@ -1303,7 +1298,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.1,
       "poblacion": 2337182,
-      "notas": 53,
+      "notas": 54,
       "ultima": "2026-12-20T16:05:15.000Z",
       "medios": [
         {
@@ -1313,7 +1308,7 @@
         },
         {
           "nombre": "El País",
-          "notas": 7,
+          "notas": 8,
           "ultima": "2026-08-23T07:00:00.000Z"
         },
         {
@@ -2227,9 +2222,14 @@
       "departamento": "Antioquia",
       "mmi": 5.6,
       "poblacion": 2745464,
-      "notas": 1,
-      "ultima": "2026-08-12T07:00:00.000Z",
+      "notas": 2,
+      "ultima": "2026-12-20T22:09:06.000Z",
       "medios": [
+        {
+          "nombre": "El Tiempo",
+          "notas": 1,
+          "ultima": "2026-12-20T22:09:06.000Z"
+        },
         {
           "nombre": "Teleantioquia",
           "notas": 1,
@@ -2417,34 +2417,13 @@
       "departamento": "Magdalena",
       "mmi": 4.2,
       "poblacion": 73744,
-      "notas": 2,
-      "ultima": "2026-10-12T07:00:00.000Z",
+      "notas": 1,
+      "ultima": "2026-09-03T07:00:00.000Z",
       "medios": [
-        {
-          "nombre": "Infobae",
-          "notas": 1,
-          "ultima": "2026-10-12T07:00:00.000Z"
-        },
         {
           "nombre": "Real Racing Club",
           "notas": 1,
           "ultima": "2026-09-03T07:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "pcode": "CO86001",
-      "nombre": "Mocoa",
-      "departamento": "Putumayo",
-      "mmi": 4.2,
-      "poblacion": 63240,
-      "notas": 1,
-      "ultima": "2026-08-21T07:00:00.000Z",
-      "medios": [
-        {
-          "nombre": "El Tiempo",
-          "notas": 1,
-          "ultima": "2026-08-21T07:00:00.000Z"
         }
       ]
     },
