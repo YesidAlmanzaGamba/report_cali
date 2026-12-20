@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T15:29:47.606Z",
+  "generado": "2026-12-20T19:29:10.164Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -10,16 +10,6 @@
       "medio": "El País (Cali)",
       "tipo_fuente": "press",
       "publicado": "2026-12-20T11:09:29.000Z",
-      "pcode": "CO76001",
-      "municipio": "Cali"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Inició la demolición del edificio Laverdy, afectado por un sismo: estos son los detalles de la intervención",
-      "enlace": "https://www.elpais.com.co/cali/inicio-la-demolicion-del-edificio-la-verde-afectado-por-un-sismo-estos-son-los-detalles-de-la-intervencion-1820.html",
-      "medio": "El País (Cali)",
-      "tipo_fuente": "press",
-      "publicado": "2026-12-18T22:18:20.000Z",
       "pcode": "CO76001",
       "municipio": "Cali"
     },
@@ -184,7 +174,7 @@
     {
       "tipo": "edificacion_colapsada",
       "titulo": "Un mes del terremoto en Colombia: el dilema del Quindío que no tuvo edificios colapsados, pero hay más de 74.000 damnificados - El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbTJHSW5HZDB5RG5Hb1lXMjc2MWRkTUlRRUsyWXFIX1pLeDZ0bWp3MGJNMzlaUFFBVURNM05xVG5acU1GQmc5TTNYbW1QMl8yS3hjc19XWlJnOFJUZFV4NTRlQ19lUzMxOVowVnFOVEc4UDlKbEZoTHlNTzh5QVFnM094djFrSFMxODVVOXB0YmNYSHE2ZVpqYUhkT3U4akxwVFU2Q090aEtyMFFLUEJuQmNzWGdzcWZaRGttdVZES0F3c1hCLWE2dkZpc0d2Vjh3dy1aM0lqNGxSQnZzV1NBSG1SY2hVSzFWZFZzSjRxbTBSTmNmQjlKLTEySUxGX0Q0Q2gwY0RBdmxtb0RW?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbTJHSW5HZDB5RG5Hb1lXMjc2MWRkTUlRRUsyWXFIX1pLeDZ0bWp3MGJNMzlaUFFBVURNM05xVG5acU1GQmc5TTNYbW1QMl8yS3hjc19XWlJnOFJUZFV4NTRlQ19lUzMxOVowVnFOVEc4UDlKbEZoTHlNTzh5QVFnM094djFrSFMxODVVOXB0YmNYSHE2ZVpqYUhkT3U4akxwVFU2Q090aEtyMFFLUEJuQmNzWGdzcWZaRGttdVZES0F3c1hCLWE2dkZpc0d2Vjh3dy1aM0lqNGxSQnZzV1NBSG1SY2hVSzFWZFZzSjRxbTBSTmNmQjlKLTEySUxGX0Q0Q2gwY0RBdmxtb0RW0gGSAkFVX3lxTE9FUjZrTDJCVWxNbk0yLUVFSXFyaGdDdkJ6SUlfR0ItRGtBYWJIUXg4SzdRdkpsOU80bEtVQkdvQzhlVE9EellUaEhVejZIZC1laE5vMFpGOTdPQmxBZDBJVGlPbFdNSkpjRGpldU03ZEhaTDZmcnEydGRRNUw5V1VLS1pGQ3hXMDRoN1daVTZJMHhoVW1vWkhTV01tTjRmYnU3eEJtM0lTSElBM25Jd282QW9kTmNvVnpUYWl4YVR4ai0xaThNVVVsTU5HRjR5b3lTZlNFTHpTbVBXamhNQTk5OXhqOTNLbTk5aG9ERTVhc20yZ1QwblBzZFhSTzIzMUs3TGszd2s5V1V5LU5tVWx6WGc?oc=5",
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-09-10T07:00:00.000Z"
@@ -289,6 +279,16 @@
       "publicado": "2026-08-21T07:00:00.000Z"
     },
     {
+      "tipo": "albergue",
+      "titulo": "Éxodo de familias en Cali hacia albergues por el terremoto: 'Escapé de avalancha en Mocoa y de inundación con mis hijos; por el sismo lo perdí todo' - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU3NUNFBMOExZLWJ3UHp6TDNDdXg5Ni1xVDh0UGhyVkpiNVBNN3JWckNybVRPc1F4YjRmLWhpNHdGMEJxUzgtTjRaR2dXcmRfNHQwb2ZhUU4yMHo1ZmpULUk5ZWF1YzV2SmhKSzFWOS1zdGNadUZRaHRSdGd6REkxZlYzZE5ocEtpb0RPRmRDVkxqcTJXOGlZUlZJR3hkcDY5dGJ0ckdLb3piZVZISnBNZGh4VFlpalpHbVUxRWVQVVlKc18tNFRFMlpxamVaclhFS3pZVFVPR3Z5NF96SkE5SHM0UzZ4NFNENlFaa3o3Nm1CM3o4cWZaN1FYOWdGdGt5ZTZpUEhWN3p1SlJSSU9EdGhuMU5qOUhMNVQw0gGgAkFVX3lxTE5FVzV5VmtIM1VkTzJvdVZEMW5CMDV3YVh3Q0pwRlVIUWc2SGNOdmkwWmJpRUZBYktERDhublVsemJxaFRpV0NweU1ERFJ0NHUwR2JwZTIwbnpLaVowSEpINmxlemVoVWthd0p0akk3U2JxN2ZFMVhydnFwdThIeGpmVkVxcERMVVFWN3NldU1SSS1rNkpiSGM1MW1fYmlDS2hOMmtlbVlHbF9xVVMxWFQ1c3pqMGRLWllNdVZUSFlzczd2LWZvQkV5Rmh5N0MwdUQyYy1nV1RyMVFKSGhMRi04Z1hqdTlkSEZEX0U5RGVqVXFJZkVpX21IbDZMSFhmWkRlLWhTLWtyc24tOVVNSXZSTVZ3VXlpWHpIb0pOMzBmVQ?oc=5",
+      "medio": "El Tiempo",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-21T07:00:00.000Z",
+      "pcode": "CO86001",
+      "municipio": "Mocoa"
+    },
+    {
       "tipo": "edificacion_colapsada",
       "titulo": "A 319 llega el número de fallecidos por el terremoto de magnitud 7,4 en Colombia, hay 302 edificios colapsados - La Patria",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGNxaTZldkRfc09FNS0xdDhpZlBYSDNNQ01URmVyWFM3allIamVRQXNiWUJxZVo2V19tMGVUUWtZQ0lnREFpcTBNdEIwR1pLbWNvbW11TjBycEJRZkw5OWxPYThhalI1d05kUnpLUDA5U2VZVnR5NEh4eHJXTFZnX090dDdRN04tajFaLTRRM0kzYmxVU1ViV3V1ZlppSFZnNlBOcnpieGpsQ1pKMnRsRnhWNHFEaDhfY0o0?oc=5",
@@ -370,14 +370,6 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "Entre albergues y carpas, así esperan los damnificados pasar la fase crítica y empezar la reconstrucción en el Eje Cafetero - El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM08tWnU1TkxUYjVGRzlsNXVDM25oYXVFZ0pFRmRGcUMzdVVfZTlDbXFpYkF3el9tMHpQMDRnZHFJeEtXLVFlWGR3cFk1djR3ZHRiVWJxc04taU9IMFVpVENrREdFVDFyU0ZtdHA5d1U5RzVEVzVvd2h0NVhyUXJVeVN0Zk1jMUlJUEJ3R2FLckVxNnhial9obWRoOHhjd3ZSVFJhS2hHMzA2VmlweGJYYTRVOEU2NXBLaVAzZ1JOVXNfRjlQN0dCOUUyZHhSM2JPcHdka3Zjb2JxUm9udmQyc0ZLS1RUSUF4OEt5ZTh0dlFrdUIyQ0pSSDR5LVFzdEJMVld0aEFJX1NTdE3SAZACQVVfeXFMTl9UUV83dVZ5aktaNXB1VjRhXzZLSUs3Si1zRy1wYWNKSGtWX3VwaW44cWFSa3dIMDZWeWdtYmRoM0tvVkFaaEdzYXRMWkhNUkdwcEdMUlJiTllBQlNQbzZXUDRxdHdHNC1SU3BEN2VNU2cxVUhKeGZEYkxuZmhSWG1YV0E2ZUpTSmhyUlBtZVJFYmdLN3EyZzc4NS10RWhMd2I3MWN1dnR2cDJ0d1dFNlBrOHozVkM3TFpma1JUeDFEU1V4WXhIdHBOVVF2Q1VnRVBPeTMxNldKRUhBUjByV19Wczh4eDNSS2Z5Y21wRmxaekEteW9ZSTRubmxsMXRGZ0JzakdfUVhtSVBLTGg2WjQ?oc=5",
-      "medio": "El Tiempo",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-17T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
       "titulo": "Lluvias agravan emergencia tras terremoto de 7,4: albergues y viviendas resultan afectados - ELHERALDO.CO",
       "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWw3RVgwRnBOTkRrbENpdE52QmtTRU9DemhrRlV1UGgwMFpEVDJ0ZnNOMFZiOGQxM2ZBQm1RbEw3dXFOSjJoY3hmSGExWmRMY0xDQ1NVLUJQRFREZGwtdDNYV3MwcGdpbEQ5bzZORi1ublFxNDZ6QTY5b05LNC0zSEk4Mmt1Z3lfb0ctTU5JeWlxWVhFdG5GMmZPWkVBbmVGdU1vSmtBNnBWYUpjUDlkcjEyblotWm9LTVVrXzBnU1pnU3FqSW9qTWt5WEw0ckU?oc=5",
       "medio": "ELHERALDO.CO",
@@ -437,16 +429,6 @@
       "medio": "Blu Radio",
       "tipo_fuente": "press",
       "publicado": "2026-08-15T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Terremoto en España: así se ven las calles afectadas y edificios dañados en Granada - El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlR6V3hESGpHNWhUSzc1ZzRNUE1ySURqYlRXVDdySjdXNUE4WEVnd0hRZDMxWjJIdzVQVDZYZVNubGJUTWoyUlRoODdTTTFTbldqWVhJN3ozSG9tZXFQOXQxYzBMSVQwMXdHaTBHbkJER0pzc3FQeFNUai1HTW81NDhJSExsWDNDRkJlMkNVLWNFSGpPUjVoVlozN1pWZ3JDSGZ0eF9CaEpjUUsyeVdtcDdWYnhHTHZSY0YxZmVnR0hBNmZQYUE00gHMAUFVX3lxTE1UTGJGQVhFMTdzZ2NHYjdSTkNXNURTbnJzRm9sZDZLRHg3SHE5cExsM09IbWgzaFlGcERrc0E0TGVxa2JSSzU0Y2xPSWhYcllsWHBudDAyUjhlTnJiOHNVSU1jTDNfU1lpQ1c3b190VE80ZWtxYU9BeFU2MmlYQUl5Z3VjeUM3NnJmbmtscFFZRGhNX2g3aFJObENuMkRXcy12MFMxb2MtSFdsV004RHlQLTFqUURodlVHY2ZvaXo4SlE0cHlzenhaaGFvVA?oc=5",
-      "medio": "El Tiempo",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-15T07:00:00.000Z",
-      "pcode": "CO05313",
-      "municipio": "Granada"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -650,17 +632,17 @@
     },
     {
       "tipo": "centro_acopio",
-      "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
-      "medio": "Infobae",
+      "titulo": "Este es el mapa completo de los centros de acopio habilitados en Colombia para ayudar a los damnificados del terremoto de magnitud 7,4 - El Tiempo",
+      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbHJwcUtOajQ3VmRtaFFKcVk2WmplUDdzU2gxXzVaSU9jdjFsa2Rrel9Nczh0TzlOSWt3OTBuU1lfUTlMVHVtRHhGUVNSTmJkbEI5d2FBQm5iSlJUa2R3dUQ1bS11MmFnak9CbTBWU05pdlItbGFMZ3pkdEY3ZnhieTNnSFNrbEdTZ3BhSjZlRS1SNkdrZDJOTnFONi0zaUdCbTlaWERGeWNpUnM3ZDB6bGtCbmlhdXBHT0JhaEtGUmlhMU4xMnRQQzJKek9wbHdlRzUyeGxDVnJEcGEwaWhsRmlWLWg1NWdwcHdZYzdwaFZQU195R3dWNlpLVmJ6NVFk0gGGAkFVX3lxTE45eGNsZUNIenY3RDR1T1BBaHUzbnlsQkhLVGtpV19vUDZlMzVtajRqaGstSkNzSndBRnEycFJMcTZFdXdzS0VTd1pQWnlLRi1qUEFjNXdOVVA0QU1PUHUwNExySzNDdENGRjRfZ0dYajBtSktkdTc0WVlVWmJsMjNTTUhjRVZQVzk0R0kxSFozT0R2MmRGSkZqWjVYNTJHNmdkeGxDQjJhUDlQd1g1QS1XYkg5ajdMMHJIZzMzTWdfRlRiMVZuellhTzVZWTFuOElaOTh2QlRSbTVNMEpGTzF4U1hUNUtMbjZzcGstcllabDlNdllKYUhCa0NsaGNfRTdKVjZCdFE?oc=5",
+      "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
       "tipo": "centro_acopio",
-      "titulo": "Este es el mapa completo de los centros de acopio habilitados en Colombia para ayudar a los damnificados del terremoto de magnitud 7,4 - El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbHJwcUtOajQ3VmRtaFFKcVk2WmplUDdzU2gxXzVaSU9jdjFsa2Rrel9Nczh0TzlOSWt3OTBuU1lfUTlMVHVtRHhGUVNSTmJkbEI5d2FBQm5iSlJUa2R3dUQ1bS11MmFnak9CbTBWU05pdlItbGFMZ3pkdEY3ZnhieTNnSFNrbEdTZ3BhSjZlRS1SNkdrZDJOTnFONi0zaUdCbTlaWERGeWNpUnM3ZDB6bGtCbmlhdXBHT0JhaEtGUmlhMU4xMnRQQzJKek9wbHdlRzUyeGxDVnJEcGEwaWhsRmlWLWg1NWdwcHdZYzdwaFZQU195R3dWNlpLVmJ6NVFk0gGGAkFVX3lxTE45eGNsZUNIenY3RDR1T1BBaHUzbnlsQkhLVGtpV19vUDZlMzVtajRqaGstSkNzSndBRnEycFJMcTZFdXdzS0VTd1pQWnlLRi1qUEFjNXdOVVA0QU1PUHUwNExySzNDdENGRjRfZ0dYajBtSktkdTc0WVlVWmJsMjNTTUhjRVZQVzk0R0kxSFozT0R2MmRGSkZqWjVYNTJHNmdkeGxDQjJhUDlQd1g1QS1XYkg5ajdMMHJIZzMzTWdfRlRiMVZuellhTzVZWTFuOElaOTh2QlRSbTVNMEpGTzF4U1hUNUtMbjZzcGstcllabDlNdllKYUhCa0NsaGNfRTdKVjZCdFE?oc=5",
-      "medio": "El Tiempo",
+      "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
+      "medio": "Infobae",
       "tipo_fuente": "press",
       "publicado": "2026-08-12T07:00:00.000Z"
     },
@@ -796,14 +778,6 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXlRX0ZRR0tnZy1DM3Fza1ZmNmNvZVVFMnJsV3dhUmg0SzA5bnJoZ3pOVzBQVFVNWFRDNHJGcmZhYWhONV9yekJ6UXpBcDdWUHlxRk8zTkJyVDhsVlNkOGlfVFllZzVfQTlDX3VFQnBDNUJiZEhhNkVTTUJSWlVLTXB1M281WXhFNklmZHQ4MURsVEo0S1R2LXRKdkxScC1IaFAwSXo3eFRHeXJ5R2ZObFlRdHBkbjVla3VCeDFXMFdZWnN6MmE0bUdYbXVteUJ2dUZoUUNNZGFpR0NVRWxKdkdJZXQ1LUdURXZqd0dDaw?oc=5",
-      "medio": "Facebook",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_colapsada",
       "titulo": "🔴 #AlMomento | Suman 111 fallecidos en Colombia tras el sismo de magnitud 7.4; van 87 heridos, 1500 casas afectadas, 37 destruídas y 61 edificios colapsados, actualiza el presidente De la Espriella\n\n📺 La información con Carlos Zúñiga en #MILENIODelMediodía - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUg1am1hOGJpb3VwYkZ0TnR1M0JXd0FZdWlGc0daLUE0d1pHeGxxamFQSG9kTUpXLUFHWlJEaXlnNkZvUHNXaFFLX3NJWVk4dm1nV2RpUElEeExFUVpEaURlWXVxbXpKTWlRWF91Tll1WENKckpLZ2V2cElTV2xkMF80UzR6YzVEQlBoQUVFc25GRWI0TnBNdGNwNWVMLWRXSTlBdHpneWtrbHRvMU1BVGkwTFFxRVJ3dWd4eW5pX3gwTUlCOU5NTXdhaE9na1R5ckhsOEY3VVpIN1U?oc=5",
       "medio": "Facebook",
@@ -814,6 +788,14 @@
       "tipo": "edificacion_colapsada",
       "titulo": "🔴🔵 #FOTOS |Terremoto de magnitud 7.4 sacude Colombia: varios edificios se desplomaron por fuerte movimiento telúrico ⬇️ - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV0JRUV9abFBzS2NqdGl6Qm1MY1JVZDNVM0JzVl9NWHNlbEhrSF9RNmF0MVMwSzNERzBjeWl6V3RBNzAxSjdOdVlXeG5zb1k1bnNQQ2pvVE1Yd2lucW9GU1BTY1A4Rkw3NkVfeDNEUWRxZHh4ODhCSlBUSlFpRXFBelpWeEhRU0gtTjFHN19rdkpicTA0enhSWUd2SnpIYXNVdFFCYUVEWnJLdDZSeEl5ejM0dXdoY2dmelpBWmE5RFBrRExYNkZpTXVKaWk5bm9jaTIzTkl3aGhOY3oza2c?oc=5",
+      "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXlRX0ZRR0tnZy1DM3Fza1ZmNmNvZVVFMnJsV3dhUmg0SzA5bnJoZ3pOVzBQVFVNWFRDNHJGcmZhYWhONV9yekJ6UXpBcDdWUHlxRk8zTkJyVDhsVlNkOGlfVFllZzVfQTlDX3VFQnBDNUJiZEhhNkVTTUJSWlVLTXB1M281WXhFNklmZHQ4MURsVEo0S1R2LXRKdkxScC1IaFAwSXo3eFRHeXJ5R2ZObFlRdHBkbjVla3VCeDFXMFdZWnN6MmE0bUdYbXVteUJ2dUZoUUNNZGFpR0NVRWxKdkdJZXQ1LUdURXZqd0dDaw?oc=5",
       "medio": "Facebook",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
