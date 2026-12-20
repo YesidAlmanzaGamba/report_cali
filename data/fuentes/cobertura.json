@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-19T23:40:28.199Z",
+  "generado": "2026-12-20T03:00:37.136Z",
   "umbral_mmi": 6,
   "nota": "Qué medios han publicado sobre cada municipio golpeado, contado a partir de las notas recogidas. Un municipio con cero notas NO es un municipio sin daños: es uno del que no tenemos información. No es una medida de daño ni un orden de prioridad.",
   "resumen": {
     "municipios_considerados": 155,
-    "con_notas": 40,
-    "sin_notas": 115,
-    "poblacion_sin_notas": 3463713,
+    "con_notas": 41,
+    "sin_notas": 114,
+    "poblacion_sin_notas": 3454970,
     "medios_distintos": 97
   },
   "municipios": [
@@ -132,12 +132,12 @@
       "departamento": "Risaralda",
       "mmi": 8.2,
       "poblacion": 500806,
-      "notas": 79,
+      "notas": 80,
       "ultima": "2026-12-18T07:19:00.000Z",
       "medios": [
         {
           "nombre": "Caracol Radio",
-          "notas": 10,
+          "notas": 11,
           "ultima": "2026-12-17T11:47:54.000Z"
         },
         {
@@ -166,14 +166,19 @@
           "ultima": "2026-12-17T22:21:00.000Z"
         },
         {
-          "nombre": "Infobae",
-          "notas": 4,
-          "ultima": "2026-11-30T08:00:00.000Z"
-        },
-        {
           "nombre": "Risaraldahoy.com",
           "notas": 3,
           "ultima": "2026-12-07T08:00:00.000Z"
+        },
+        {
+          "nombre": "Infobae",
+          "notas": 3,
+          "ultima": "2026-11-30T08:00:00.000Z"
+        },
+        {
+          "nombre": "Pulzo",
+          "notas": 3,
+          "ultima": "2026-11-27T08:00:00.000Z"
         },
         {
           "nombre": "Alcaldía de Pereira",
@@ -193,7 +198,7 @@
         {
           "nombre": "El Diario - Noticias Pereira, Colombia y el Mundo",
           "notas": 2,
-          "ultima": "2026-12-11T21:00:10.000Z"
+          "ultima": "2026-12-11T08:00:00.000Z"
         },
         {
           "nombre": "El Expreso",
@@ -204,11 +209,6 @@
           "nombre": "Eje21",
           "notas": 2,
           "ultima": "2026-12-06T08:00:00.000Z"
-        },
-        {
-          "nombre": "Pulzo",
-          "notas": 2,
-          "ultima": "2026-11-27T08:00:00.000Z"
         },
         {
           "nombre": "Blu Radio",
@@ -972,8 +972,15 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.5,
       "poblacion": 8743,
-      "notas": 0,
-      "medios": []
+      "notas": 1,
+      "ultima": "2026-08-11T07:00:00.000Z",
+      "medios": [
+        {
+          "nombre": "El Tiempo",
+          "notas": 1,
+          "ultima": "2026-08-11T07:00:00.000Z"
+        }
+      ]
     },
     {
       "pcode": "CO76250",
@@ -1296,7 +1303,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.1,
       "poblacion": 2337182,
-      "notas": 51,
+      "notas": 52,
       "ultima": "2026-12-19T22:06:31.000Z",
       "medios": [
         {
@@ -1316,8 +1323,13 @@
         },
         {
           "nombre": "Caracol Radio",
-          "notas": 4,
-          "ultima": "2026-12-05T08:00:00.000Z"
+          "notas": 3,
+          "ultima": "2026-10-20T07:00:00.000Z"
+        },
+        {
+          "nombre": "EL PAÍS",
+          "notas": 3,
+          "ultima": "2026-08-24T07:00:00.000Z"
         },
         {
           "nombre": "El País (Cali)",
@@ -1325,9 +1337,9 @@
           "ultima": "2026-12-19T11:50:00.000Z"
         },
         {
-          "nombre": "EL PAÍS",
+          "nombre": "Noticiero 90 Minutos",
           "notas": 2,
-          "ultima": "2026-08-24T07:00:00.000Z"
+          "ultima": "2026-12-10T14:39:39.000Z"
         },
         {
           "nombre": "Infobae",
@@ -1348,11 +1360,6 @@
           "nombre": "LatinAmerican Post",
           "notas": 1,
           "ultima": "2026-12-17T17:16:56.000Z"
-        },
-        {
-          "nombre": "Noticiero 90 Minutos",
-          "notas": 1,
-          "ultima": "2026-12-10T14:39:39.000Z"
         },
         {
           "nombre": "Noticias Caracol",
@@ -2206,13 +2213,13 @@
       "departamento": "Antioquia",
       "mmi": 5.6,
       "poblacion": 2745464,
-      "notas": 3,
-      "ultima": "2026-12-19T23:24:38.000Z",
+      "notas": 2,
+      "ultima": "2026-12-19T23:32:28.000Z",
       "medios": [
         {
           "nombre": "El Tiempo",
-          "notas": 2,
-          "ultima": "2026-12-19T23:24:38.000Z"
+          "notas": 1,
+          "ultima": "2026-12-19T23:32:28.000Z"
         },
         {
           "nombre": "Teleantioquia",
@@ -2454,12 +2461,12 @@
       "departamento": "Putumayo",
       "mmi": 4.2,
       "poblacion": 7804,
-      "notas": 2,
+      "notas": 4,
       "ultima": "2026-12-10T08:00:00.000Z",
       "medios": [
         {
           "nombre": "Alcaldía de Santiago de Cali",
-          "notas": 2,
+          "notas": 4,
           "ultima": "2026-12-10T08:00:00.000Z"
         }
       ]
