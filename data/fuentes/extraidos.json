@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T06:56:39.489Z",
+  "generado": "2026-12-24T14:36:42.081Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -325,16 +325,6 @@
       "publicado": "2026-08-20T07:00:00.000Z"
     },
     {
-      "tipo": "albergue",
-      "titulo": "Las lluvias agravan la situación de los damnificados del sismo en albergues de Pereira - France 24",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdkM4YTY5RV9vcFdJWENQa0RsZUZIajA1SV9kRE1BdlRfcVVuMXFuc2xIdVpTZzBVR2R5RXdpdkZJSk0xd3RQRER1WUhVQjg4R0JxZl9rbHJCak02cVo1cGhUVlliYWlBd0lPTTAzTUhzZVQxdUJvRWZaYzk1aVZDTkFvaF9WQTYxQ3pDeERPMlNvOWctQ0xkbW5kN241U0RTR1JxX3o5bmw5X0ttMTBjbU4yX2s2eTlPRGtsblFtNjhmVXdWdGZ2a2cyQU11ajQ?oc=5",
-      "medio": "France 24",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-20T07:00:00.000Z",
-      "pcode": "CO66001",
-      "municipio": "Pereira"
-    },
-    {
       "tipo": "edificacion_colapsada",
       "titulo": "En Cali investigarán si hubo fallas o corrupción en edificios colapsados por el terremoto de 7,4 magnitud - La Patria",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOHZtTFlDcW9YTG50OVdNUGtKVWo4bHNvblF6WFpmSzNUMTVlbVZCRmxfenViWDJWYy1EMEJOb1QzNGlRSDZ2a0dQQjVJMFkxaGNCN1JTS0hPekRDY1kyVUdVeDA1aVN4RFMyZzRnTHRHYkk1UjN4M3FUZXRMYXZnSk1weDFxdUpmVHg4dmtjeWl2QW00T2VrUDFIVUJFdHVDbEJtSTVHNUhGdmZRV1pwNUl4c2ZYX1V5MXRxLXROWjQ?oc=5",
@@ -360,6 +350,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVUNrRzlDd2RPZFZlNC0waWN5VHdVNHpxMEl4TnhRd2prS3NCUUIzaUJReDQyZXhCMWY4eGJUb1lKQkFPV2VxQmEwUjdraHp3a2pLZjBabmVURUNyZV9Ha0stVzhTNWcwRTNlR21qeXh2ckNlVjVpTUhTUzZNMzhkbkxqaFlwdE5mRm5lQ2QxLUV6R2FPRXZNOFVjdk9UZndCd05wVEtVV3VxaFRXeXdIZUc4ZEZndnAwd2lVSVpndUFYSkRlRlFCejE3cnJlb2J2X1dGdDFESzc5THFIbkNaUklYREQ0bzFZNl90cGpLWkczQjh2SUktUUZxQTFHZ3ozT0RIcUtQTWVFQWtrLW1hNzJCZjJRLWJk0gGeAkFVX3lxTFBWVmJkTENJeWRWZnRQV2hHRVNoRjN5anpOZzNkVTZmaDBFX0dCSmVKa3Mwa0J2UnFlZ19zLTJRaUJjWXRIZmJQQTk0S1drV3ZLc2hLSkU0Qi1lczFpaUdBMmNnSEo5bkstY0lfYXd6VEZKZWt6aVlwMXRERG1OZTU4NFJjeGN3c196X1lOOWRyN3VGN2l3ZVFFYnRZWExieEI3aDRUWkZNZHlxZ2M3U2RxcDgzVzY0UnFSbUUyRDlpMEhWZ2VVanZTRDRWMFJEY3BycUhSZGJmaENYdzJYbXZmN0UyeW9HTkhldnE0NzVQeG1faXVtX0RZYlIzZHJ3Z0RvOHdJZWJZak9BWHllZGNkcy1kTFYzaU45NEtPb0E?oc=5",
       "medio": "El Tiempo",
       "tipo_fuente": "press",
+      "publicado": "2026-08-18T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Ciudades intermedias también están en crisis: hay 15.000 damnificados y miles de viviendas afectadas - CAMBIO Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQTFfcUpGbTRTdmVNMEhpYzBGYlpaYmxPTlppMGVRSTFfejVrdVpva1JBSTlsLUM0WXdJcXRleklCTHdxSnBhc24zcHJwN3EtRTJsSTVhcm1rVFFpaTNDTFM4bzVIeGpPb0hFeWh4U0NxMkV2clpJT0J0cmY2LW5XS3JjYXVGQVRjY1BKeVdfZTNHdFlhQk8wNlVGM1dZdWJkSnVpUWthbjRvdUFyVGxCLXVhVmF3Z2wwN3VOZEh1OWJPR3B6cU9uYTQ1eTE5SzI4RnBoanloYWVsb2RBenNiXzN1UU9GZ3JXQ0JRYUlvb0RSTWFhVFh1X2Y4MkQ?oc=5",
+      "medio": "CAMBIO Colombia",
+      "tipo_fuente": "unverified",
       "publicado": "2026-08-18T07:00:00.000Z"
     },
     {
@@ -744,22 +742,6 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "🔴 #AlMomento | Suman 111 fallecidos en Colombia tras el sismo de magnitud 7.4; van 87 heridos, 1500 casas afectadas, 37 destruídas y 61 edificios colapsados, actualiza el presidente De la Espriella\n\n📺 La información con Carlos Zúñiga en #MILENIODelMediodía - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUg1am1hOGJpb3VwYkZ0TnR1M0JXd0FZdWlGc0daLUE0d1pHeGxxamFQSG9kTUpXLUFHWlJEaXlnNkZvUHNXaFFLX3NJWVk4dm1nV2RpUElEeExFUVpEaURlWXVxbXpKTWlRWF91Tll1WENKckpLZ2V2cElTV2xkMF80UzR6YzVEQlBoQUVFc25GRWI0TnBNdGNwNWVMLWRXSTlBdHpneWtrbHRvMU1BVGkwTFFxRVJ3dWd4eW5pX3gwTUlCOU5NTXdhaE9na1R5ckhsOEY3VVpIN1U?oc=5",
-      "medio": "Facebook",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_colapsada",
-      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
-      "medio": "LatinUS",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_colapsada",
       "titulo": "Las fotos más impactantes del terremoto de magnitud 7,4 que sacudió a Colombia\n\nEl sismo, con epicentro en Chocó, dejó edificios colapsados, fachadas desprendidas y calles cubiertas de escombros en ciudades como Cali, Manizales y Pereira https://infob.ae/4bCaTTw - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZDdtcTJmTUhxSUkzTHhfNGRWT1JaYm1GemxsUWpRZklCbFRnMkVia2liU0xRYU12aTluTm5lcGlYTHBuNm5Zem1zb01mYW9FRFhPSTNvSERuYzRIZDdCRm1nbl91UHNpQXYtQTkyNUFZWnRGQkdVN3J1MFhfajB4THdvSE5oRWNFa2p5OER5aGowNU42YmkyM3g4NEYyekgwMlZXR3MzYkYwRGpxV1NISGZYeGJ6VFF2ZkEwanNXeUdWZ3RJZUhWeC00MGNZc3Z3blZVZzVqLVIyX2tQcTcta1JEX28zM250UlVN?oc=5",
       "medio": "Facebook",
@@ -767,6 +749,14 @@
       "publicado": "2026-08-10T07:00:00.000Z",
       "pcode": "CO17001",
       "municipio": "Manizales"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🔴 #AlMomento | Suman 111 fallecidos en Colombia tras el sismo de magnitud 7.4; van 87 heridos, 1500 casas afectadas, 37 destruídas y 61 edificios colapsados, actualiza el presidente De la Espriella\n\n📺 La información con Carlos Zúñiga en #MILENIODelMediodía - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUg1am1hOGJpb3VwYkZ0TnR1M0JXd0FZdWlGc0daLUE0d1pHeGxxamFQSG9kTUpXLUFHWlJEaXlnNkZvUHNXaFFLX3NJWVk4dm1nV2RpUElEeExFUVpEaURlWXVxbXpKTWlRWF91Tll1WENKckpLZ2V2cElTV2xkMF80UzR6YzVEQlBoQUVFc25GRWI0TnBNdGNwNWVMLWRXSTlBdHpneWtrbHRvMU1BVGkwTFFxRVJ3dWd4eW5pX3gwTUlCOU5NTXdhaE9na1R5ckhsOEY3VVpIN1U?oc=5",
+      "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -789,6 +779,14 @@
       "titulo": "🇨🇴🔴 Las imágenes del desastre en Colombia. Un potente terremoto sacudió hoy al país con un conteo preliminar de 111 muertos, 87 heridos, 61 edificios colapsados ​​y 1,575 viviendas dañadas. México ya expresó solidaridad \n\n📺 #MILENIO17h con Héctor Zamarrón - Facebook",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXlRX0ZRR0tnZy1DM3Fza1ZmNmNvZVVFMnJsV3dhUmg0SzA5bnJoZ3pOVzBQVFVNWFRDNHJGcmZhYWhONV9yekJ6UXpBcDdWUHlxRk8zTkJyVDhsVlNkOGlfVFllZzVfQTlDX3VFQnBDNUJiZEhhNkVTTUJSWlVLTXB1M281WXhFNklmZHQ4MURsVEo0S1R2LXRKdkxScC1IaFAwSXo3eFRHeXJ5R2ZObFlRdHBkbjVla3VCeDFXMFdZWnN6MmE0bUdYbXVteUJ2dUZoUUNNZGFpR0NVRWxKdkdJZXQ1LUdURXZqd0dDaw?oc=5",
       "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "Terremoto en Colombia: sube a 77 la cifra de personas muertas y hay decenas de edificios colapsados - LatinUS",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1hWcS1FSEFWMWYtOTMzaEFQNTF6Y2F1c1ZYNTVrY0ZCVkJocm9qSVVhcFZfckJReTVTNzdqSFBMajhUR1ZYd3U2YU1KemgzNWprZE1xejZCY0JoTEJoWUREdG10YkNKc2RuREk2VmUyTlI4VjctVV9MTU5WQ3JRRTBKZ0s4Y0p2RWJ4VWRnbjJtQUJsU1NnX1lpOEZWNmJVdVpCZGlTYmJ4MDRla2lWY3BfWEJIMWJjbTR6Q0NZSFZwNnY3SGN6VGhCZnE2MnhqaW1FTnFfSnU?oc=5",
+      "medio": "LatinUS",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
@@ -924,14 +922,6 @@
       "medio": "Ministerio de Desarrollo Humano",
       "tipo_fuente": "unverified",
       "publicado": "2025-10-26T04:40:00.000Z"
-    },
-    {
-      "tipo": "albergue",
-      "titulo": "Habilitan diferentes albergues en las áreas más afectadas por los sismos registrados - Guatemala.com",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJoZDFMUzBGRWxSbkY1N0FvdkI5NTVfNGt6d2VFWXhwaXJ4eWp6VWpFTExGdHFoN1l3bGxhYlBVSFg0RHRKMmVNTFJaZTkteWdrN0NFYkctenZGcTU5ZGRkWVNpaVhwUWFPYTVuUzNvTERMMzR6b0ZsYmJxRGxia2NqMU5IYm9pY3lYdWNmTUFtT3JkRS1MbzNVZ2RDX3oxWVQwVWNoQXZ3MVU?oc=5",
-      "medio": "Guatemala.com",
-      "tipo_fuente": "unverified",
-      "publicado": "2025-07-09T07:00:00.000Z"
     }
   ]
 }
