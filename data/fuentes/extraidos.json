@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T00:55:09.413Z",
+  "generado": "2026-12-30T07:31:17.940Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -46,18 +46,6 @@
       "publicado": "2026-11-13T08:00:00.000Z",
       "pcode": "CO27810",
       "municipio": "Unión Panamericana"
-    },
-    {
-      "tipo": "centro_salud_afectado",
-      "sede": "Hospital de Roldanillo",
-      "titulo": "Hospital de Roldanillo, afectado en un 80 % por el terremoto, recibirá $12.700 millones - Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEpqVkV5a3E1SVI1RjhQOTF2U19XbDFlWVFOUTJoR2QyOThYc1FMLThZQUVXY3Rldk1XNUpwTXdfMnBMRHFlR1lTT1R4LWI1UEt4U1hEY2FvLUhMbnJHak9pcmlEcGJFaU9rNUp3d01ZZTZZaG14eGtMSXY2ejhId3h1clNDSFNjeGxTeUdPeU16TWdORzZhSzZiSjhITDZSVDQ2UktCTkZmV0Z1WTc5LXVrMjY5N03SAcsBQVVfeXFMT3hra1dDT0V1aEpZM2RzV2xDbHlPelNlZllaamE5M1NjdEFlWkVycV9pbS1kMTRxYnl6TlhlM3VKQ1p2bFZuX0xTWkNteVRLZXg3U1pDWDk0eFlPUldqWmx1TXh6d2FIY3RxZnJvamVDUjFmbXRQN3FNcmRBRkNjTDRJOXZwaUVIRTZ6MUh4RTJfTTMxTENSMFVjdFMxZms2OWg2MDVZbkFmT3dsb01OVDlzakktakt2SnQ0am9xZEhqN2VuTk1vWDRna2M?oc=5",
-      "medio": "Caracol Radio",
-      "tipo_fuente": "press",
-      "publicado": "2026-11-11T08:00:00.000Z",
-      "pcode": "CO76622",
-      "municipio": "Roldanillo",
-      "buscar_en_mapa": "https://www.google.com/maps/search/?api=1&query=Hospital%20de%20Roldanillo%2C%20Roldanillo%2C%20Colombia"
     },
     {
       "tipo": "edificacion_danada",
@@ -154,16 +142,6 @@
       "municipio": "El Cairo"
     },
     {
-      "tipo": "edificacion_danada",
-      "titulo": "UNGRD inició pagos del apoyo económico de vivienda para los afectados por el terremoto en Buenaventura y Roldanillo - Noticias RCN",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZW9PMWRfemZuMzFLaHRyemlSd1JxYnhJb1hzUThxdllMb3RYbldPM3d0WFdyZ2VWRjRxZFRTb1dydk9CczlWUTFWeVp5TE5hYnNldE8xVXpsREc5bnRBMWNERmZVQUhLS1VjTGJycC1LTlVZYU1CODFFbFNPOGhXMWVqVmhrNVk5WkVQYkVfV0FIMUZqYkZnTzFpS1JwOEZhQ1VaZTZZNjZuODA1YnlyVjhUTnVidjFpNG9JT1owcmdtZ9IBwgFBVV95cUxONFdDajduN09fYUk0ZDZIZnFiVS1Na2hJUlNyWTFiXzZmbE9mbmNaRkFOZFltcG5KQ3lCX3g5QnFQbjY4S0dHM29hbmh1QjFINFhvNkpLT2VHY1ZhdDlBQnBHS0xEOXZyNTd6YjdtTmhmbDF1cWZSY0VJbl91M2FtMmFvRmhZd2liX293bWMyZzluempWY1N3cV9zeDAta2gySlBWaHRtZnFBUHlmeTRPUHdoV09OMEVsN0ZtRDdTNGNMQQ?oc=5",
-      "medio": "Noticias RCN",
-      "tipo_fuente": "press",
-      "publicado": "2026-09-16T12:06:57.000Z",
-      "pcode": "CO76109",
-      "municipio": "Buenaventura"
-    },
-    {
       "tipo": "centro_salud_afectado",
       "titulo": "MinSalud pide $1,9 billones para reparar hospitales afectados por el terremoto - Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUhZUGtCUlZFR1I1ZUVxZEx1aUpWeWZaSGo3eDkzdWNkOWZqeDh6NWxwdG13a1BLaTJBS3Z1SURaaXZFOEtOQ0pnb1dRRnB5SGpOSlhMdGJGM0xhc1lycVRjb0pJUTJpREpDbVU1QVRIdkJza0hjZHdRLW16UmE0QmNiRDJxTTRRaXpzdzFNZEVmZGdkdXpYdTFUdW9PWDk2T3ZyLVNZOEhHSnM1Y3FrN0hIZHR5S2lnRVNpamtR0gHYAUFVX3lxTE5IMkdyclZNWno3OE02OHN3X1NSdTJ4bEYxNnNhOEpHZno1cEdFekcycU53VEtOMTlWX01xeXlsaWJ4UkVzLTVUSFFrbV9GUXpjRVdpWW5IaFBSd0JQZGY0aWxqbHl3U2UtQnlyRGYxaUdsTnlfb2FiazZMZ0ZCaUUxOXdHVjNBZEVJcXZrZnJ6dkd4Ni1kbEdjendGN1pLdDV6TkVmYXdDdjdJajUtLUZEbUJnNUNqUWNWNjhVajBGOWlVNUxkS1pqb29lY3BOeWJzeW9jZTNxTg?oc=5",
@@ -178,16 +156,6 @@
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-09-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Roldanillo inicia demolición de edificios afectados por el terremoto del 10 de agosto - El País",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVVxMVI2RF9KWE9uSld1Q280amFSSHFuczhpX1BPbnN0Z2RJR3FiV1hqTHlYeEQ1LXNQREJLa0o1VEFma0lZNExJamxiX0F0RzR3bFFrSXZDNUE0eW1PUk5zWDc3MUlyS1NuV3VoVHMySkZUN3JHR09DT1dETVVzR0sxdWd6Ui1WR0ZGVm5VT0JJc19helJ0eEZtVWRRNmw0U3JHR0thTjBxeHhYdkxEelJqYU80eG5MODI0S3p3bFU1UnNEUGfSAcsBQVVfeXFMTmRKVFlNVTduamU5eWEzNlRsX1R2M19wR3E1cmxEY0F6TVowWHVSN01XZTZjMHR2bndHSUZZSXBHU3YyS2czaTF0c1JGZXVFVHZBSkp4ZEdnRVByZmt1Y1ptSGthWWU5WENOV2ZVdmhINjNKaVdVVmVLSDV4UXZBWmppYWlBM2x3VW9fX2tNTEltbTd1WXNzcDJuMTFWVDV1Z0hHSWlsaVU5bjFOY2Qyb2RxaUVEUlAycWs2STBRSjNJdUxjbFJIUkQwNnM?oc=5",
-      "medio": "El País",
-      "tipo_fuente": "press",
-      "publicado": "2026-09-07T07:00:00.000Z",
-      "pcode": "CO76622",
-      "municipio": "Roldanillo"
     },
     {
       "tipo": "albergue",
@@ -228,14 +196,6 @@
     },
     {
       "tipo": "albergue",
-      "titulo": "Este municipio de Caldas mantiene albergue para 30 damnificados por el terremoto - La Patria",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXdhZmVKb0hYbGIwc1FRTHRMOXRRQWRFNlk4YUthV1lLbllkSjRMWmtqWF9QcXJaNjNVZ3pxQVpKWUFfMWtMU1VZV2M4SzlFS0gyWEp4Q0xreWFCeV9yVGdsbUtnaEJuOHNTNlc1QVlCcFgzX2Z6MW16YXMyT0pSaVhQNTZldm1OMjJKUXFHUk9vRDJ5bGRRSnBIYXc3VGQ1ODNJWERNYVZaaGRDclp2Y01B?oc=5",
-      "medio": "La Patria",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-24T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
       "titulo": "Personas en albergues de Cali tras el terremoto piden no ser olvidados; llegada de ayudas ha disminuido - El País",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSHpRRklocm5LUXJscEd2aFZUVFE5bEg2V2ozUVNEOS1LUDAwTHFuTURscVlpbFg1b2QxLTBnaDhXUEkzT01QREw1SzJtMEV2MXFvMjFNNXpZU2ZuUW9BMXFMOU82eUM2VFk0eFlmU2lwN1VvbERCUlZBVW52ZTg2UTlOZEhyV1RPTTVQSXZnYTB6bG9tSXhCTTZrTnZCWHRqVkNocUIxa0IydzFwR3g2d0wyOWtGcS1xYjRHQURKbmpfdV9ra2JRVFVxVFdXWE9RbHJIcHprczVIdHPSAeABQVVfeXFMTWtsem5HME5qWUNDTUdLbm91VnYxUmlYVnVUbkduMzBrUEkxY01Oemtfam9jQ1otbVNiaUMwUHZuM1gzWXNocEJBbnhzTFZYNEZkcmw3UDZVSGRfUFUxd3h4bzRoSVM4d0pBdWo0MnVxVUE3a2JUSGpqQkQ0N041WEw2ODY5b2s1V3RnYjRxWVU5c0ExUFI1NnBpOVppdWVzejJaZEFlZ2VsckhsZk5kdEw5ZGlEV2wxc2VtVmhJSzNnYU1XbzBLeGZJZl9LWXhfVlpKRnV1Q0N0V2NaQXJ6emE?oc=5",
       "medio": "El País",
@@ -251,14 +211,6 @@
       "medio": "El País",
       "tipo_fuente": "press",
       "publicado": "2026-08-23T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
-      "titulo": "Las autoridades en salud revisan condiciones sanitarias de albergues en municipios de Caldas - Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2daeDhsZDhzT0JDeFBZZkMxZXVPdU5SQjEybllmMEJFaktkeVlXdG1hWlh1T1BNUzIyaTB0VmRNMHpnSkx6b0FlN1Fpc0QyTDEzMjl2MWpVUjlZS3NYU2Vjai1HQklxWWtSZjVnY241dGEzV2ZfRlhvbFQ0OTRhTFBoUFpRckl4RVkzQnM1Q3M1QzY4OGNudHoxVWFKeDZsbExnTUlBNmhPNDlDeTBsUUxDLVlVdjB2U1ItVFVtWG1sM2s3OUHSAdoBQVVfeXFMUEdNdFNpMThKVTNGNG5SS0NPYmd5SUhMUzUtTm1NYzB4ZUdBU3laOGtjbElPWkVXRGNyNlF0ZzZwUm95OVhYUlNUWmFMT3I5X09WZDJVU1JaSW92N1BRSGNpb0xkYUZ5R0V2Y2FPbG9XQTNFVDRrcGhlS3JsSU82N0FOUDdLN1ZXV0lHa2lmQzlWOVczUVNUNk1XMmhjUk05dl9qZFM0QjFscmVqMkg0Z0ZXM2N1UHhsYkY1WTRNZlF0TjNQMmRBN2stalJUS3FvemRRV3lOdkV6R1E?oc=5",
-      "medio": "Caracol Radio",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-22T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_danada",
@@ -382,14 +334,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM08tWnU1TkxUYjVGRzlsNXVDM25oYXVFZ0pFRmRGcUMzdVVfZTlDbXFpYkF3el9tMHpQMDRnZHFJeEtXLVFlWGR3cFk1djR3ZHRiVWJxc04taU9IMFVpVENrREdFVDFyU0ZtdHA5d1U5RzVEVzVvd2h0NVhyUXJVeVN0Zk1jMUlJUEJ3R2FLckVxNnhial9obWRoOHhjd3ZSVFJhS2hHMzA2VmlweGJYYTRVOEU2NXBLaVAzZ1JOVXNfRjlQN0dCOUUyZHhSM2JPcHdka3Zjb2JxUm9udmQyc0ZLS1RUSUF4OEt5ZTh0dlFrdUIyQ0pSSDR5LVFzdEJMVld0aEFJX1NTdE3SAZACQVVfeXFMTl9UUV83dVZ5aktaNXB1VjRhXzZLSUs3Si1zRy1wYWNKSGtWX3VwaW44cWFSa3dIMDZWeWdtYmRoM0tvVkFaaEdzYXRMWkhNUkdwcEdMUlJiTllBQlNQbzZXUDRxdHdHNC1SU3BEN2VNU2cxVUhKeGZEYkxuZmhSWG1YV0E2ZUpTSmhyUlBtZVJFYmdLN3EyZzc4NS10RWhMd2I3MWN1dnR2cDJ0d1dFNlBrOHozVkM3TFpma1JUeDFEU1V4WXhIdHBOVVF2Q1VnRVBPeTMxNldKRUhBUjByV19Wczh4eDNSS2Z5Y21wRmxaekEteW9ZSTRubmxsMXRGZ0JzakdfUVhtSVBLTGg2WjQ?oc=5",
       "medio": "El Tiempo",
       "tipo_fuente": "press",
-      "publicado": "2026-08-17T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
-      "titulo": "Lluvias agravan emergencia tras terremoto de 7,4: albergues y viviendas resultan afectados - ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWw3RVgwRnBOTkRrbENpdE52QmtTRU9DemhrRlV1UGgwMFpEVDJ0ZnNOMFZiOGQxM2ZBQm1RbEw3dXFOSjJoY3hmSGExWmRMY0xDQ1NVLUJQRFREZGwtdDNYV3MwcGdpbEQ5bzZORi1ublFxNDZ6QTY5b05LNC0zSEk4Mmt1Z3lfb0ctTU5JeWlxWVhFdG5GMmZPWkVBbmVGdU1vSmtBNnBWYUpjUDlkcjEyblotWm9LTVVrXzBnU1pnU3FqSW9qTWt5WEw0ckU?oc=5",
-      "medio": "ELHERALDO.CO",
-      "tipo_fuente": "unverified",
       "publicado": "2026-08-17T07:00:00.000Z"
     },
     {
@@ -637,6 +581,14 @@
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
+      "tipo": "albergue",
+      "titulo": "Fotogalería: Damnificados, albergues y donaciones; Colombia sobrevive entre el apoyo - vanguardia.com.mx",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUg2NHh5bkw1OXdzc0VFTG9UX29OWWJFc3lrWEJpczZTdk5seFdSSFhMNURSWWJoZlJUT2p5VjNDV0d3UUdjanNIVFRGZGxwdThZY1AxbFp4NnhXY2puNGd1NVFXQm1hcEpMMkZBbUpmc2ctRDlHTWRhbVdUOUZ3YmFRNGl1eXdrcHNNWlA5bmZKMlFIQTNJZGtwbDkzUkg3UWNDazlBZG5BeXdELUhjV19tVkdoUTJPTnlVYXNvSUtUUlJCd2hhWDdiRXFYTDNja1hFY3JQeWY?oc=5",
+      "medio": "vanguardia.com.mx",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-12T07:00:00.000Z"
+    },
+    {
       "tipo": "edificacion_danada",
       "titulo": "Dosquebradas habilita formulario para identificar viviendas afectadas por el sismo - Dosquebradas",
       "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZGFDUHhraEl3bVZDa2puMU42dW1TMXpSTERxbWlSZm9CZm1WQTdpeG1xM1Y5dFdTWHV4REV3NjJYV0dqblVQdnRzQ2JDbXVVVm5JNlI3ZEJKUU5UVkNteWV6b1ItOE5FWmtOQ0RhUWtYU2pQaEJYRFRuQ2ZINFgybEJXTVpnSlRYYzk2cjEzSWpuOWxLUjAwX2J5OE1jS3FYVFdrR0poZTNfbzQ3TlRjQm9rbXoyUXpteGhLdkNheXo1M0oyMHpQVWpYcVJfb0tUaUVIcXZ3SWlvQ0I4R0o2NWJpWFdhU1R5YXQ3LW9tSXQzcWZHWFZNZFRSRGRxLVJ0Wm5DUzY1Q0RmdGN2YWRMVmE5Yw?oc=5",
@@ -708,16 +660,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVFVvZ05vMUhhNnlJTDhudU5yRWI1YXAzT19VMmQwTUdIb1FFSWVSQW5ZZmw0ZGgwRVpFNkdwRDVxalVGcUVIQ0l4c2JRb2dZcXhCVnc0WDlLdUFKLTlRVmw2RzJUbnRUalVwelMwcWxYV0hUSXpqVC1yaURMU1JaOFg0TTh5NVBuWDRXcmFhT05YdDJpVFVVSG9uNHJ2a05qVzU3bGFnS3p6S3dqb21oRHZkYklJVGxvc19fWWJQY1FNUTVTZmx3SVVIeXZMaDJFZU5CMEVRNHJ5OS14aXVlSGpQSVVCRVJ6Y09HYWZGcDkyMjR1aEpReURON1VUSEx3em1uaURCVHVKUzF1?oc=5",
       "medio": "Gobernación del valle",
       "tipo_fuente": "unverified",
-      "publicado": "2026-08-11T07:00:00.000Z",
-      "pcode": "CO76622",
-      "municipio": "Roldanillo"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "En Roldanillo dos muertos y mil edificaciones afectadas. - Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS3R5NkhHVy1nNVo3MlhqdjdkN3gwNjctaTZmZWY2eG5SQ2pxZUVoQWZUck9VR1dhQU8weEtFMnFwYnRfTThGdk1hN1dmeWlrT2hxWTFBTWR1T2Y5bVZwd0VBN1IzQjhlMDd5blhoLV84LVZjZlB4R2ExUFktME9LY1Bia0xfbXFfdS1GZ1BvcUlCekFJ0gGoAUFVX3lxTE5ZM0c3eTBQazhBN080S0lJQWhEUjdJd3NnTDNYQUlzMVFFUW9kalRTZkwxdW9DbTZib3YtOWpTcE5nSWJZYU1OMnNzekFFQmM2LVVmZktjX2tDZnhRZjdPR1RVM0JSbmQ5LWpWWTRoWEFwSzlLUFJjZGtRelcxbkxUUTZlUFZVdWdrVklHakhsWXFVVzFyelZDRUNZMzM0cnpLVVVraEg0eA?oc=5",
-      "medio": "Caracol Radio",
-      "tipo_fuente": "press",
       "publicado": "2026-08-11T07:00:00.000Z",
       "pcode": "CO76622",
       "municipio": "Roldanillo"
@@ -836,20 +778,18 @@
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
-      "tipo": "albergue",
-      "titulo": "Cali: estos son los centros de acopio y albergues habilitados tras el terremoto de 7,4 en Colombia; conoce qué ayudas se necesitan - Newsroom RCN Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHNkTWxEeEZNd25IenF5QnB6WDJzYXc4cDFFdTM4dHFjUGN6NUNzMURXNVIyYWdDQ2E4WVhGTkR6SWJ2blhqUHdIZjVoWjV4TkR0UWhOYllTYWRQVmxpcC15RkU2d2VZSnhYLWtYQ0ZNWVVIVkVEOExIR1NiODhINE5YYUo4dFQzSklEX2Q3cTdab2lHM2I2LUhKcTdzMUozQnc4bDlXQThOWkJpLVZvaHlvTHdsOGphbGl2UTNSZVVZbHpCU1J5M2xydkpaSFgxM1didGF1MXlieVJoaGlEUFYzWmc0bEVxM21FbGdJTDdvQi1pb0lzdGZKdw?oc=5",
-      "medio": "Newsroom RCN Radio",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-10T07:00:00.000Z",
-      "pcode": "CO76001",
-      "municipio": "Cali"
-    },
-    {
       "tipo": "centro_acopio",
       "titulo": "Terremoto en Colombia | Puntos de acopio en varias ciudades, alimentos e insumos que se necesitan - Minuto60",
       "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVI4UFIxUjNhaDY0LUszZUxrYnpObll3TzktQ0NMSWdVYUZqQ2pJMzZ5SGxTSTc4b3h6ci1pRm1abWVfaHZnY2lncmU3cF9ZWFV5X2FNQUVwblJySzBhLXMyZ1QzOE5Eb1lubGY1ZHZoU19RdDJwYm54Qk5Oc2pZbHhsRkRpSTZMbXh5UUIxRQ?oc=5",
       "medio": "Minuto60",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_danada",
+      "titulo": "Sismo deja 111 muertos y 1.575 viviendas afectadas: así puede ayudar - Forbes Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWx1OHoxbzFLZk05M3B5V3JUUkFseURaSkJ4a3h5bk9DTUswclF5VEh1U0ZPOGtYSVlESjFjVE5HcmF1dGsyanBVRDJnMElMNm4yRkJGajc1VmE2bDNINWVwMDlzS0w1ejJtODdKaGN6WTdhQmdiRzN1Qk9jY1R4TlM4amMzMGM5cmhEVmVJM1YzWkxUaFpVVmV1bnJPcVotYzNYa0NqNkY0QlhN?oc=5",
+      "medio": "Forbes Colombia",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
@@ -859,14 +799,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOGtxQVZ5dU8yVVBKSU5sTDdHcnIxVThvLVphQ19pbHZ1eHRHcGlsWGVRZ01BLVl0aXhOTDgtODQ2X01SdGloZjh0U1hwWHVIZUptZkZKd3ZxbEFOY09mcnVJcFotSXRuUVluY05PYUtUMWdtWnowc2EwUGJUV2tGR2syeDkxNzFUUHlYUmYxZ3BHeElJaWEwWlJPeVdNblIyUTBQR0hydTdRX2pvaVpzSGpuM1E0c0ZTcnZIQ0k1UWEzeFdIenRXVVVBVUIyM3VXdjFwVTFxdW52cWROWnhMYlVGMDktNTlEb1N30gGGAkFVX3lxTFBfVERFSGxKS0JYcHp6UkktN1ctYlZjYVdEM1BYTDREcmZRS3I4b2xsMkZzTURmV1AtM0o0RGh2RHVqNXRsemRjUkxFa0o1aVdIcEJiLVhFUHFyN0V5S041cEdfQkVmZVdIeE5NSUY2eTZhUXliVDNQV2YyZHRGSkVlZW5sTWprbTA0cDJHdkx5cDB5MWtjaXhMQnowNk9kc3N5NndZR2d4M2tlczE0UDBHWWFHRnhYYkdJMXdqZGJvSFZwSWlnN2xhYWtLb1BxcGdUUWhPUi1WM1FxZ2ZHeVE1Z2JocGMzTk95QWRWeUp6eDJwVE9iaVl4WVoyODY2UjRYUXRaTkE?oc=5",
       "medio": "Infobae",
       "tipo_fuente": "press",
-      "publicado": "2026-08-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Sismo deja 111 muertos y 1.575 viviendas afectadas: así puede ayudar - Forbes Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWx1OHoxbzFLZk05M3B5V3JUUkFseURaSkJ4a3h5bk9DTUswclF5VEh1U0ZPOGtYSVlESjFjVE5HcmF1dGsyanBVRDJnMElMNm4yRkJGajc1VmE2bDNINWVwMDlzS0w1ejJtODdKaGN6WTdhQmdiRzN1Qk9jY1R4TlM4amMzMGM5cmhEVmVJM1YzWkxUaFpVVmV1bnJPcVotYzNYa0NqNkY0QlhN?oc=5",
-      "medio": "Forbes Colombia",
-      "tipo_fuente": "unverified",
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
@@ -886,6 +818,16 @@
       "publicado": "2026-08-10T07:00:00.000Z",
       "pcode": "CO17001",
       "municipio": "Manizales"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Cali: estos son los centros de acopio y albergues habilitados tras el terremoto de 7,4 en Colombia; conoce qué ayudas se necesitan - Newsroom RCN Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHNkTWxEeEZNd25IenF5QnB6WDJzYXc4cDFFdTM4dHFjUGN6NUNzMURXNVIyYWdDQ2E4WVhGTkR6SWJ2blhqUHdIZjVoWjV4TkR0UWhOYllTYWRQVmxpcC15RkU2d2VZSnhYLWtYQ0ZNWVVIVkVEOExIR1NiODhINE5YYUo4dFQzSklEX2Q3cTdab2lHM2I2LUhKcTdzMUozQnc4bDlXQThOWkJpLVZvaHlvTHdsOGphbGl2UTNSZVVZbHpCU1J5M2xydkpaSFgxM1didGF1MXlieVJoaGlEUFYzWmc0bEVxM21FbGdJTDdvQi1pb0lzdGZKdw?oc=5",
+      "medio": "Newsroom RCN Radio",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
     },
     {
       "tipo": "edificacion_danada",
