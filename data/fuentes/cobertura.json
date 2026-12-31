@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-31T17:38:44.769Z",
+  "generado": "2026-12-31T22:59:58.446Z",
   "umbral_mmi": 6,
   "nota": "Qué medios han publicado sobre cada municipio golpeado, contado a partir de las notas recogidas. Un municipio con cero notas NO es un municipio sin daños: es uno del que no tenemos información. No es una medida de daño ni un orden de prioridad.",
   "resumen": {
-    "municipios_considerados": 153,
-    "con_notas": 39,
+    "municipios_considerados": 155,
+    "con_notas": 41,
     "sin_notas": 114,
     "poblacion_sin_notas": 3418942,
-    "medios_distintos": 93
+    "medios_distintos": 94
   },
   "municipios": [
     {
@@ -16,12 +16,12 @@
       "departamento": "Risaralda",
       "mmi": 8.2,
       "poblacion": 235337,
-      "notas": 86,
+      "notas": 87,
       "ultima": "2026-12-29T19:45:14.000Z",
       "medios": [
         {
           "nombre": "Dosquebradas",
-          "notas": 38,
+          "notas": 39,
           "ultima": "2026-12-28T23:50:14.000Z"
         },
         {
@@ -156,14 +156,14 @@
           "ultima": "2026-12-01T08:00:00.000Z"
         },
         {
-          "nombre": "El Diario (Pereira)",
-          "notas": 5,
-          "ultima": "2026-12-31T14:09:48.000Z"
-        },
-        {
           "nombre": "Revista Semana",
           "notas": 5,
           "ultima": "2026-11-13T08:00:00.000Z"
+        },
+        {
+          "nombre": "El Diario (Pereira)",
+          "notas": 4,
+          "ultima": "2026-12-31T14:09:48.000Z"
         },
         {
           "nombre": "Infobae",
@@ -211,7 +211,7 @@
           "ultima": "2026-12-22T20:46:40.000Z"
         },
         {
-          "nombre": "El Norte",
+          "nombre": "elnorte.com.co",
           "notas": 1,
           "ultima": "2026-12-22T19:55:28.000Z"
         },
@@ -219,6 +219,11 @@
           "nombre": "Blu Radio",
           "notas": 1,
           "ultima": "2026-12-21T17:49:15.000Z"
+        },
+        {
+          "nombre": "El Norte Hoy",
+          "notas": 1,
+          "ultima": "2026-12-16T08:00:00.000Z"
         },
         {
           "nombre": "El Expreso",
@@ -369,12 +374,12 @@
       "departamento": "Chocó",
       "mmi": 7.9,
       "poblacion": 5167,
-      "notas": 18,
+      "notas": 17,
       "ultima": "2026-11-10T12:26:37.000Z",
       "medios": [
         {
           "nombre": "Facebook",
-          "notas": 5,
+          "notas": 4,
           "ultima": "2026-08-10T07:00:00.000Z"
         },
         {
@@ -578,7 +583,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.8,
       "poblacion": 38029,
-      "notas": 27,
+      "notas": 26,
       "ultima": "2026-12-15T08:00:00.000Z",
       "medios": [
         {
@@ -617,12 +622,12 @@
           "ultima": "2026-11-23T08:00:00.000Z"
         },
         {
-          "nombre": "Diario La Libertad",
+          "nombre": "Canal 1 En vivo",
           "notas": 1,
           "ultima": "2026-11-11T08:00:00.000Z"
         },
         {
-          "nombre": "Canal 1 En vivo",
+          "nombre": "Diario La Libertad",
           "notas": 1,
           "ultima": "2026-11-11T08:00:00.000Z"
         },
@@ -653,11 +658,6 @@
         },
         {
           "nombre": "Vanguardia",
-          "notas": 1,
-          "ultima": "2026-08-11T07:00:00.000Z"
-        },
-        {
-          "nombre": "elnortehoy.com",
           "notas": 1,
           "ultima": "2026-08-11T07:00:00.000Z"
         }
@@ -1281,7 +1281,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.1,
       "poblacion": 2337182,
-      "notas": 53,
+      "notas": 54,
       "ultima": "2026-12-31T00:44:12.000Z",
       "medios": [
         {
@@ -1305,6 +1305,11 @@
           "ultima": "2026-08-23T07:00:00.000Z"
         },
         {
+          "nombre": "Infobae",
+          "notas": 3,
+          "ultima": "2026-11-13T08:00:00.000Z"
+        },
+        {
           "nombre": "El País (Cali)",
           "notas": 2,
           "ultima": "2026-12-31T00:44:12.000Z"
@@ -1313,11 +1318,6 @@
           "nombre": "Canal 1 En vivo",
           "notas": 2,
           "ultima": "2026-12-19T02:54:52.000Z"
-        },
-        {
-          "nombre": "Infobae",
-          "notas": 2,
-          "ultima": "2026-08-20T07:00:00.000Z"
         },
         {
           "nombre": "Pulzo",
@@ -1365,9 +1365,9 @@
           "ultima": "2026-11-19T08:00:00.000Z"
         },
         {
-          "nombre": "Eje21",
+          "nombre": "Yahoo",
           "notas": 1,
-          "ultima": "2026-11-13T08:00:00.000Z"
+          "ultima": "2026-11-12T08:00:00.000Z"
         },
         {
           "nombre": "Revista Semana",
@@ -1835,9 +1835,14 @@
       "departamento": "Tolima",
       "mmi": 6.5,
       "poblacion": 51317,
-      "notas": 1,
-      "ultima": "2026-11-03T08:00:00.000Z",
+      "notas": 2,
+      "ultima": "2026-12-31T20:19:11.000Z",
       "medios": [
+        {
+          "nombre": "El Nuevo Día (Ibagué)",
+          "notas": 1,
+          "ultima": "2026-12-31T20:19:11.000Z"
+        },
         {
           "nombre": "Revista Semana",
           "notas": 1,
@@ -1978,12 +1983,12 @@
       "mmi": 6.3,
       "poblacion": 549432,
       "notas": 3,
-      "ultima": "2026-12-31T15:29:54.000Z",
+      "ultima": "2026-12-31T21:45:34.000Z",
       "medios": [
         {
           "nombre": "El Nuevo Día (Ibagué)",
           "notas": 1,
-          "ultima": "2026-12-31T15:29:54.000Z"
+          "ultima": "2026-12-31T21:45:34.000Z"
         },
         {
           "nombre": "El Cronista",
@@ -2203,6 +2208,38 @@
       "medios": []
     },
     {
+      "pcode": "CO73067",
+      "nombre": "Ataco",
+      "departamento": "Tolima",
+      "mmi": 5.8,
+      "poblacion": 19238,
+      "notas": 1,
+      "ultima": "2026-12-31T20:00:19.000Z",
+      "medios": [
+        {
+          "nombre": "El Nuevo Día (Ibagué)",
+          "notas": 1,
+          "ultima": "2026-12-31T20:00:19.000Z"
+        }
+      ]
+    },
+    {
+      "pcode": "CO05360",
+      "nombre": "Itagüí",
+      "departamento": "Antioquia",
+      "mmi": 5.6,
+      "poblacion": 313667,
+      "notas": 1,
+      "ultima": "2026-12-24T05:35:44.000Z",
+      "medios": [
+        {
+          "nombre": "El Colombiano",
+          "notas": 1,
+          "ultima": "2026-12-24T05:35:44.000Z"
+        }
+      ]
+    },
+    {
       "pcode": "CO17867",
       "nombre": "Victoria",
       "departamento": "Caldas",
@@ -2303,14 +2340,9 @@
       "departamento": "Antioquia",
       "mmi": 5,
       "poblacion": 73039,
-      "notas": 2,
-      "ultima": "2026-08-21T07:00:00.000Z",
+      "notas": 1,
+      "ultima": "2026-08-13T07:00:00.000Z",
       "medios": [
-        {
-          "nombre": "Revista Semana",
-          "notas": 1,
-          "ultima": "2026-08-21T07:00:00.000Z"
-        },
         {
           "nombre": "MiOriente",
           "notas": 1,
@@ -2394,12 +2426,12 @@
       "mmi": 4.2,
       "poblacion": 10568,
       "notas": 1,
-      "ultima": "2025-06-09T07:00:00.000Z",
+      "ultima": "2025-06-08T07:00:00.000Z",
       "medios": [
         {
           "nombre": "El Tiempo",
           "notas": 1,
-          "ultima": "2025-06-09T07:00:00.000Z"
+          "ultima": "2025-06-08T07:00:00.000Z"
         }
       ]
     },
