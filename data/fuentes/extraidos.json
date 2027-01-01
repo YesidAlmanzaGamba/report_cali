@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T12:00:35.163Z",
+  "generado": "2027-01-01T20:13:04.713Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -12,14 +12,6 @@
       "publicado": "2026-12-29T14:19:02.000Z",
       "pcode": "CO66001",
       "municipio": "Pereira"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Gobierno asignó 1.742 cupos para reparación de viviendas averiadas por el terremoto en el Chocó: 809 urbanos y 933 rurales",
-      "enlace": "https://choco7dias.com/gobierno-asigno-1-742-cupos-para-reparacion-de-viviendas-averiadas-por-el-terremoto-en-el-choco-809-urbanos-y-933-rurales/",
-      "medio": "Chocó 7 Días",
-      "tipo_fuente": "press",
-      "publicado": "2026-12-26T15:33:16.000Z"
     },
     {
       "tipo": "edificacion_danada",
@@ -102,6 +94,14 @@
       "publicado": "2026-10-10T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_danada",
+      "titulo": "Víctimas del terremoto en Colombia: balance de la UNGRD confirma 335 fallecidos y 244 mil viviendas dañada - La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemJ2R09kUmNwcnl6enNoUGxfV2kzbm54R3NaNEdFRE1wV0MtZ18wVVhZdk04V0Z2VXYtNnVnbU9HV0ZnTDNvU2VQOXItcW1TRnVTR0R3X2ZtU1ViR0ZYdTBfenJuN0RlRU14dDNuMlVoLWJ6ZnhhVHFPLXpxb2R0SklCLWZGeU5Qc2JCMzZHSW80MHdTaE1XTlJocjg1RlpNaEZZ0gGjAUFVX3lxTFBtVU5kTWZhaV9nR1dPWTZDcnNQbngwSXRKdHh5VnFFQ3dSVzlTX21TOGNWZFNmTlVzTVRrMWtXMXNLU1VScnVYZUVFbnhKOXUxTnp5SjJJWldocWY1TzRGVmhOUUtFcUJWR1o4ekN0ZUZmdDM2MzZrTmw4ZFNIbmlmZ1dDZ3hsa211SFNSaFV5NXplNkx3TVJpdnNmeHRzLWdnTUE?oc=5",
+      "medio": "La FM",
+      "tipo_fuente": "press",
+      "publicado": "2026-10-10T07:00:00.000Z"
+    },
+    {
       "tipo": "edificacion_colapsada",
       "titulo": "Dan primer balance de heridos y edificios colapsados tras terremoto de 7,7 en Panamá y fuertes réplicas: descartan por ahora pedir ayuda internacional - El Tiempo",
       "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbEVPQndXR3FlSkVnc0kzempLLUNhZ1RKWUFaMl95R3dxVldBOXNWRG5xbjF3c2tUa0xyTUFSbndJZ1U2dVNralRRbnA0QkhpWXJuTkJZa2lVN1h1b1VjVC1GX2xadDBZV1NOUDhBMnRscWFRZ0tVR3NNbnlCeEVTLWU2R3pkUzNndUNPT2cwejRnWWFicC0zQjZuMzFBMWJ3cDJlRGlQZWxJSTNvT2gxcGJNYXRlaEN5alh2Y1lhWnVWLWpZYkllLWlHMXl1OV9hcEdQS1BIQXVWd2dDVlZfRjhHTGMtUHBJQlRlNFZlWHFtZWV6aF9oREhxNUZ0Smdxek9vZ3A0WWtobUozaVpuc0hlWnB4dEhobDd6d2tPMkhCSHcxNjFFVDJ30gGvAkFVX3lxTE5GUm1OcTdHN2YtYkxhSFplQVN5UFFVM3d4Vmxpb0QySjBtc2NiRXlmd0t2OFV0c2lPTWJfRm1uaTlncjFGSllJNDczQTk0dWFHMVZDYXFmY0NPWkUxZjlueG1xcThuN28xSkhZczlNdWlLZDd4aWxxSTMzUXZSbzB4QXRWUnhEcTJUOUNtVWZsT0ZSM284azc5YzNMNDAtb3ltZi1iYWlFNU5QMWtScUt0M1plX2ZtcGUzdDdEZjhpMHhHLTlFZFR3WnFPQnA1NzhFLXY5Q3EzdFB1dFNhYlRFRzNqZ0VlUUxUTExSTnFIa053dzh0WjkyMHFWdk9EMGJZRGNKVDNValdzcjBwSl9GQ3hPR3F2Y0xVcW5LcXBxQzIwcmVKYjc4bXZIaEtsRQ?oc=5",
@@ -114,14 +114,6 @@
       "titulo": "Terremoto de 7.7 en Panamá dejó cerca de 30 heridos, daños en 188 escuelas, viviendas, hospitales y edificios colapsados | El Colombiano - El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmVqYzFfWGVra0hxNEVaQTY1cS01SEsySm1Pdk15WHZGaTQ5MG1FTVBLTTFNYVU5bG10WUhranFzTXlJYnJrY1VveHZDeXJqZkVTUWpXdGl3RUtxVlZZYVprSEdHRkdUcFZWa2o1bVVHWTR6UDJlTGlxVmxrZnhxcG0tN1ljWXdYTC1YQWd6RzBUMXRTS2tyQk54anRMYk1wVUYweF9pNXU2QXRULVI2bHYxNmw4Y0lLS2fSAb8BQVVfeXFMTThFYXNabE52dzFBY2tZMlpOVDZsV3Y5VndyMmhTSDZHNi1CT1FRXzlKVzIyZUx0WHFNdXZHdTlRalIzdDdSZXZmS3Z6YXFSMDhNbEUzdGlGYk1KamhfandMU2xQeW9FbU1BX2w0bXo3OTJydDJDMVZfazY2dkU2Y0FxTlVtQjRGczQ1N1FQeXdIU2xWMF9pYzAxeVh2WDYzQ2JJZlg3cDBWb0N1SHpzVG1leHRKTkpoRk9Rc1lhazA?oc=5",
       "medio": "El Colombiano",
-      "tipo_fuente": "press",
-      "publicado": "2026-10-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Víctimas del terremoto en Colombia: balance de la UNGRD confirma 335 fallecidos y 244 mil viviendas dañada - La FM",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemJ2R09kUmNwcnl6enNoUGxfV2kzbm54R3NaNEdFRE1wV0MtZ18wVVhZdk04V0Z2VXYtNnVnbU9HV0ZnTDNvU2VQOXItcW1TRnVTR0R3X2ZtU1ViR0ZYdTBfenJuN0RlRU14dDNuMlVoLWJ6ZnhhVHFPLXpxb2R0SklCLWZGeU5Qc2JCMzZHSW80MHdTaE1XTlJocjg1RlpNaEZZ0gGjAUFVX3lxTFBtVU5kTWZhaV9nR1dPWTZDcnNQbngwSXRKdHh5VnFFQ3dSVzlTX21TOGNWZFNmTlVzTVRrMWtXMXNLU1VScnVYZUVFbnhKOXUxTnp5SjJJWldocWY1TzRGVmhOUUtFcUJWR1o4ekN0ZUZmdDM2MzZrTmw4ZFNIbmlmZ1dDZ3hsa211SFNSaFV5NXplNkx3TVJpdnNmeHRzLWdnTUE?oc=5",
-      "medio": "La FM",
       "tipo_fuente": "press",
       "publicado": "2026-10-10T07:00:00.000Z"
     },
@@ -344,9 +336,9 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "Cali realizará peritaje a edificios colapsados tras el terremoto - City Tv",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjN4RmFucjRPQm9kRVBCLVpsVTBmSjBHbk80VEdIemVFcjZtb1YtTzVMLUQwR0ZTRV9lNnEzam9BR2lfNlBiTThnYWhVRHhEd1ZlTDE3c2tkQUEyb0xsa1puTVp0aWQ0SV9sRURxeGZtTUZKMXlWbnRGN2JXWHNkVF9CTHdsdURnMlpHM25YVXdINkZES3JjNFBoNERwRDZEVTVlNTlySjUzZmMxdkhUZVdxU0lVbHNDdl81ZzhJUUQtUlJCaGc0SXVR?oc=5",
-      "medio": "City Tv",
+      "titulo": "Cali investigará si hubo fallas o corrupción en edificios colapsados por terremoto de magnitud 7,4 - El Comercio Perú",
+      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPakR6cEJIT05xM0RlRjlPRFBwRk95THdNYkNyQ1YzZXdqQVZDZDJMcXdna0RPMXNkbnlPSlhVR1h4eTFJZVRoYkJYYzlCY1pWdWpNblFxSDc3dEgyUC14WjNkNklVb05PN3h4RzlNbUVCaU41RUxkQ0pwWXdzSGVOWnJoWmNiMzZYZHV0MFN0YkFpVU96a2xnZmlBVFg0dVVtUFpxVnE3blhIOWM3M3Y1b3FSTklkTW90dHhjbURjdF9JbmQtM1Bsb3R5TGpBUXBPS3ZMRi1MdW5nak15RDE5WUZudWhBOV9JcDRhc2FhR1ZpclJ2MkJJZmRsOGN2MjVCOUZLR1NUYzNMSThxN2pKY21DaURCZkpq0gGsAkFVX3lxTE00bHkzWTNydWtDRE9maVZZd1RyanJtODdJY3NrWHd1MFBPOE9FQl84ZTNvdkdpMzhTOG1ObXBGMUNqWDdqM3lpdTlRXzZoN3ZTTGo5azdNNnhxT1k1UGFoOVMwTXNaVzZrbnlEMVhHanBSeUxBcTh3d1QtVTF0bjJWN2V4WGRDMXE1UFJaYUo5RXUzVzNOU1prTjBvbkNlWm8tb2ZWUzJUY29XOHMyNlFjQ0NaMVFBeDU1WHl6RjBVdnhDdGVJLUU4cDJBN1I0Nkx6YXFwUlJyZy1yZjNYWjBoMU5adjhkQTJsTzJlM1lhV2NOQ1ZOQ1M5enZ2V0hLSEVnRlhjSHJUVkNyLU4zSVdNLXRQT2xNOGhjQTJ5MWNwcDJ5V0hjcnVMdjFTbQ?oc=5",
+      "medio": "El Comercio Perú",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-19T07:00:00.000Z",
       "pcode": "CO76001",
@@ -354,9 +346,9 @@
     },
     {
       "tipo": "edificacion_colapsada",
-      "titulo": "Cali investigará si hubo fallas o corrupción en edificios colapsados por terremoto de magnitud 7,4 - El Comercio Perú",
-      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPakR6cEJIT05xM0RlRjlPRFBwRk95THdNYkNyQ1YzZXdqQVZDZDJMcXdna0RPMXNkbnlPSlhVR1h4eTFJZVRoYkJYYzlCY1pWdWpNblFxSDc3dEgyUC14WjNkNklVb05PN3h4RzlNbUVCaU41RUxkQ0pwWXdzSGVOWnJoWmNiMzZYZHV0MFN0YkFpVU96a2xnZmlBVFg0dVVtUFpxVnE3blhIOWM3M3Y1b3FSTklkTW90dHhjbURjdF9JbmQtM1Bsb3R5TGpBUXBPS3ZMRi1MdW5nak15RDE5WUZudWhBOV9JcDRhc2FhR1ZpclJ2MkJJZmRsOGN2MjVCOUZLR1NUYzNMSThxN2pKY21DaURCZkpq0gGsAkFVX3lxTE00bHkzWTNydWtDRE9maVZZd1RyanJtODdJY3NrWHd1MFBPOE9FQl84ZTNvdkdpMzhTOG1ObXBGMUNqWDdqM3lpdTlRXzZoN3ZTTGo5azdNNnhxT1k1UGFoOVMwTXNaVzZrbnlEMVhHanBSeUxBcTh3d1QtVTF0bjJWN2V4WGRDMXE1UFJaYUo5RXUzVzNOU1prTjBvbkNlWm8tb2ZWUzJUY29XOHMyNlFjQ0NaMVFBeDU1WHl6RjBVdnhDdGVJLUU4cDJBN1I0Nkx6YXFwUlJyZy1yZjNYWjBoMU5adjhkQTJsTzJlM1lhV2NOQ1ZOQ1M5enZ2V0hLSEVnRlhjSHJUVkNyLU4zSVdNLXRQT2xNOGhjQTJ5MWNwcDJ5V0hjcnVMdjFTbQ?oc=5",
-      "medio": "El Comercio Perú",
+      "titulo": "Cali realizará peritaje a edificios colapsados tras el terremoto - City Tv",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjN4RmFucjRPQm9kRVBCLVpsVTBmSjBHbk80VEdIemVFcjZtb1YtTzVMLUQwR0ZTRV9lNnEzam9BR2lfNlBiTThnYWhVRHhEd1ZlTDE3c2tkQUEyb0xsa1puTVp0aWQ0SV9sRURxeGZtTUZKMXlWbnRGN2JXWHNkVF9CTHdsdURnMlpHM25YVXdINkZES3JjNFBoNERwRDZEVTVlNTlySjUzZmMxdkhUZVdxU0lVbHNDdl81ZzhJUUQtUlJCaGc0SXVR?oc=5",
+      "medio": "City Tv",
       "tipo_fuente": "unverified",
       "publicado": "2026-08-19T07:00:00.000Z",
       "pcode": "CO76001",
@@ -447,16 +439,6 @@
       "publicado": "2026-08-15T07:00:00.000Z",
       "pcode": "CO76400",
       "municipio": "La Unión"
-    },
-    {
-      "tipo": "edificacion_colapsada",
-      "titulo": "La esperanza resurge en Colombia con aparentes señales de vida en edificios colapsados por terremoto - AP News",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVI3TzJ1OEJ1eW95Znp2Z3ZpS0R0bTRWOEJrZGotY0JVazZzbU0tSGM0bEdmVXVFN3prdHZqWEhRWDRIZko4cHVjY3Zod0FxUnZTWTJTeFdnVGNHaGIxTEZmWlZSckZuMjlkUHhSN1lVcVJlRWpHLWJiRVgxTUwxVWd6VEs4aTIzdzVLUWNkaTZ0M2ZzNUdleGJpY3R0d2RiYXdZRW5Tenk4X2VFN0lSRG9oZ3Q?oc=5",
-      "medio": "AP News",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-14T07:00:00.000Z",
-      "pcode": "CO54385",
-      "municipio": "La Esperanza"
     },
     {
       "tipo": "edificacion_danada",
@@ -613,6 +595,16 @@
       "publicado": "2026-08-12T07:00:00.000Z"
     },
     {
+      "tipo": "edificacion_colapsada",
+      "titulo": "🇨🇴 Imágenes captadas con drones muestran la magnitud de la devastación en Pereira, Colombia, tras el potente terremoto de 7.4 que sacudió el occidente del país.\n\nEdificios colapsados, calles cubiertas de escombros y equipos de emergencia que continúan las labores de búsqueda y rescate en las zonas más afectadas. El sismo, con epicentro cerca de San José del Palmar, Chocó, también provocó daños en Cali y Manizales.\n\nEl terremoto deja hasta ahora 250 personas fallecidas y más de tres mil heridas, de acuerdo con Asocapitales. Las labores de rescate continúan en las zonas afectadas. El Servicio Geológico de Colombia lo calificó como el terremoto más fuerte registrado en el país en el siglo XXI.\n\n#MilenioInforma #MILENIONoticias #colombia #sismo #pereira - Facebook",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbmU1Q2ZMYi02UFZqbGNFRXdLajhYeXRtMktHeWRneTl2UFFPMl84UW1fZllrcmlGWDljay15b21UZUpNYkNMa3JGMDdhRDhkdkVWai02YTAyNFlXVy0wZEdLSTlsUlhLR0R1ajh2UWdVaW5zMDhMbUF6WU51cDZDdDJsR0NwYklYd0F5Q3hIdW1aWllKUmphTzZ4YnF2Q0tkSnFwQjFVam5OSFBiMTRHVDZlYmRRSzFfdVBIdnRKWVg2Z0pOc3lrdUZBbHBRUW1oMWNQVDFuY2xFX2gwRzhKV1ZZVF8tQ1hZ?oc=5",
+      "medio": "Facebook",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-12T07:00:00.000Z",
+      "pcode": "CO27660",
+      "municipio": "San José del Palmar"
+    },
+    {
       "tipo": "centro_acopio",
       "titulo": "Donaciones, centros de acopio y reconstrucción de viviendas: cantantes colombianos movilizan ayuda y solidaridad para los afectados por el terremoto - Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREpnYmlhQ3VRTGwzSThtUGZZZ2NhYWRpeTlnWjRfMklCdlZKTjFtbTVuallnMjQ5R0YyZU5vT0xmM3RMd3pLbVcydjF4OTVEa3pqTXJzQUFaOF9jUGlXbS1PV0VOZUw2eGI3M1NyN0VieUYzaDJyYUFHQkVZazBvdEx3ekFPTzVoWEd1b2RYcmVQa2pvTkl4cmpUN3dsNHAzV3VKNXlUV3RHbWNmSDRabUwxVDk1SDdNcFF3cThrTkxicXlqeGhDLU41R2ZBMlJJV3RROUZjYjJ4bHZ6WjhEc3M0OEUyRDVNZGxpcGNiX2dVZjd4QUdORXJpOHJZSkloUzBKb21GR3FwYU1vSmdfUWhWZmdudG9OcmlV0gG2AkFVX3lxTFBJUUpXM18tZGNNdkZMOFN5WE0xUC1hQUZOdkxoaUpTOVJSZjE3Q0ZjbFliTks0V2Zza3FkV2gtN2Q4WWFXcEtiN1VwYVBodnhqOTBIaDU4dG9uOVFuZnJsVFp0RTUyZUlqRWlzZGh0QjQyd19rVHRRendkdVhMWkRIcWNOTHpFWmsxYUdFbnNmWDczcDA5WUxMWVYzRV9wVXJPbm53ZXEyWngtTVdMVXVWOXlrS0tsMUt1eElvdGdncWp3b00xV1NKWl9hUzBicGJWX2JjeEF3R1I1U3JDOC1vTW9od2JRak0yLW1jVm1LNFUtaDdsRE5mdHh6Qi1FRVk4Nk14aDNPMl9HSVlKdzRSRDNnMkZfUk1YcG9GVDBxMk16Q09XU3NtU1hhaXpqVUNGSkRrS0E?oc=5",
@@ -647,16 +639,6 @@
       "publicado": "2026-08-12T07:00:00.000Z",
       "pcode": "CO66170",
       "municipio": "Dosquebradas"
-    },
-    {
-      "tipo": "via_bloqueada",
-      "titulo": "El norte del Valle en vilo: La Victoria permanece con el puente cerrado y cientos de damnificados tras el sismo - CiudadRegion",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0gyS0tUYTBSbkhaLUhRSHhqMjlBaVBNRnBDQm1nd2RBZ1dhTHJDdXFHRTA1U3BkcG9TbDYyRWt0ZExVTk9VWm53NlpxUmQ5YVp3NVRjS0ZNUEg4V19oSmtPQTBPREJYQnlDT2JPV2FYaEQ1VjdxNks4YlZHd1dEWUNZMnVNSTduQml5X3gzTlZIc29fSkZvWC1fSXdDdUhrT1ZqTTI2NGl6TmZwU3RzcXRXYzNiaVVWMDNQenh4Z3VqMVVxSFZTZkdR?oc=5",
-      "medio": "CiudadRegion",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-12T07:00:00.000Z",
-      "pcode": "CO76403",
-      "municipio": "La Victoria"
     },
     {
       "tipo": "edificacion_colapsada",
@@ -860,6 +842,16 @@
       "publicado": "2026-08-10T07:00:00.000Z"
     },
     {
+      "tipo": "albergue",
+      "titulo": "Cali: estos son los centros de acopio y albergues habilitados tras el terremoto de 7,4 en Colombia; conoce qué ayudas se necesitan - Newsroom RCN Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHNkTWxEeEZNd25IenF5QnB6WDJzYXc4cDFFdTM4dHFjUGN6NUNzMURXNVIyYWdDQ2E4WVhGTkR6SWJ2blhqUHdIZjVoWjV4TkR0UWhOYllTYWRQVmxpcC15RkU2d2VZSnhYLWtYQ0ZNWVVIVkVEOExIR1NiODhINE5YYUo4dFQzSklEX2Q3cTdab2lHM2I2LUhKcTdzMUozQnc4bDlXQThOWkJpLVZvaHlvTHdsOGphbGl2UTNSZVVZbHpCU1J5M2xydkpaSFgxM1didGF1MXlieVJoaGlEUFYzWmc0bEVxM21FbGdJTDdvQi1pb0lzdGZKdw?oc=5",
+      "medio": "Newsroom RCN Radio",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO76001",
+      "municipio": "Cali"
+    },
+    {
       "tipo": "centro_acopio",
       "titulo": "Terremoto en Colombia | Puntos de acopio en varias ciudades, alimentos e insumos que se necesitan - Minuto60",
       "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVI4UFIxUjNhaDY0LUszZUxrYnpObll3TzktQ0NMSWdVYUZqQ2pJMzZ5SGxTSTc4b3h6ci1pRm1abWVfaHZnY2lncmU3cF9ZWFV5X2FNQUVwblJySzBhLXMyZ1QzOE5Eb1lubGY1ZHZoU19RdDJwYm54Qk5Oc2pZbHhsRkRpSTZMbXh5UUIxRQ?oc=5",
@@ -890,16 +882,6 @@
       "medio": "Publimetro Colombia",
       "tipo_fuente": "press",
       "publicado": "2026-08-10T07:00:00.000Z"
-    },
-    {
-      "tipo": "albergue",
-      "titulo": "Cali: estos son los centros de acopio y albergues habilitados tras el terremoto de 7,4 en Colombia; conoce qué ayudas se necesitan - Newsroom RCN Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHNkTWxEeEZNd25IenF5QnB6WDJzYXc4cDFFdTM4dHFjUGN6NUNzMURXNVIyYWdDQ2E4WVhGTkR6SWJ2blhqUHdIZjVoWjV4TkR0UWhOYllTYWRQVmxpcC15RkU2d2VZSnhYLWtYQ0ZNWVVIVkVEOExIR1NiODhINE5YYUo4dFQzSklEX2Q3cTdab2lHM2I2LUhKcTdzMUozQnc4bDlXQThOWkJpLVZvaHlvTHdsOGphbGl2UTNSZVVZbHpCU1J5M2xydkpaSFgxM1didGF1MXlieVJoaGlEUFYzWmc0bEVxM21FbGdJTDdvQi1pb0lzdGZKdw?oc=5",
-      "medio": "Newsroom RCN Radio",
-      "tipo_fuente": "press",
-      "publicado": "2026-08-10T07:00:00.000Z",
-      "pcode": "CO76001",
-      "municipio": "Cali"
     },
     {
       "tipo": "edificacion_danada",
