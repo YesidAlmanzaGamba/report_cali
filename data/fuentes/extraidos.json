@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T07:59:50.748Z",
+  "generado": "2027-01-02T15:12:01.349Z",
   "nota": "Sugerencias extraídas de titulares para revisión humana. NO son datos publicados: hay que confirmarlas y pasarlas a curated/incidentes.json.",
   "reglas": "packages/ingest/src/extraccion/reglas.ts",
   "sugerencias": [
@@ -84,14 +84,6 @@
       "medio": "Mundo UR",
       "tipo_fuente": "unverified",
       "publicado": "2026-10-30T07:00:00.000Z"
-    },
-    {
-      "tipo": "edificacion_danada",
-      "titulo": "Madera incautada será utilizada para reconstruir las estructuras afectadas por el terremoto del 10 de agosto: la CAR explicó la medida - Infobae",
-      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPc2x5V1BiV1EyQjFxekx1UjlNY21uaVRONllqU0lpb0p3OTREZnEzbW83eUo1MGhXYUpmMmFqNHZCdmQ3cnA3cEZYa3dQRVZ0VzBCWXpBSGNBejBLTTRSVDdhVDRpSERVZTdkTVFNM183bmtGTUNscmJUdzl1bklXSDdMYUpDM1NlYlI4Q0FOVjBlZHB6OFdCYUY3MWN0Wm9lQ3V6UFUzVlkya01RclZHTzR1ZnBCM01meHF0eTZuZWJ5X1hCanRacHl4c0NQbHQxZm81OElhOWZJeWVtcmNPSHIxWUp6dTJkSlNZMW9WTlpLNGM0RnV2LV9ackxTdXNLVG5rcUpFOE1IUdIBpAJBVV95cUxPdDlnT1BJSWhTaURUMFhXZWhlY0RmOURDVWc0TzhwbGtDa3NydDJIY0RmV0x3R2lRZW96X1gyR2d6MlhIX2xrMzEyT0tBZ1J1ckQ0bGNnMnBZemNwbDIycDVtMGhWaXVfR2JodTdERWJNMS04OEZGYkV3b1IxeWo0dnlZZC1GRmFGUlFuZDVNVGVxdEVTTjFXSldDeDllNEpTdXlTNlU0NzJYUF9sVVlHbTVhdUdvZGNkajBEcEFISWdEV2F2c084V3lrc3I1ZTM2M3VlSmxWaHBPMmNVc1JaSm1wRmNERVlVb1lMQ1NUYTNKU1RsRXNRM2FDcG5OQUtfRW1CVktNekM2SEpucE1HYVE1RHRVUi1RYWdDeklGYnkwMVN1?oc=5",
-      "medio": "Infobae",
-      "tipo_fuente": "press",
-      "publicado": "2026-10-28T07:00:00.000Z"
     },
     {
       "tipo": "edificacion_danada",
@@ -449,6 +441,16 @@
       "municipio": "La Unión"
     },
     {
+      "tipo": "edificacion_colapsada",
+      "titulo": "La esperanza resurge en Colombia con aparentes señales de vida en edificios colapsados por terremoto - AP News",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVI3TzJ1OEJ1eW95Znp2Z3ZpS0R0bTRWOEJrZGotY0JVazZzbU0tSGM0bEdmVXVFN3prdHZqWEhRWDRIZko4cHVjY3Zod0FxUnZTWTJTeFdnVGNHaGIxTEZmWlZSckZuMjlkUHhSN1lVcVJlRWpHLWJiRVgxTUwxVWd6VEs4aTIzdzVLUWNkaTZ0M2ZzNUdleGJpY3R0d2RiYXdZRW5Tenk4X2VFN0lSRG9oZ3Q?oc=5",
+      "medio": "AP News",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-14T07:00:00.000Z",
+      "pcode": "CO54385",
+      "municipio": "La Esperanza"
+    },
+    {
       "tipo": "edificacion_danada",
       "titulo": "La gran amenaza que se cierne sobre Cali: el colapso de cientos de edificios dañados por el terremoto - ABC",
       "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGh3ajk5aWR4NEFaenBQSXBSejVCRDM1VzlFWkprTEp0R3NWVGpEYm9vWkl5NXFJeHBWTXBRZnZkaURzM3Q2NmpQUTV1VFl2WC1CZUF0OEp3elBEOUVFalNwS0l1aW1mZ0VXZWpRandLbmJaYnpjeXE0WURxU29makgtR21VeGNXX0JtaVIxdTItaEk4UXRrYWZ2SU9BaUc2OTVzTktB0gGrAUFVX3lxTFB6d0Q0bWZ5eVhFaFJSTDJZTHA5N0UyUjJyWTNxMU1qVXFGZmctNVc3cmlJWFRXcnU2SGZhdVNxR0ttamNfc0RQSDlMWjZFS2JGaW9YcFFyTHNTdGF6MXExVnIyZTd6Qk1XUXRWVjQwRklXbDNrLV9ZTEt4dHVJOHJ2V1JrNWQ0M1k2R1VsMnQzUHNQN3lXSTBDbGstVUs3Wnk2YUxsM1pPR2N6OA?oc=5",
@@ -477,16 +479,6 @@
       "publicado": "2026-08-14T07:00:00.000Z",
       "pcode": "CO41615",
       "municipio": "Rivera"
-    },
-    {
-      "tipo": "centro_acopio",
-      "titulo": "#Noti90 La fundación Zoológico de Cali informó a la ciudadanía que tras el sismo del pasado 10 de agosto los animales e infraestructura no tuvieron afectaciones; además anunciaron que habilitarán sus instalaciones como centro de acopio en coordinación con la Alcaldía para apoyar a las familias afectadas. \n\nLas personas podrán llevar ayudas humanitarias tales como: agua, elementos de aseo y alimentos no perecederos, hasta hoy viernes 14 de agosto de 9:00 am a 1:00 pm. - Facebook",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPX3NnV3FVdkxRaDcwbndZVWl6dlFrWFNTMnNYaHp1TV9URG5uN29sZEROZFBZYnE4UkIxUDFiQy1Oem10aUFOVGE5VnJhOS1xcTZzZFRYX3EzcG9PdlA3M0REY21IR21JTmhJTFJKT01nZklEd0x5Um5HT2ZDLTg2NHQtTXdVT1lOMDVrdzlCRTJzdXdQRUE5b2RiSFVtWVA2aUxYWEtQcFlkeWxTODdsbmpjcGZCWmhITXhHMTdOZmFramI4ZkNwZVVtMndCZ3d1cVVHbkdIdXJQR0FOWEUtcnB1V2Y4VnN4ZE5hNWNOUHpTRW80UEIxMjBKSkxHQQ?oc=5",
-      "medio": "Facebook",
-      "tipo_fuente": "unverified",
-      "publicado": "2026-08-14T07:00:00.000Z",
-      "pcode": "CO76001",
-      "municipio": "Cali"
     },
     {
       "tipo": "edificacion_danada",
@@ -555,6 +547,16 @@
       "medio": "El Tiempo",
       "tipo_fuente": "press",
       "publicado": "2026-08-13T07:00:00.000Z"
+    },
+    {
+      "tipo": "edificacion_colapsada",
+      "titulo": "Gobernador revela por qué tantas edificaciones colapsaron tras el terremoto en Pereira - La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ3ozMXctUjNBTkwxUzZ6Y0djck9lVTZCaTJjVEdLN2pTOXZ0amdxZVRWS1VjV3RtWGtEQXNOckZpQndHYVY2RUNHQmxTcS1QcS1MY3pJWEVxZTdoR05zbWcyY1lma3JZT204cU8xaEZTRnQ0M1dSXzlaSlRIZDk5NlI4WC1FNnpjWFVCN0Q0RnRnRndFVUhSSG00cTJuY3g3cXQ0MXBFNVB1TzlqSFdlU2E5WHhxaVlCUkxZZ2p30gG-AUFVX3lxTE53QWlvNi1Qck83eGR1OFFOa21XVDlzNTJKbXhVM0NHbDZOR2lnTFd0WkJPSWpKcnlmbzBKMkJtbC1UNHZSdzg4U3FDUkpoSzdteHFoSzluTndpTThMaXdnc3RieC1EeXNtUnVBY3RnZzBIY1FDRC12d3R2UGQ4Mng4N2tBWGdLb0JFai1tUFlMYXY3dXJVV3o1OTVBWHRHdjJmLVVWNU1fSW40dS1ER2kweEJSWl82c1NFMHZqd1E?oc=5",
+      "medio": "La FM",
+      "tipo_fuente": "press",
+      "publicado": "2026-08-13T07:00:00.000Z",
+      "pcode": "CO66001",
+      "municipio": "Pereira"
     },
     {
       "tipo": "centro_acopio",
@@ -898,6 +900,16 @@
       "medio": "Publimetro Colombia",
       "tipo_fuente": "press",
       "publicado": "2026-08-10T07:00:00.000Z"
+    },
+    {
+      "tipo": "albergue",
+      "titulo": "Alcaldía de Manizales solicitó no llevar temporalmente alimentos a los albergues de damnificados tras sismo - La Patria",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFFZRlRjOU5reHpHbmZiY1lCN1hRS01wYmxjMklTVFJ2a05WNjdoMFp4RE9FS2Z5VFg2UUZOeFhRQXZlc1pSejFtNzVXZUJodFJTZmtrNE1PWkJNc3hfalB4Q2FWNjFwd09UVXdQeFpWZlNUcmhYUE83M3UtUEs3RExEdFJJaS1FOTNDeEs3T0RVSlhMdW95LXRKQXg0TTN5QURzaEVHWlFPOXJrR0VjSlBiYXlDNlk?oc=5",
+      "medio": "La Patria",
+      "tipo_fuente": "unverified",
+      "publicado": "2026-08-10T07:00:00.000Z",
+      "pcode": "CO17001",
+      "municipio": "Manizales"
     },
     {
       "tipo": "edificacion_danada",
