@@ -1,13 +1,13 @@
 {
-  "generado": "2027-01-02T01:24:07.293Z",
+  "generado": "2027-01-02T07:59:50.751Z",
   "umbral_mmi": 6,
   "nota": "Qué medios han publicado sobre cada municipio golpeado, contado a partir de las notas recogidas. Un municipio con cero notas NO es un municipio sin daños: es uno del que no tenemos información. No es una medida de daño ni un orden de prioridad.",
   "resumen": {
-    "municipios_considerados": 151,
-    "con_notas": 36,
+    "municipios_considerados": 153,
+    "con_notas": 38,
     "sin_notas": 115,
     "poblacion_sin_notas": 3437774,
-    "medios_distintos": 90
+    "medios_distintos": 85
   },
   "municipios": [
     {
@@ -132,7 +132,7 @@
       "departamento": "Risaralda",
       "mmi": 8.2,
       "poblacion": 500806,
-      "notas": 70,
+      "notas": 69,
       "ultima": "2026-12-31T14:09:48.000Z",
       "medios": [
         {
@@ -147,7 +147,7 @@
         },
         {
           "nombre": "El Colombiano",
-          "notas": 6,
+          "notas": 5,
           "ultima": "2026-12-01T08:00:00.000Z"
         },
         {
@@ -203,7 +203,7 @@
         {
           "nombre": "Blu Radio",
           "notas": 1,
-          "ultima": "2026-12-21T17:49:15.000Z"
+          "ultima": "2026-12-21T08:00:00.000Z"
         },
         {
           "nombre": "El Norte Hoy",
@@ -475,13 +475,18 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.8,
       "poblacion": 35701,
-      "notas": 3,
+      "notas": 4,
       "ultima": "2026-08-27T07:00:00.000Z",
       "medios": [
         {
           "nombre": "Portafolio.co",
           "notas": 1,
           "ultima": "2026-08-27T07:00:00.000Z"
+        },
+        {
+          "nombre": "La Patria",
+          "notas": 1,
+          "ultima": "2026-08-17T07:00:00.000Z"
         },
         {
           "nombre": "La FM",
@@ -869,17 +874,12 @@
       "mmi": 7.5,
       "poblacion": 322388,
       "notas": 11,
-      "ultima": "2026-11-25T08:00:00.000Z",
+      "ultima": "2026-09-17T07:00:00.000Z",
       "medios": [
         {
           "nombre": "El País",
           "notas": 3,
           "ultima": "2026-09-16T07:00:00.000Z"
-        },
-        {
-          "nombre": "Diario Occidente",
-          "notas": 1,
-          "ultima": "2026-11-25T08:00:00.000Z"
         },
         {
           "nombre": "El Tiempo",
@@ -910,6 +910,11 @@
           "nombre": "El Tabloide",
           "notas": 1,
           "ultima": "2026-08-31T20:23:54.000Z"
+        },
+        {
+          "nombre": "Revista Semana",
+          "notas": 1,
+          "ultima": "2026-08-20T07:00:00.000Z"
         },
         {
           "nombre": "Proclama del Pacífico",
@@ -1249,23 +1254,23 @@
       "departamento": "Valle del Cauca",
       "mmi": 7.1,
       "poblacion": 2337182,
-      "notas": 54,
+      "notas": 52,
       "ultima": "2026-12-30T18:02:31.000Z",
       "medios": [
         {
           "nombre": "Facebook",
-          "notas": 9,
+          "notas": 8,
           "ultima": "2026-12-10T08:00:00.000Z"
+        },
+        {
+          "nombre": "Revista Semana",
+          "notas": 5,
+          "ultima": "2026-11-13T08:00:00.000Z"
         },
         {
           "nombre": "El Tiempo",
           "notas": 4,
           "ultima": "2026-12-12T08:00:00.000Z"
-        },
-        {
-          "nombre": "Revista Semana",
-          "notas": 4,
-          "ultima": "2026-11-13T08:00:00.000Z"
         },
         {
           "nombre": "Caracol Radio",
@@ -1304,11 +1309,6 @@
         },
         {
           "nombre": "Noticiero 90 Minutos",
-          "notas": 1,
-          "ultima": "2026-12-10T08:00:00.000Z"
-        },
-        {
-          "nombre": "HolaNews",
           "notas": 1,
           "ultima": "2026-12-10T08:00:00.000Z"
         },
@@ -1384,11 +1384,6 @@
         },
         {
           "nombre": "CAMBIO Colombia",
-          "notas": 1,
-          "ultima": "2026-08-12T07:00:00.000Z"
-        },
-        {
-          "nombre": "Telemedellín",
           "notas": 1,
           "ultima": "2026-08-12T07:00:00.000Z"
         },
@@ -1616,7 +1611,7 @@
       "departamento": "Valle del Cauca",
       "mmi": 6.9,
       "poblacion": 15784,
-      "notas": 3,
+      "notas": 2,
       "ultima": "2026-11-12T08:00:00.000Z",
       "medios": [
         {
@@ -1628,11 +1623,6 @@
           "nombre": "Caracol Radio",
           "notas": 1,
           "ultima": "2026-08-26T07:00:00.000Z"
-        },
-        {
-          "nombre": "Noticias Caracol",
-          "notas": 1,
-          "ultima": "2026-08-13T07:00:00.000Z"
         }
       ]
     },
@@ -2171,19 +2161,30 @@
       "medios": []
     },
     {
+      "pcode": "CO05001",
+      "nombre": "Medellín",
+      "departamento": "Antioquia",
+      "mmi": 5.6,
+      "poblacion": 2745464,
+      "notas": 1,
+      "ultima": "2026-08-19T07:00:00.000Z",
+      "medios": [
+        {
+          "nombre": "Infobae",
+          "notas": 1,
+          "ultima": "2026-08-19T07:00:00.000Z"
+        }
+      ]
+    },
+    {
       "pcode": "CO17867",
       "nombre": "Victoria",
       "departamento": "Caldas",
       "mmi": 5.5,
       "poblacion": 10739,
-      "notas": 5,
+      "notas": 3,
       "ultima": "2027-01-01T21:23:16.000Z",
       "medios": [
-        {
-          "nombre": "Infobae",
-          "notas": 2,
-          "ultima": "2026-08-20T07:00:00.000Z"
-        },
         {
           "nombre": "El Nuevo Día (Ibagué)",
           "notas": 1,
@@ -2195,9 +2196,9 @@
           "ultima": "2026-10-05T07:00:00.000Z"
         },
         {
-          "nombre": "El Diario de Ciudad Victoria",
+          "nombre": "Infobae",
           "notas": 1,
-          "ultima": "2026-08-11T07:00:00.000Z"
+          "ultima": "2026-07-02T07:00:00.000Z"
         }
       ]
     },
@@ -2308,18 +2309,13 @@
       "departamento": "Magdalena",
       "mmi": 4.2,
       "poblacion": 73744,
-      "notas": 2,
+      "notas": 1,
       "ultima": "2026-10-12T07:00:00.000Z",
       "medios": [
         {
           "nombre": "Infobae",
           "notas": 1,
           "ultima": "2026-10-12T07:00:00.000Z"
-        },
-        {
-          "nombre": "Real Racing Club",
-          "notas": 1,
-          "ultima": "2026-09-03T07:00:00.000Z"
         }
       ]
     },
@@ -2352,6 +2348,22 @@
           "nombre": "El Tiempo",
           "notas": 1,
           "ultima": "2025-06-09T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "pcode": "CO47001",
+      "nombre": "Santa Marta",
+      "departamento": "Magdalena",
+      "mmi": 4.2,
+      "poblacion": 566367,
+      "notas": 1,
+      "ultima": "2026-08-18T07:00:00.000Z",
+      "medios": [
+        {
+          "nombre": "Infobae",
+          "notas": 1,
+          "ultima": "2026-08-18T07:00:00.000Z"
         }
       ]
     },
